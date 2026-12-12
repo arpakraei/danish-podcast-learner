@@ -1,0 +1,390 @@
+{
+  "text": "Download episoden her. Hej, og velkommen til ”Dansk i ørerne”. I denne episode vil jeg fortælle om en af Danmarks største virksomheder, nemlig Carlsberg. Du kan finde teksten til episoden på podcastens hjemmeside.\n\nCarlsberg er et dansk bryggeriselskab. Det blev etableret i år 1847 af den københavnske mand Jacob Christian Jacobsen. I dag er Carlsberg verdens tredjestørste bryggeri. De sælger deres øl i mere end 150 lande, og har 40.000 ansatte. Carlsbergs hovedkontor ligger i Valby ved København. De har produktion i 35 forskellige lande, men i Danmark foregår størstedelen af produktionen i Fredericia.\n\nIndtil midten af 1800-tallet drak danskerne mest hvidtøl. Carlsbergs stifter, J. C. Jacobsen, havde rejst til Tyskland og smagt bayersk øl. Han blev så begejstret for den bayerske øl, at han besluttede sig for at starte sit eget bryggeri. I år 1847 startede han derfor Carlsberg Bryggeri i Valby Bakke. Forklaringen bag navnet ”Carlsberg”, er at J. C. Jacobsens søn hed Carl. Berg er det tyske ord for bjerg, og skulle symbolisere at bryggeriet lå på Valby Bakke.\n\nJ. C. Jacobsen tog øllets kvalitet og ølbrygningsprocessen meget alvorligt. Derfor oprettede han også et laboratorium, der forskede i øl og gæringsprocesser. Det arbejde, der blev lavet i laboratoriet, bidrog til at man fik større forståelse for kemien bag øl. Laboratoriet fik også oprenset en særlig ølgær, som gjorde produktionen af øl mere sikker. Før denne særlige gærtype blev udviklet, skete det ofte at øllen blev dårlig, og folk blev syge når de drak den. Da Carlsberg-laboratoriet fandt en løsning på problemet, valgte de at dele deres opdagelse med bryggerier verden over, så alle kunne få glæde af det.\n\nJ. C. Jacobsens søn, Carl, var også interesseret i ølbrygning. I starten bryggede de øl sammen, men far og søn blev uenige om hvordan brygningen skulle foregå. Derfor byggede Carl sit eget bryggeri, lige ved siden af farens oprindelige Carlsberg Bryggeri. Det var først 9 år efter J. C. Jacobsens død, at de to nabobryggerier fusionerede til ét stort bryggeri.\n\nSamtidig med at Carlsberg voksede i løbet af 1900-tallet, oplevede et andet københavnsk bryggeri også vækst – nemlig Tuborg Bryggeriet. I år 1970 erkendte de to bryggerier, at hvis de for alvor skulle slå igennem på det internationale marked, så var de nødt til at arbejde sammen. Derfor fusionerede de under navnet ”Carlsberg”. De fortsatte dog med at producere både Tuborg- og Carlsberg øl. Det var også kort efter sammenlægningen af bryggerierne, at man besluttede at bygge et nyt og moderne industribryggeri i Fredericia. Siden sammenlægningen har Carlsberg flere gange opkøbt andre bryggerier – både danske og udenlandske. Af kendte mærker kan bl.a. nævnes Astra, Grimbergen og Somersby.\n\nDet oprindelige Carlsberg Bryggeri ved Valby Bakke bruges stort set ikke som bryggeri længere. Der brygges dog en smule specialøl. I stedet er bryggeriet nu et stort besøgscenter, hvor turister og interesserede kan se bryggeriet, høre om Carlsbergs historie og blive klogere på ølbrygningsprocessen. Lige i øjeblikket er besøgscenteret dog lukket, da Carlsberg er ved at renovere det.\n\nHele området omkring Carlsberg kaldes Carlsbergbyen. Her bliver der bygget mange nye lejligheder, og der findes mange kulturinstitutioner, bl.a. teatre, koncertsteder og kunstgallerier.\n\nDet var alt for denne episode. Du kan støtte podcasten på www.buymeacoff.ee/danskioererne. Tak fordi du lyttede med!",
+  "language": "danish",
+  "duration": 380.760009765625,
+  "textSource": "official",
+  "matchRatio": 0.94,
+  "alignedAt": "2026-12-11T06:10:33.718Z",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0,
+      "end": 14,
+      "text": "Hej, og velkommen til ”Dansk i ørerne”.",
+      "whisperText": "Hej og velkommen til Dansk I Ørene",
+      "textSource": "official",
+      "translation": "سلام و خوش آمدید به \"دانمارکی در گوش‌ها\"."
+    },
+    {
+      "id": 1,
+      "start": 14,
+      "end": 23,
+      "text": "I denne episode vil jeg fortælle om en af Danmarks største virksomheder, nemlig Carlsberg.",
+      "whisperText": "I denne episode vil jeg fortælle om en af Danmarks største virksomheder, nemlig Carlsberg",
+      "textSource": "official",
+      "translation": "در این قسمت می‌خواهم درباره یکی از بزرگترین شرکت‌های دانمارک، یعنی کارلسبِرگ صحبت کنم."
+    },
+    {
+      "id": 2,
+      "start": 23,
+      "end": 29,
+      "text": "Du kan finde teksten til episoden på podcastens hjemmeside.",
+      "whisperText": "Du kan finde teksten til episoden på podcastens hjemmeside",
+      "textSource": "official",
+      "translation": "می‌توانید متن این قسمت را در وب‌سایت پادکست پیدا کنید."
+    },
+    {
+      "id": 3,
+      "start": 30,
+      "end": 35,
+      "text": "Carlsberg er et dansk bryggeriselskab.",
+      "whisperText": "Carlsberg er et dansk bryggeriselskab",
+      "textSource": "official",
+      "translation": "کارلسبِرگ یک شرکت آبجوسازی دانمارکی است."
+    },
+    {
+      "id": 4,
+      "start": 35,
+      "end": 45,
+      "text": "Det blev etableret i år 1847 af den københavnske mand Jacob Christian Jacobsen.",
+      "whisperText": "Det blev etableret i år 1847 af den københavnske mand Jacob Christian Jacobsen",
+      "textSource": "official",
+      "translation": "این شرکت در سال ۱۸۴۷ توسط مردی از کپنهاگ به نام یعقوب کریستین یعقوبسن تأسیس شد."
+    },
+    {
+      "id": 5,
+      "start": 45,
+      "end": 51,
+      "text": "I dag er Carlsberg verdens tredjestørste bryggeri.",
+      "whisperText": "I dag er Carlsberg verdens 3. største bryggeri",
+      "textSource": "official",
+      "translation": "امروز کارلسبِرگ سومین کارخانه بزرگ آبجوسازی در جهان است."
+    },
+    {
+      "id": 6,
+      "start": 51,
+      "end": 60,
+      "text": "De sælger deres øl i mere end 150 lande, og har 40.000 ansatte.",
+      "whisperText": "De sælger deres øl i mere end 150 lande og har 40.000 ansatte",
+      "textSource": "official",
+      "translation": "آن‌ها آبجوی خود را در بیش از ۱۵۰ کشور می‌فروشند و ۴۰,۰۰۰ کارمند دارند."
+    },
+    {
+      "id": 7,
+      "start": 60,
+      "end": 67,
+      "text": "Carlsbergs hovedkontor ligger i Valby ved København.",
+      "whisperText": "Carlsbergs hovedkontor ligger i Valby ved København",
+      "textSource": "official",
+      "translation": "دفتر مرکزی کارلسبِرگ در والبی در نزدیکی کپنهاگ قرار دارد."
+    },
+    {
+      "id": 8,
+      "start": 67,
+      "end": 79,
+      "text": "De har produktion i 35 forskellige lande, men i Danmark foregår størstedelen af produktionen i Fredericia.",
+      "whisperText": "De har produktion i 35 forskellige lande, men i Danmark foregår størstedelen af produktionen i Fredericia",
+      "textSource": "official",
+      "translation": "آن‌ها در ۳۵ کشور مختلف تولید دارند، اما در دانمارک بیشتر تولید در فردریسیا انجام می‌شود."
+    },
+    {
+      "id": 9,
+      "start": 79,
+      "end": 86,
+      "text": "Indtil midten af 1800-tallet drak danskerne mest hvidtøl.",
+      "whisperText": "Indtil midten af 1800-tallet drak danskerne mest hvidøl",
+      "textSource": "official",
+      "translation": "تا اواسط قرن نوزدهم، دانمارکی‌ها بیشتر آبجوی سفید می‌نوشیدند."
+    },
+    {
+      "id": 10,
+      "start": 86,
+      "end": 95,
+      "text": "Carlsbergs stifter, J. C. Jacobsen, havde rejst til Tyskland og smagt bayersk øl.",
+      "whisperText": "Carlsbergs stifter J.C. Jacobsen havde rejst til Tyskland og smagt bajersk øl",
+      "textSource": "official",
+      "translation": "بنیان‌گذار کارلسبرگ، جی. سی. یاکوبسن، به آلمان سفر کرده و آبجو بایرنی را چشیده بود."
+    },
+    {
+      "id": 11,
+      "start": 95,
+      "end": 104,
+      "text": "Han blev så begejstret for den bayerske øl, at han besluttede sig for at starte sit eget bryggeri.",
+      "whisperText": "Han blev så begejstret for den bajerske øl, at han besluttede sig for at starte sit eget bryggeri",
+      "textSource": "official",
+      "translation": "او آن‌قدر از آبجو بایرنی خوشش آمد که تصمیم گرفت کارخانه آبجوسازی خود را راه‌اندازی کند."
+    },
+    {
+      "id": 12,
+      "start": 105,
+      "end": 114,
+      "text": "I år 1847 startede han derfor Carlsberg Bryggeri i Valby Bakke.",
+      "whisperText": "I år 1847 startede han derfor Carlsberg Bryggeri i Valby Bakke",
+      "textSource": "official",
+      "translation": "بنابراین در سال ۱۸۴۷، او کارخانه آبجوسازی کارلسبرگ را در والبی باکه تأسیس کرد."
+    },
+    {
+      "id": 13,
+      "start": 114,
+      "end": 122,
+      "text": "Forklaringen bag navnet ”Carlsberg”, er at J. C. Jacobsens søn hed Carl.",
+      "whisperText": "Forklaringen bag navnet Carlsberg er, at J.C. Jacobsens søn hed Carl",
+      "textSource": "official",
+      "translation": "توضیح نام \"کارلسبرگ\" این است که پسر جی. سی. یاکوبسن، کارل نام داشت."
+    },
+    {
+      "id": 14,
+      "start": 122,
+      "end": 131,
+      "text": "Berg er det tyske ord for bjerg, og skulle symbolisere at bryggeriet lå på Valby Bakke.",
+      "whisperText": "Berg er det tyske ord for bjerg og skulle symbolisere, at bryggeriet lå på Valby Bakke",
+      "textSource": "official",
+      "translation": "\"برگ\" کلمه‌ای آلمانی به معنای کوه است و باید نماد این باشد که کارخانه آبجوسازی در والبی باکه واقع شده است."
+    },
+    {
+      "id": 15,
+      "start": 132,
+      "end": 140,
+      "text": "J. C. Jacobsen tog øllets kvalitet og ølbrygningsprocessen meget alvorligt.",
+      "whisperText": "J.C. Jacobsen tog øllets kvalitet og ølbrygningsprocessen meget alvorligt",
+      "textSource": "official",
+      "translation": "جی. سی. یاکوبسن به کیفیت آبجو و فرآیند آبجوسازی بسیار جدی بود."
+    },
+    {
+      "id": 16,
+      "start": 140,
+      "end": 149,
+      "text": "Derfor oprettede han også et laboratorium, der forskede i øl og gæringsprocesser.",
+      "whisperText": "Derfor oprettede han også et laboratorium, der forskede i øl- og gæringsprocesser",
+      "textSource": "official",
+      "translation": "بنابراین او همچنین یک آزمایشگاه تأسیس کرد که در آن به تحقیق در مورد آبجو و فرآیندهای تخمیر پرداختند."
+    },
+    {
+      "id": 17,
+      "start": 149,
+      "end": 160,
+      "text": "Det arbejde, der blev lavet i laboratoriet, bidrog til at man fik større forståelse for kemien bag øl.",
+      "whisperText": "Det arbejde, der blev lavet i laboratoriet bidrog til, at man fik større forståelse for kemien bag øl",
+      "textSource": "official",
+      "translation": "کارهایی که در آزمایشگاه انجام شد، به درک بهتر شیمی پشت آبجو کمک کرد."
+    },
+    {
+      "id": 18,
+      "start": 160,
+      "end": 169,
+      "text": "Laboratoriet fik også oprenset en særlig ølgær, som gjorde produktionen af øl mere sikker.",
+      "whisperText": "Laboratoriet fik også opbrændt sig en særlig ølgær, som gjorde produktionen af øl mere sikker",
+      "textSource": "official",
+      "translation": "آزمایشگاه همچنین یک نوع خاص از مخمر آبجو را پاک‌سازی کرد که تولید آبجو را ایمن‌تر کرد."
+    },
+    {
+      "id": 19,
+      "start": 169,
+      "end": 181,
+      "text": "Før denne særlige gærtype blev udviklet, skete det ofte at øllen blev dårlig, og folk blev syge når de drak den.",
+      "whisperText": "Før denne særlige gærtype blev udviklet, skete det ofte, at øllen blev dårlig og folk blev syge, når de drak den",
+      "textSource": "official",
+      "translation": "قبل از اینکه این نوع خاص مخمر توسعه یابد، اغلب آبجو خراب می‌شد و مردم هنگام نوشیدن آن بیمار می‌شدند."
+    },
+    {
+      "id": 20,
+      "start": 182,
+      "end": 196,
+      "text": "Da Carlsberg-laboratoriet fandt en løsning på problemet, valgte de at dele deres opdagelse med bryggerier verden over, så alle kunne få glæde af det.",
+      "whisperText": "Da Carlsberg Laboratoriet fandt en løsning på problemet, valgte de at dele deres opdagelse med bryggerier verden over, så alle kunne få glæde af det",
+      "textSource": "official",
+      "translation": "زمانی که آزمایشگاه کارلسبرگ راه حلی برای مشکل پیدا کرد، تصمیم گرفتند کشف خود را با کارخانه‌های آبجوسازی در سرتاسر جهان به اشتراک بگذارند تا همه بتوانند از آن بهره‌مند شوند."
+    },
+    {
+      "id": 21,
+      "start": 196,
+      "end": 203,
+      "text": "J. C. Jacobsens søn, Carl, var også interesseret i ølbrygning.",
+      "whisperText": "J.C. Jacobsens søn Carl var også interesseret i ølbrygning",
+      "textSource": "official",
+      "translation": "پسر جی. سی. یاکوبسن، کارل، نیز به آبجوسازی علاقه‌مند بود."
+    },
+    {
+      "id": 22,
+      "start": 203,
+      "end": 213,
+      "text": "I starten bryggede de øl sammen, men far og søn blev uenige om hvordan brygningen skulle foregå.",
+      "whisperText": "I starten bryggede de øl sammen, men far og søn blev uenige om, hvordan brygningen skulle foregå",
+      "textSource": "official",
+      "translation": "در ابتدا آنها با هم آبجو می‌ساختند، اما پدر و پسر در مورد چگونگی فرآیند آبجوسازی به اختلاف نظر رسیدند."
+    },
+    {
+      "id": 23,
+      "start": 213,
+      "end": 223,
+      "text": "Derfor byggede Carl sit eget bryggeri, lige ved siden af farens oprindelige Carlsberg Bryggeri.",
+      "whisperText": "Derfor byggede Carl sit eget bryggeri lige ved siden af farens oprindelige Carlsberg Bryggeri",
+      "textSource": "official",
+      "translation": "به همین دلیل کارل کارخانه آبجوسازی خود را درست در کنار کارخانه اصلی کارلسبرگ پدرش ساخت."
+    },
+    {
+      "id": 24,
+      "start": 223,
+      "end": 235,
+      "text": "Det var først 9 år efter J. C. Jacobsens død, at de to nabobryggerier fusionerede til ét stort bryggeri.",
+      "whisperText": "Det var først 9 år efter J.C. Jacobsens død, at de to nabobryggerier fusionerede til et stort bryggeri",
+      "textSource": "official",
+      "translation": "این دو کارخانه همسایه 9 سال پس از مرگ جی. سی. یاکوبسن ادغام شدند و به یک کارخانه بزرگ تبدیل شدند."
+    },
+    {
+      "id": 25,
+      "start": 235,
+      "end": 249,
+      "text": "Samtidig med at Carlsberg voksede i løbet af 1900-tallet, oplevede et andet københavnsk bryggeri også vækst – nemlig Tuborg Bryggeriet.",
+      "whisperText": "Samtidig med at Carlsberg voksede i løbet af 1900-tallet, oplevede et andet Københavns bryggeri også vækst, nemlig Tuborg Bryggeriet",
+      "textSource": "official",
+      "translation": "همزمان با رشد کارلسبرگ در طول قرن بیستم، یک کارخانه آبجوسازی دیگر در کپنهاگ نیز رشد کرد - یعنی کارخانه آبجوسازی توبورگ."
+    },
+    {
+      "id": 26,
+      "start": 249,
+      "end": 264,
+      "text": "I år 1970 erkendte de to bryggerier, at hvis de for alvor skulle slå igennem på det internationale marked, så var de nødt til at arbejde sammen.",
+      "whisperText": "I år 1970 erkendte de to bryggerier, at hvis de for alvor skulle slå igennem på det internationale marked, så var de nødt til at arbejde sammen",
+      "textSource": "official",
+      "translation": "در سال 1970، این دو کارخانه آبجوسازی متوجه شدند که اگر واقعاً می‌خواهند در بازار بین‌المللی موفق شوند، باید با هم کار کنند."
+    },
+    {
+      "id": 27,
+      "start": 264,
+      "end": 269,
+      "text": "Derfor fusionerede de under navnet ”Carlsberg”.",
+      "whisperText": "Derfor fusionerede de under navnet Carlsberg",
+      "textSource": "official",
+      "translation": "به همین دلیل آنها تحت نام \"کارلسبرگ\" ادغام شدند."
+    },
+    {
+      "id": 28,
+      "start": 269,
+      "end": 276,
+      "text": "De fortsatte dog med at producere både Tuborg- og Carlsberg øl.",
+      "whisperText": "De fortsatte dog med at producere både Tuborg og Carlsberg øl",
+      "textSource": "official",
+      "translation": "با این حال، آنها به تولید آبجوهای توبورگ و کارلسبرگ ادامه دادند."
+    },
+    {
+      "id": 29,
+      "start": 276,
+      "end": 289,
+      "text": "Det var også kort efter sammenlægningen af bryggerierne, at man besluttede at bygge et nyt og moderne industribryggeri i Fredericia.",
+      "whisperText": "Det var også kort efter sammenlægningen af bryggerierne, at man besluttede at bygge et nyt og moderne industribryggeri i Fredericia",
+      "textSource": "official",
+      "translation": "همچنین، کمی پس از ادغام کارخانه‌ها، تصمیم به ساخت یک کارخانه آبجوسازی صنعتی جدید و مدرن در فردریسیا گرفته شد."
+    },
+    {
+      "id": 30,
+      "start": 289,
+      "end": 299,
+      "text": "Siden sammenlægningen har Carlsberg flere gange opkøbt andre bryggerier – både danske og udenlandske.",
+      "whisperText": "Siden sammenlægningen har Carlsberg flere gange opkøbt andre bryggerier, både danske og udenlandske",
+      "textSource": "official",
+      "translation": "از زمان ادغام، کارلسبرگ چندین بار دیگر کارخانه‌های آبجوسازی را خریداری کرده است - هم کارخانه‌های دانمارکی و هم خارجی."
+    },
+    {
+      "id": 31,
+      "start": 299,
+      "end": 306,
+      "text": "Af kendte mærker kan bl.a. nævnes Astra, Grimbergen og Somersby.",
+      "whisperText": "Akendte mærker kan blandt andet nævnes Astre, Grimbergen og Sommersby",
+      "textSource": "official",
+      "translation": "از برندهای معروف می‌توان به آسترا، گریمبرگن و سومرزبی اشاره کرد."
+    },
+    {
+      "id": 32,
+      "start": 306,
+      "end": 315,
+      "text": "Det oprindelige Carlsberg Bryggeri ved Valby Bakke bruges stort set ikke som bryggeri længere.",
+      "whisperText": "Det oprindelige Carlsberg Bryggeri ved Valby Bakke bruges stort set ikke som bryggeri længere",
+      "textSource": "official",
+      "translation": "کارخانه آبجوسازی اصلی کارلسبرگ در والبی باکه تقریباً دیگر به عنوان کارخانه آبجوسازی استفاده نمی‌شود."
+    },
+    {
+      "id": 33,
+      "start": 315,
+      "end": 319,
+      "text": "Der brygges dog en smule specialøl.",
+      "whisperText": "Der brygges dog en smule specialøl",
+      "textSource": "official",
+      "translation": "با این حال، کمی آبجوی خاص تولید می‌شود."
+    },
+    {
+      "id": 34,
+      "start": 319,
+      "end": 335,
+      "text": "I stedet er bryggeriet nu et stort besøgscenter, hvor turister og interesserede kan se bryggeriet, høre om Carlsbergs historie og blive klogere på ølbrygningsprocessen.",
+      "whisperText": "I stedet er bryggeriet nu et stort besøgscenter, hvor turister og interesserede kan se bryggeriet, høre om Carlsbergs historie og blive klogere på ølbrygningsprocessen",
+      "textSource": "official",
+      "translation": "در عوض، این کارخانه اکنون یک مرکز بازدید بزرگ است که در آن گردشگران و علاقه‌مندان می‌توانند کارخانه را ببینند، درباره تاریخ کارلسبرگ بشنوند و با فرآیند تولید آبجو آشنا شوند."
+    },
+    {
+      "id": 35,
+      "start": 335,
+      "end": 344,
+      "text": "Lige i øjeblikket er besøgscenteret dog lukket, da Carlsberg er ved at renovere det.",
+      "whisperText": "Lige i øjeblikket er besøgscenteret dog lukket, da Carlsberg er ved at renovere det",
+      "textSource": "official",
+      "translation": "در حال حاضر، با این حال، مرکز بازدید بسته است، زیرا کارلسبرگ در حال بازسازی آن است."
+    },
+    {
+      "id": 36,
+      "start": 344,
+      "end": 350,
+      "text": "Hele området omkring Carlsberg kaldes Carlsbergbyen.",
+      "whisperText": "Hele området omkring Carlsberg kaldes Carlsberg Byen",
+      "textSource": "official",
+      "translation": "کل منطقه اطراف کارلسبرگ به کارلسبرگ‌بیون معروف است."
+    },
+    {
+      "id": 37,
+      "start": 350,
+      "end": 363,
+      "text": "Her bliver der bygget mange nye lejligheder, og der findes mange kulturinstitutioner, bl.a. teatre, koncertsteder og kunstgallerier.",
+      "whisperText": "Her bliver der bygget mange nye lejligheder og der findes mange kulturinstitutioner, blandt andet teatre, koncertsteder og kunstgallerier",
+      "textSource": "official",
+      "translation": "در اینجا بسیاری از آپارتمان‌های جدید ساخته می‌شود و بسیاری از مؤسسات فرهنگی وجود دارد، از جمله تئاترها، مکان‌های کنسرت و گالری‌های هنری."
+    },
+    {
+      "id": 38,
+      "start": 363,
+      "end": 366,
+      "text": "Det var alt for denne episode.",
+      "whisperText": "Det var alt for denne episode",
+      "textSource": "official",
+      "translation": "این همه برای این قسمت بود."
+    },
+    {
+      "id": 39,
+      "start": 366,
+      "end": 370,
+      "text": "Du kan støtte podcasten på www.buymeacoff.ee/danskioererne.",
+      "whisperText": "Du kan støtte podcasten på ByMiaCoffee",
+      "textSource": "official",
+      "translation": "شما می‌توانید از پادکست در www.buymeacoff.ee/danskioererne حمایت کنید."
+    },
+    {
+      "id": 40,
+      "start": 370,
+      "end": 372,
+      "text": "Tak fordi du lyttede med!",
+      "whisperText": "Tak fordi du lyttede med",
+      "textSource": "official",
+      "translation": "متشکرم که گوش دادی!"
+    },
+    {
+      "id": 41,
+      "start": 374,
+      "end": 376,
+      "text": "Tak fordi du lyttede med",
+      "whisperText": "Tak fordi du lyttede med",
+      "textSource": "whisper",
+      "translation": "متشکرم که گوش دادی"
+    }
+  ],
+  "sourceText": "official",
+  "translatedAt": "2026-12-11T06:26:30.064Z"
+}

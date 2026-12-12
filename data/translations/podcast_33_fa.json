@@ -1,0 +1,795 @@
+{
+  "text": "Download episoden her. Hej, og velkommen til ”dansk i ørerne”. I denne episode vil jeg fortælle om de danske kagetraditioner: hvilke kager er opfundet i Danmark, hvilke kager spiser vi til hvilke højtider, hvad er forskellen på en bager og en konditor? Og så vil jeg fortælle om det populære danske tv-program, ”den store bagedyst”. Du kan finde teksten til episoden på podcastens hjemmeside.\n\nMåske har du allerede opdaget, at danskere er glade for kage. Vi spiser kage, når der er møder på arbejdet, når nogen har fødselsdag, hvis vi skal fejre en stor begivenhed, til højtider og bare når vi har lyst. Oprindeligt var en kage bare et fint stykke brød, og det var altså lavet på hvede. Især fra midten af 1800-tallet begyndte det danske kagehåndværk at blomstre. Mange af de kager, vi stadig spiser i dag, blev opfundet af konditorer i København i denne periode. I denne periode blev ovnen udbredt i det danske samfund, og det gjorde det lettere at bage kager.\n\nDe kager vi spiser i Danmark i dag kan inddeles i 6 kategorier: flødekager, småkager, tørkager, lagkager, skærekager og tærter. Der er forskel på en bager og en konditor. Uddannelsen til bager og konditor starter med det samme grundforløb, men senere hen på uddannelsen skal man specialisere sig som enten bager eller konditor. Uddannelsen tager op til 4,5 år. En bager arbejder mest med brød og bagværk, enten på en stor fabrik eller i et bageri. De har også et grundlæggende kendskab til de forskellige kager. En konditor arbejder primært med kager, og er ekspert i at pynte kagerne og sammensætte fløde, cremer og andre søde ingredienser.\n\nWienerbrødet forbinder mange i dag med Skandinavien. På engelsk kalder man faktisk wienerbrød for ”danish pastry”. Selvom wienerbrød ofte spises som en dessert eller som en sød del af måltidet, så bliver det kategoriseret som brød, og ikke som kage. Det skyldes, at det oprindeligt var bagere, og ikke konditorer, der lavede wienerbrød. I 1850 var der en stor strejke blandt de danske bagere, og derfor måtte man hente arbejdskraft i udlandet. Der kom bl.a. mange bagere fra Wien i Østrig. I denne periode blev wienerbrødet udviklet, og derfra stammer navnet. Nogle af de mest populære wienerbrød er spandauer, kringle, kanelstang, kanelsnegle og dagmartærte.\n\nEn populær kage, der er opfundet i Danmark, er lagkagen. Den er især populær til fødselsdage. Det er en rund kage, der består af 2-3 lagkagebunde med flødeskum imellem og forskellige typer frugt, både ovenpå kagen og inde i kagen. En særlig kendt variant af lagkage er othellolagkage. Den blev opfundet omkring år 1900, og er opkaldt efter Shakespeares teaterstykke. Kagen er pakket ind i marcipan og har chokoladeglasur på toppen. Kager med flødeskum er i det hele taget populære i Danmark. Nogle af de mest populære flødeskumskager er gåsebryst, medalje, kartoffelkage og jordbærtærte.\n\nEn særlig sønderjysk tradition, er ”sønderjysk kaffebord”, der sommetider også kaldes for ”sønderjysk kagebord”. Det består traditionelt set af 21 forskellige kager: 7 tørre kager, 7 hårde kager og 7 bløde kager. Traditionen stammer fra 1800-tallet, men blomstrede op igen under 2. verdenskrig. Under den tyske besættelse var det nemlig ikke lovligt at holde møder, men det var lovligt at mødes for at drikke kaffe og spise kage. Sønderjyderne udnyttede det hul i loven til at mødes til sønderjysk kaffebord.\n\nDanskerne spiser forskellige kager til forskellige højtider. Til jul er det fx særligt julesmåkager, der spises. Småkagen er en af de ældste kagetyper i Danmark, og der findes rigtig mange forskellige typer. De mest populære julesmåkager er brunkager, vaniljekranse, pebernødder, klejner, jødekager, fedtebrød, specier og finskbrød. Til fastelavn spiser vi fastelavnsboller. Dem har jeg fortalt om i episode 13. Til nytår gør danskerne sig ofte ekstra umage med desserten. En lækker nytårsdessert kan fx være en moussekage, cheesecake eller islagkage. Og ved midnatstid spiser vi kransekage til champagnen. Kransekagen er en særlig skandinavisk tradition.\n\nDanskernes store interesse for kage, kommer også til udtryk i fjernsynet. En af de mest populære tv-serier er nemlig ”den store bagedyst”. Det er en serie i 10 episoder, og der udkommer en ny sæson én gang om året. Her skal 10 amatørbagere konkurrere i forskellige bagediscipliner. Programmet har været sendt siden år 2012. Der findes også en variant, hvor deltagerne er børn. Det hedder ”den store juniorbagedyst”. Op mod 1,4 millioner danskere følger med i den store bagedyst.\n\nI dag er der bagerafdelinger i mange større supermarkeder, og desværre er der mange bager- og konditorforretninger, der er lukket og gået konkurs de sidste par år. Det er vigtigt at huske at støtte op om de lokale bagere og konditorer. Det var alt for denne episode. Jeg håber du er blevet klogere på dansk bagværk, og måske ovenikøbet er blevet lidt kagesulten af at lytte til episoden. Du kan støtte podcasten på www.buymeacoff.ee/danskioererne. Tak fordi du lyttede med!",
+  "language": "danish",
+  "duration": 551.8599853515625,
+  "textSource": "official",
+  "matchRatio": 0.922,
+  "alignedAt": "2026-12-11T06:10:33.746Z",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0,
+      "end": 5.699999809265137,
+      "text": "Dansk i ørerne",
+      "whisperText": "Dansk i ørerne",
+      "textSource": "whisper",
+      "translation": "دانمارکی در گوش‌ها"
+    },
+    {
+      "id": 1,
+      "start": 9.699999809265137,
+      "end": 13.819999694824219,
+      "text": "Hej, og velkommen til ”dansk i ørerne”.",
+      "whisperText": "Hej og velkommen til Dansk i ørerne",
+      "textSource": "official",
+      "translation": "سلام و خوش آمدید به \"دانمارکی در گوش‌ها\"."
+    },
+    {
+      "id": 2,
+      "start": 14.260000228881836,
+      "end": 20.540000915527344,
+      "text": "I denne episode vil jeg fortælle om de danske kagetraditioner:",
+      "whisperText": "I denne episode vil jeg fortælle om de danske kagetraditioner",
+      "textSource": "official",
+      "translation": "در این قسمت می‌خواهم درباره سنت‌های کیک‌پزی دانمارکی بگویم:"
+    },
+    {
+      "id": 3,
+      "start": 21.200000762939453,
+      "end": 24.68000030517578,
+      "text": "hvilke kager er opfundet i Danmark,",
+      "whisperText": "Hvilke kager er opfundet i Danmark?",
+      "textSource": "official",
+      "translation": "کدام کیک‌ها در دانمارک اختراع شده‌اند،"
+    },
+    {
+      "id": 4,
+      "start": 24.899999618530273,
+      "end": 29.139999389648438,
+      "text": "hvilke kager spiser vi til hvilke højtider,",
+      "whisperText": "Hvilke kager spiser vi til hvilke højtider?",
+      "textSource": "official",
+      "translation": "کدام کیک‌ها را در چه مناسبت‌هایی می‌خوریم،"
+    },
+    {
+      "id": 5,
+      "start": 29.84000015258789,
+      "end": 34,
+      "text": "hvad er forskellen på en bager og en konditor?",
+      "whisperText": "Hvad er forskellen på en bager og en konditter?",
+      "textSource": "official",
+      "translation": "تفاوت بین نانوا و شیرینی‌پز چیست؟"
+    },
+    {
+      "id": 6,
+      "start": 34.58000183105469,
+      "end": 40.060001373291016,
+      "text": "Og så vil jeg fortælle om det populære danske tv-program,",
+      "whisperText": "Og så vil jeg fortælle om det populære danske tv-program",
+      "textSource": "official",
+      "translation": "و همچنین می‌خواهم درباره برنامه تلویزیونی محبوب دانمارکی،"
+    },
+    {
+      "id": 7,
+      "start": 40.060001373291016,
+      "end": 42.060001373291016,
+      "text": "”den store bagedyst”.",
+      "whisperText": "Den store bagedyst",
+      "textSource": "official",
+      "translation": "\"رقابت بزرگ کیک‌پزی\" بگویم."
+    },
+    {
+      "id": 8,
+      "start": 42.7400016784668,
+      "end": 47.58000183105469,
+      "text": "Du kan finde teksten til episoden på podcastens hjemmeside.",
+      "whisperText": "Du kan finde teksten til episoden på podcastens hjemmeside",
+      "textSource": "official",
+      "translation": "می‌توانید متن قسمت را در وب‌سایت پادکست پیدا کنید."
+    },
+    {
+      "id": 9,
+      "start": 48.58000183105469,
+      "end": 54.7599983215332,
+      "text": "Måske har du allerede opdaget, at danskere er glade for kage.",
+      "whisperText": "Måske har du allerede opdaget at danskerne er glade for kage",
+      "textSource": "official",
+      "translation": "شاید شما قبلاً متوجه شده‌اید که دانمارکی‌ها عاشق کیک هستند."
+    },
+    {
+      "id": 10,
+      "start": 55.36000061035156,
+      "end": 59.459999084472656,
+      "text": "Vi spiser kage, når der er møder på arbejdet,",
+      "whisperText": "Vi spiser kage når der er møder på arbejdet",
+      "textSource": "official",
+      "translation": "ما کیک می‌خوریم وقتی که جلسه‌هایی در محل کار داریم،"
+    },
+    {
+      "id": 11,
+      "start": 59.459999084472656,
+      "end": 61.459999084472656,
+      "text": "når nogen har fødselsdag,",
+      "whisperText": "Når nogen har fødselsdag",
+      "textSource": "official",
+      "translation": "وقتی کسی تولد دارد،"
+    },
+    {
+      "id": 12,
+      "start": 61.459999084472656,
+      "end": 65.19999694824219,
+      "text": "hvis vi skal fejre en stor begivenhed,",
+      "whisperText": "Hvis vi skal fejre en stor begivenhed",
+      "textSource": "official",
+      "translation": "اگر بخواهیم یک رویداد بزرگ را جشن بگیریم،"
+    },
+    {
+      "id": 13,
+      "start": 65.19999694824219,
+      "end": 67.19999694824219,
+      "text": "til højtider",
+      "whisperText": "Til højtider",
+      "textSource": "official",
+      "translation": "در اعیاد"
+    },
+    {
+      "id": 14,
+      "start": 67.19999694824219,
+      "end": 69.19999694824219,
+      "text": "og bare når vi har lyst.",
+      "whisperText": "Og bare når vi har lyst",
+      "textSource": "official",
+      "translation": "و فقط وقتی که دلمان بخواهد."
+    },
+    {
+      "id": 15,
+      "start": 69.19999694824219,
+      "end": 74.45999908447266,
+      "text": "Oprindeligt var en kage bare et fint stykke brød,",
+      "whisperText": "Oprindeligt var en kage bare et fint stykke brød",
+      "textSource": "official",
+      "translation": "در اصل، یک کیک فقط یک تکه نان زیبا بود،"
+    },
+    {
+      "id": 16,
+      "start": 74.45999908447266,
+      "end": 77.45999908447266,
+      "text": "og det var altså lavet på hvede.",
+      "whisperText": "Og det var altså lavet på hvide",
+      "textSource": "official",
+      "translation": "و بنابراین از گندم تهیه می‌شد."
+    },
+    {
+      "id": 17,
+      "start": 77.45999908447266,
+      "end": 81.45999908447266,
+      "text": "Især fra midten af 1800-tallet",
+      "whisperText": "Især fra midten af 1800-tallet",
+      "textSource": "official",
+      "translation": "به ویژه از اواسط قرن نوزدهم"
+    },
+    {
+      "id": 18,
+      "start": 81.66000366210938,
+      "end": 86.16000366210938,
+      "text": "begyndte det danske kagehåndværk at blomstre.",
+      "whisperText": "Begyndte det danske kagehåndværk at blomstre",
+      "textSource": "official",
+      "translation": "صنعت کیک‌پزی دانمارکی شروع به شکوفایی کرد."
+    },
+    {
+      "id": 19,
+      "start": 86.16000366210938,
+      "end": 91.16000366210938,
+      "text": "Mange af de kager, vi stadig spiser i dag,",
+      "whisperText": "Mange af de kager vi stadig spiser i dag",
+      "textSource": "official",
+      "translation": "بسیاری از کیک‌هایی که هنوز امروز می‌خوریم،"
+    },
+    {
+      "id": 20,
+      "start": 91.16000366210938,
+      "end": 95.16000366210938,
+      "text": "blev opfundet af konditorer i København",
+      "whisperText": "Blev opfundet af konditterer i København",
+      "textSource": "official",
+      "translation": "توسط قنادان در کپنهاگ اختراع شد"
+    },
+    {
+      "id": 21,
+      "start": 95.16000366210938,
+      "end": 97.16000366210938,
+      "text": "i denne periode.",
+      "whisperText": "I denne periode",
+      "textSource": "official",
+      "translation": "در این دوره."
+    },
+    {
+      "id": 22,
+      "start": 97.16000366210938,
+      "end": 102.16000366210938,
+      "text": "I denne periode blev ovnen udbredt i det danske samfund,",
+      "whisperText": "I denne periode blev ovnen udbredt i det danske samfund",
+      "textSource": "official",
+      "translation": "در این دوره، فر در جامعه دانمارکی گسترش یافت،"
+    },
+    {
+      "id": 23,
+      "start": 102.16000366210938,
+      "end": 106.16000366210938,
+      "text": "og det gjorde det lettere at bage kager.",
+      "whisperText": "Og det gjorde det lettere at bage kager",
+      "textSource": "official",
+      "translation": "و این کار پخت کیک‌ها را آسان‌تر کرد."
+    },
+    {
+      "id": 24,
+      "start": 106.16000366210938,
+      "end": 110.16000366210938,
+      "text": "De kager vi spiser i Danmark i dag",
+      "whisperText": "De kager vi spiser i Danmark i dag",
+      "textSource": "official",
+      "translation": "کیک‌هایی که امروز در دانمارک می‌خوریم"
+    },
+    {
+      "id": 25,
+      "start": 110.86000061035156,
+      "end": 114.86000061035156,
+      "text": "kan inddeles i 6 kategorier:",
+      "whisperText": "Kan inddeles i 6 kategorier",
+      "textSource": "official",
+      "translation": "می‌توانند به ۶ دسته تقسیم شوند:"
+    },
+    {
+      "id": 26,
+      "start": 114.86000061035156,
+      "end": 123.86000061035156,
+      "text": "flødekager, småkager, tørkager, lagkager, skærekager og tærter.",
+      "whisperText": "Flødekager, småkager, tørkager, lavkager, skagerkager og tærter",
+      "textSource": "official",
+      "translation": "کیک‌های خامه‌ای، بیسکویت‌ها، کیک‌های خشک، کیک‌های لایه‌ای، کیک‌های برش‌خورده و تارت‌ها."
+    },
+    {
+      "id": 27,
+      "start": 123.86000061035156,
+      "end": 128.86000061035156,
+      "text": "Der er forskel på en bager og en konditor.",
+      "whisperText": "Der er forskel på en bager og en konditter",
+      "textSource": "official",
+      "translation": "بین نانوا و قناد تفاوت وجود دارد."
+    },
+    {
+      "id": 28,
+      "start": 128.86000061035156,
+      "end": 134.86000061035156,
+      "text": "Uddannelsen til bager og konditor starter med det samme grundforløb,",
+      "whisperText": "Uddannelsen til bager og konditter starter med det samme grundforløb",
+      "textSource": "official",
+      "translation": "آموزش نانوا و قناد با یک دوره پایه یکسان شروع می‌شود،"
+    },
+    {
+      "id": 29,
+      "start": 135.55999755859375,
+      "end": 144.55999755859375,
+      "text": "men senere hen på uddannelsen skal man specialisere sig som enten bager eller konditor.",
+      "whisperText": "Men senere hen på uddannelsen skal man specialisere sig som enten bager eller konditter",
+      "textSource": "official",
+      "translation": "اما در ادامه آموزش، باید به عنوان نانوا یا قناد تخصصی شود."
+    },
+    {
+      "id": 30,
+      "start": 144.55999755859375,
+      "end": 149.55999755859375,
+      "text": "Uddannelsen tager op til 4,5 år.",
+      "whisperText": "Uddannelsen tager op til 4,5 år",
+      "textSource": "official",
+      "translation": "آموزش تا ۴.۵ سال طول می‌کشد."
+    },
+    {
+      "id": 31,
+      "start": 149.55999755859375,
+      "end": 154.55999755859375,
+      "text": "En bager arbejder mest med brød og bagværk,",
+      "whisperText": "En bager arbejder mest med brød og bagværk",
+      "textSource": "official",
+      "translation": "یک نانوا بیشتر با نان و محصولات نانوایی کار می‌کند،"
+    },
+    {
+      "id": 32,
+      "start": 154.55999755859375,
+      "end": 159.55999755859375,
+      "text": "enten på en stor fabrik eller i et bageri.",
+      "whisperText": "Enten på en stor fabrik eller i et bageri",
+      "textSource": "official",
+      "translation": "یا در یک کارخانه بزرگ یا در یک نانوایی."
+    },
+    {
+      "id": 33,
+      "start": 160.25999450683594,
+      "end": 166.25999450683594,
+      "text": "De har også et grundlæggende kendskab til de forskellige kager.",
+      "whisperText": "De har også et grundlæggende kendskab til de forskellige kager",
+      "textSource": "official",
+      "translation": "آنها همچنین با انواع مختلف کیک‌ها آشنایی پایه‌ای دارند."
+    },
+    {
+      "id": 34,
+      "start": 166.25999450683594,
+      "end": 170.25999450683594,
+      "text": "En konditor arbejder primært med kager,",
+      "whisperText": "En konditter arbejder primært med kager",
+      "textSource": "official",
+      "translation": "یک قناد عمدتاً با کیک‌ها کار می‌کند،"
+    },
+    {
+      "id": 35,
+      "start": 170.25999450683594,
+      "end": 180.25999450683594,
+      "text": "og er ekspert i at pynte kagerne og sammensætte fløde, cremer og andre søde ingredienser.",
+      "whisperText": "Og er ekspert i at pynte kagerne og sammensætte fløde, cremer og andre søde ingredienser",
+      "textSource": "official",
+      "translation": "و در تزئین کیک‌ها و ترکیب خامه، کرم‌ها و سایر مواد شیرین متخصص است."
+    },
+    {
+      "id": 36,
+      "start": 181.25999450683594,
+      "end": 186.25999450683594,
+      "text": "Wienerbrødet forbinder mange i dag med Skandinavien.",
+      "whisperText": "Vin og brød forbinder mange i dag med Skandinavien",
+      "textSource": "official",
+      "translation": "بسیاری از مردم امروزه وینر برود را با اسکاندیناوی مرتبط می‌دانند."
+    },
+    {
+      "id": 37,
+      "start": 186.9600067138672,
+      "end": 192.9600067138672,
+      "text": "På engelsk kalder man faktisk wienerbrød for ”danish pastry”.",
+      "whisperText": "På engelsk kalder man faktisk vinerbrød for danish pastry",
+      "textSource": "official",
+      "translation": "در زبان انگلیسی، واقعاً وینر برود را \"danish pastry\" می‌نامند."
+    },
+    {
+      "id": 38,
+      "start": 192.9600067138672,
+      "end": 200.9600067138672,
+      "text": "Selvom wienerbrød ofte spises som en dessert eller som en sød del af måltidet,",
+      "whisperText": "Selvom vinerbrød ofte spises som en dessert eller som en sød del af måltidet",
+      "textSource": "official",
+      "translation": "اگرچه وینر برود معمولاً به عنوان دسر یا بخشی شیرین از وعده غذایی مصرف می‌شود،"
+    },
+    {
+      "id": 39,
+      "start": 200.9600067138672,
+      "end": 206.9600067138672,
+      "text": "så bliver det kategoriseret som brød, og ikke som kage.",
+      "whisperText": "Så bliver det kategoriseret som brød og ikke som kage",
+      "textSource": "official",
+      "translation": "اما به عنوان نان دسته‌بندی می‌شود و نه به عنوان کیک."
+    },
+    {
+      "id": 40,
+      "start": 207.9600067138672,
+      "end": 215.9600067138672,
+      "text": "Det skyldes, at det oprindeligt var bagere, og ikke konditorer, der lavede wienerbrød.",
+      "whisperText": "Det skyldes at det oprindeligt var bagere og ikke kondittere der lavede vinerbrød",
+      "textSource": "official",
+      "translation": "این به این دلیل است که در ابتدا نانوایان، و نه قنادی‌ها، وینر برود را درست می‌کردند."
+    },
+    {
+      "id": 41,
+      "start": 216.66000366210938,
+      "end": 223.66000366210938,
+      "text": "I 1850 var der en stor strejke blandt de danske bagere,",
+      "whisperText": "I 1850 var der en stor strække blandt de danske bagere",
+      "textSource": "official",
+      "translation": "در سال ۱۸۵۰ یک اعتصاب بزرگ در میان نانوایان دانمارکی رخ داد،"
+    },
+    {
+      "id": 42,
+      "start": 223.66000366210938,
+      "end": 228.66000366210938,
+      "text": "og derfor måtte man hente arbejdskraft i udlandet.",
+      "whisperText": "Og derfor måtte man hente arbejdskraft i udlandet",
+      "textSource": "official",
+      "translation": "و به همین دلیل مجبور شدند نیروی کار از خارج بیاورند."
+    },
+    {
+      "id": 43,
+      "start": 228.66000366210938,
+      "end": 233.66000366210938,
+      "text": "Der kom bl.a. mange bagere fra Wien i Østrig.",
+      "whisperText": "Der kom blandt andet mange bagere fra Wien i Østrig",
+      "textSource": "official",
+      "translation": "از جمله، بسیاری از نانوایان از وین در اتریش آمدند."
+    },
+    {
+      "id": 44,
+      "start": 234.66000366210938,
+      "end": 240.66000366210938,
+      "text": "I denne periode blev wienerbrødet udviklet, og derfra stammer navnet.",
+      "whisperText": "I denne periode blev vinerbrødet udviklet og derfra stammer navnet",
+      "textSource": "official",
+      "translation": "در این دوره وینر برود توسعه یافت و از آنجا نامش گرفته شده است."
+    },
+    {
+      "id": 45,
+      "start": 241.36000061035156,
+      "end": 252.36000061035156,
+      "text": "Nogle af de mest populære wienerbrød er spandauer, kringle, kanelstang, kanelsnegle og dagmartærte.",
+      "whisperText": "Nogle af de mest populære vinerbrød er spandauer, kringle, kanelstang, kanelsnegle og dagmarterde",
+      "textSource": "official",
+      "translation": "برخی از محبوب‌ترین وینر برودها شامل اسپنداور، کرینگل، چوب دارچینی، حلزونی دارچینی و کیک داگمار هستند."
+    },
+    {
+      "id": 46,
+      "start": 253.36000061035156,
+      "end": 259.3599853515625,
+      "text": "En populær kage, der er opfundet i Danmark, er lagkagen.",
+      "whisperText": "En populær kage der er opfundet i Danmark er lavkagen",
+      "textSource": "official",
+      "translation": "یک کیک محبوب که در دانمارک اختراع شده، کیک لایه‌ای است."
+    },
+    {
+      "id": 47,
+      "start": 259.3599853515625,
+      "end": 263.3599853515625,
+      "text": "Den er især populær til fødselsdage.",
+      "whisperText": "Den er især populær til fødselsdage",
+      "textSource": "official",
+      "translation": "این کیک به ویژه در تولدها محبوب است."
+    },
+    {
+      "id": 48,
+      "start": 264.05999755859375,
+      "end": 280.05999755859375,
+      "text": "Det er en rund kage, der består af 2-3 lagkagebunde med flødeskum imellem og forskellige typer frugt, både ovenpå kagen og inde i kagen.",
+      "whisperText": "Det er en rund kage der består af 2-3 lavkage bunde med flødeskum imellem og forskellige typer frugt både oven på kagen og inden i kagen",
+      "textSource": "official",
+      "translation": "این یک کیک گرد است که از ۲-۳ لایه کیک با خامه بین آن و انواع مختلف میوه، هم روی کیک و هم داخل کیک، تشکیل شده است."
+    },
+    {
+      "id": 49,
+      "start": 281.05999755859375,
+      "end": 286.05999755859375,
+      "text": "En særlig kendt variant af lagkage er othellolagkage.",
+      "whisperText": "En særlig kendt variant af lavkage er Othello lavkage",
+      "textSource": "official",
+      "translation": "یک نوع خاص و معروف از کیک لایه‌ای، کیک اوتلو است."
+    },
+    {
+      "id": 50,
+      "start": 286.760009765625,
+      "end": 294.760009765625,
+      "text": "Den blev opfundet omkring år 1900, og er opkaldt efter Shakespeares teaterstykke.",
+      "whisperText": "Den blev opfundet omkring år 1900 og er opkaldt efter Shakespeare's teaterstykke",
+      "textSource": "official",
+      "translation": "این در حدود سال 1900 اختراع شد و به نام نمایشنامه شکسپیر نامگذاری شده است."
+    },
+    {
+      "id": 51,
+      "start": 295.760009765625,
+      "end": 301.760009765625,
+      "text": "Kagen er pakket ind i marcipan og har chokoladeglasur på toppen.",
+      "whisperText": "Kagen er pakket ind i marcipan og har chokoladeglasur på toppen",
+      "textSource": "official",
+      "translation": "کیک در مارسیپان پیچیده شده و روی آن با شکر شکلاتی پوشانده شده است."
+    },
+    {
+      "id": 52,
+      "start": 302.760009765625,
+      "end": 307.760009765625,
+      "text": "Kager med flødeskum er i det hele taget populære i Danmark.",
+      "whisperText": "Kager med flødeskum er i det hele taget populære i Danmark",
+      "textSource": "official",
+      "translation": "کیک‌های با خامه به طور کلی در دانمارک محبوب هستند."
+    },
+    {
+      "id": 53,
+      "start": 308.4599914550781,
+      "end": 318.4599914550781,
+      "text": "Nogle af de mest populære flødeskumskager er gåsebryst, medalje, kartoffelkage og jordbærtærte.",
+      "whisperText": "Nogle af de mest populære flødeskumskager er godsebryst, medalje, kartoffelkage og jordbærterde",
+      "textSource": "official",
+      "translation": "برخی از محبوب‌ترین کیک‌های خامه‌ای شامل سینه غاز، مدال، کیک سیب‌زمینی و تارت توت‌فرنگی هستند."
+    },
+    {
+      "id": 54,
+      "start": 319.4599914550781,
+      "end": 330.4599914550781,
+      "text": "En særlig sønderjysk tradition, er ”sønderjysk kaffebord”, der sommetider også kaldes for ”sønderjysk kagebord”.",
+      "whisperText": "En særlig sønderjysk tradition er sønderjysk kaffebor, der somme tider også kaldes for sønderjysk kagebor",
+      "textSource": "official",
+      "translation": "یک سنت خاص از ناحیه سوندری، \"میز قهوه سوندری\" است که گاهی اوقات به آن \"میز کیک سوندری\" نیز گفته می‌شود."
+    },
+    {
+      "id": 55,
+      "start": 331.1600036621094,
+      "end": 336.1600036621094,
+      "text": "Det består traditionelt set af 21 forskellige kager:",
+      "whisperText": "Det består traditionelt set af 21 forskellige kager",
+      "textSource": "official",
+      "translation": "این به طور سنتی شامل 21 نوع کیک مختلف است:"
+    },
+    {
+      "id": 56,
+      "start": 337.1600036621094,
+      "end": 342.1600036621094,
+      "text": "7 tørre kager, 7 hårde kager og 7 bløde kager.",
+      "whisperText": "7 tørre kager, 7 hårde kager og 7 bløde kager",
+      "textSource": "official",
+      "translation": "7 کیک خشک، 7 کیک سخت و 7 کیک نرم."
+    },
+    {
+      "id": 57,
+      "start": 343.1600036621094,
+      "end": 351.1600036621094,
+      "text": "Traditionen stammer fra 1800-tallet, men blomstrede op igen under 2. verdenskrig.",
+      "whisperText": "Traditionen stammer fra 1800-tallet, men blomstrede op igen under 2. verdenskrig",
+      "textSource": "official",
+      "translation": "این سنت به قرن نوزدهم برمی‌گردد، اما در طول جنگ جهانی دوم دوباره رونق گرفت."
+    },
+    {
+      "id": 58,
+      "start": 351.8599853515625,
+      "end": 363.8599853515625,
+      "text": "Under den tyske besættelse var det nemlig ikke lovligt at holde møder, men det var lovligt at mødes for at drikke kaffe og spise kage.",
+      "whisperText": "Under den tyske besættelse var det nemlig ikke lovligt at holde møder, men det var lovligt at mødes for at drikke kaffe og spise kage",
+      "textSource": "official",
+      "translation": "در زمان اشغال آلمان، برگزاری جلسات غیرقانونی بود، اما ملاقات برای نوشیدن قهوه و خوردن کیک قانونی بود."
+    },
+    {
+      "id": 59,
+      "start": 364.8599853515625,
+      "end": 371.8599853515625,
+      "text": "Sønderjyderne udnyttede det hul i loven til at mødes til sønderjysk kaffebord.",
+      "whisperText": "Sønderjyderne udnyttede det hul i loven til at mødes til sønderjysk kaffebor",
+      "textSource": "official",
+      "translation": "مردم سوندری از این خلأ قانونی استفاده کردند تا برای میز قهوه سوندری ملاقات کنند."
+    },
+    {
+      "id": 60,
+      "start": 372.8599853515625,
+      "end": 378.8599853515625,
+      "text": "Danskerne spiser forskellige kager til forskellige højtider.",
+      "whisperText": "Danskerne spiser forskellige kager til forskellige højtider",
+      "textSource": "official",
+      "translation": "دانمارکی‌ها در مناسبت‌های مختلف کیک‌های متفاوتی می‌خورند."
+    },
+    {
+      "id": 61,
+      "start": 379.55999755859375,
+      "end": 384.55999755859375,
+      "text": "Til jul er det fx særligt julesmåkager, der spises.",
+      "whisperText": "Til jul er det f.eks. særligt julesmåkager, der spises",
+      "textSource": "official",
+      "translation": "برای کریسمس، به‌ویژه کوکی‌های کریسمس خورده می‌شود."
+    },
+    {
+      "id": 62,
+      "start": 385.55999755859375,
+      "end": 393.55999755859375,
+      "text": "Småkagen er en af de ældste kagetyper i Danmark, og der findes rigtig mange forskellige typer.",
+      "whisperText": "Småkagen er en af de ældste kagetyper i Danmark og der findes rigtig mange forskellige typer",
+      "textSource": "official",
+      "translation": "کوکی یکی از قدیمی‌ترین انواع کیک‌ها در دانمارک است و انواع مختلفی از آن وجود دارد."
+    },
+    {
+      "id": 63,
+      "start": 394.260009765625,
+      "end": 408.260009765625,
+      "text": "De mest populære julesmåkager er brunkager, vaniljekranse, pebernødder, klejner, jødekager, fedtebrød, specier og finskbrød.",
+      "whisperText": "De mest populære julesmåkager er brunkager, vaniljekrænse, pebernødder, klejner, jødekager, fettebrød, spæsjer og finskbrød",
+      "textSource": "official",
+      "translation": "محبوب‌ترین کوکی‌های کریسمس شامل برونکاکر، وانیل‌کرانسه، فلفل‌نود، کلاینر، کیک یهودی، فته‌برود، اسپسیئر و فینسک‌برود هستند."
+    },
+    {
+      "id": 64,
+      "start": 409.260009765625,
+      "end": 417.260009765625,
+      "text": "Til fastelavn spiser vi fastelavnsboller. Dem har jeg fortalt om i episode 13.",
+      "whisperText": "Til fastelavn spiser vi fastelavnsboller. Dem har jeg fortalt om i episode 13",
+      "textSource": "official",
+      "translation": "در فاستلاوین، ما فاستلاوینس‌بال‌ها می‌خوریم. من درباره آن‌ها در قسمت ۱۳ صحبت کرده‌ام."
+    },
+    {
+      "id": 65,
+      "start": 417.9599914550781,
+      "end": 423.9599914550781,
+      "text": "Til nytår gør danskerne sig ofte ekstra umage med desserten.",
+      "whisperText": "Til nytår gør danskerne så ofte ekstra umage med desserten",
+      "textSource": "official",
+      "translation": "در سال نو، دانمارکی‌ها معمولاً برای دسر بیشتر تلاش می‌کنند."
+    },
+    {
+      "id": 66,
+      "start": 424.9599914550781,
+      "end": 432.9599914550781,
+      "text": "En lækker nytårsdessert kan fx være en moussekage, cheesecake eller islagkage.",
+      "whisperText": "En lækker nytårsdessert kan f.eks. være en muskage, cheesecake eller islagkage",
+      "textSource": "official",
+      "translation": "یک دسر خوشمزه برای سال نو می‌تواند کیک موس، چیزکیک یا کیک بستنی باشد."
+    },
+    {
+      "id": 67,
+      "start": 433.9599914550781,
+      "end": 438.9599914550781,
+      "text": "Og ved midnatstid spiser vi kransekage til champagnen.",
+      "whisperText": "Og ved midnatstid spiser vi krænsekage til champagne",
+      "textSource": "official",
+      "translation": "و در نیمه‌شب، ما کیک کرانسه را با شامپاین می‌خوریم."
+    },
+    {
+      "id": 68,
+      "start": 439.9599914550781,
+      "end": 443.9599914550781,
+      "text": "Kransekagen er en særlig skandinavisk tradition.",
+      "whisperText": "Krænsekagen er en særlig skandinavisk tradition",
+      "textSource": "official",
+      "translation": "کیک کرانسه یک سنت خاص اسکاندیناویایی است."
+    },
+    {
+      "id": 69,
+      "start": 444.6600036621094,
+      "end": 451.6600036621094,
+      "text": "Danskernes store interesse for kage, kommer også til udtryk i fjernsynet.",
+      "whisperText": "Danskernes store interesse for kage kommer også til udtryk i fjernsynet",
+      "textSource": "official",
+      "translation": "علاقه زیاد دانمارکی‌ها به کیک، همچنین در تلویزیون به نمایش گذاشته می‌شود."
+    },
+    {
+      "id": 70,
+      "start": 452.6600036621094,
+      "end": 458.6600036621094,
+      "text": "En af de mest populære tv-serier er nemlig ”den store bagedyst”.",
+      "whisperText": "En af de mest populære tv-serier er nemlig Den store bagedyst",
+      "textSource": "official",
+      "translation": "یکی از محبوب‌ترین سریال‌های تلویزیونی \"مسابقه بزرگ نانوایی\" است."
+    },
+    {
+      "id": 71,
+      "start": 459.6600036621094,
+      "end": 467.6600036621094,
+      "text": "Det er en serie i 10 episoder, og der udkommer en ny sæson én gang om året.",
+      "whisperText": "Det er en serie i 10 episoder og der udkommer en ny sæson en gang om året",
+      "textSource": "official",
+      "translation": "این یک سریال ۱۰ قسمتی است و هر سال یک فصل جدید منتشر می‌شود."
+    },
+    {
+      "id": 72,
+      "start": 468.3599853515625,
+      "end": 475.3599853515625,
+      "text": "Her skal 10 amatørbagere konkurrere i forskellige bagediscipliner.",
+      "whisperText": "Her skal 10 amatørbagere konkurrere i forskellige bagediscipliner",
+      "textSource": "official",
+      "translation": "در این برنامه ۱۰ نانوای آماتور در رشته‌های مختلف نانوایی رقابت می‌کنند."
+    },
+    {
+      "id": 73,
+      "start": 476.3599853515625,
+      "end": 480.3599853515625,
+      "text": "Programmet har været sendt siden år 2012.",
+      "whisperText": "Programmet har været sendt siden år 2012",
+      "textSource": "official",
+      "translation": "این برنامه از سال ۲۰۱۲ پخش شده است."
+    },
+    {
+      "id": 74,
+      "start": 481.3599853515625,
+      "end": 486.3599853515625,
+      "text": "Der findes også en variant, hvor deltagerne er børn.",
+      "whisperText": "Der findes også en variant hvor deltagerne er børn",
+      "textSource": "official",
+      "translation": "همچنین یک نسخه وجود دارد که شرکت‌کنندگان آن کودکان هستند."
+    },
+    {
+      "id": 75,
+      "start": 487.3599853515625,
+      "end": 490.3599853515625,
+      "text": "Det hedder ”den store juniorbagedyst”.",
+      "whisperText": "Det hedder Den store junior bagedyst",
+      "textSource": "official",
+      "translation": "این برنامه \"مسابقه بزرگ نانوایی جوانان\" نام دارد."
+    },
+    {
+      "id": 76,
+      "start": 491.05999755859375,
+      "end": 498.05999755859375,
+      "text": "Op mod 1,4 millioner danskere følger med i den store bagedyst.",
+      "whisperText": "Op mod 1,4 millioner danskere følger med i Den store bagedyst",
+      "textSource": "official",
+      "translation": "نزدیک به ۱.۴ میلیون دانمارکی به مسابقه بزرگ نانوایی توجه دارند."
+    },
+    {
+      "id": 77,
+      "start": 499.05999755859375,
+      "end": 504.05999755859375,
+      "text": "I dag er der bagerafdelinger i mange større supermarkeder,",
+      "whisperText": "I dag er der bagerafdelinger i mange større supermarkeder",
+      "textSource": "official",
+      "translation": "امروزه در بسیاری از سوپرمارکت‌های بزرگ بخش نانوایی وجود دارد،"
+    },
+    {
+      "id": 78,
+      "start": 505.05999755859375,
+      "end": 509.05999755859375,
+      "text": "og desværre er der mange bager- og konditorforretninger,",
+      "whisperText": "Og desværre er der mange bager- og konditorforretninger",
+      "textSource": "official",
+      "translation": "و متأسفانه بسیاری از فروشگاه‌های نانوایی و قنادی"
+    },
+    {
+      "id": 79,
+      "start": 510.05999755859375,
+      "end": 513.0599975585938,
+      "text": "der er lukket og gået konkurs de sidste par år.",
+      "whisperText": "Der er lukket og gået konkurs de sidste par år",
+      "textSource": "official",
+      "translation": "در چند سال گذشته بسته و ورشکسته شده‌اند."
+    },
+    {
+      "id": 80,
+      "start": 513.760009765625,
+      "end": 520.760009765625,
+      "text": "Det er vigtigt at huske at støtte op om de lokale bagere og konditorer.",
+      "whisperText": "Det er vigtigt at huske at støtte op om de lokale bagere og konditorer",
+      "textSource": "official",
+      "translation": "مهم است که به نانوایان و قنادی‌های محلی حمایت کنیم."
+    },
+    {
+      "id": 81,
+      "start": 521.760009765625,
+      "end": 523.760009765625,
+      "text": "Det var alt for denne episode.",
+      "whisperText": "Det var alt for denne episode",
+      "textSource": "official",
+      "translation": "این همه برای این قسمت بود."
+    },
+    {
+      "id": 82,
+      "start": 524.760009765625,
+      "end": 528.760009765625,
+      "text": "Jeg håber du er blevet klogere på dansk bagværk,",
+      "whisperText": "Jeg håber du er blevet klogere på dansk bagværk",
+      "textSource": "official",
+      "translation": "امیدوارم که در مورد شیرینی‌های دانمارکی بیشتر آگاه شده باشید،"
+    },
+    {
+      "id": 83,
+      "start": 529.760009765625,
+      "end": 535.760009765625,
+      "text": "og måske ovenikøbet er blevet lidt kagesulten af at lytte til episoden.",
+      "whisperText": "Og måske oven i købet er blevet lidt kagesulten af at lytte til episoden",
+      "textSource": "official",
+      "translation": "و شاید حتی به خاطر گوش دادن به این قسمت کمی هوس کیک کرده باشید."
+    },
+    {
+      "id": 84,
+      "start": 536.760009765625,
+      "end": 539.760009765625,
+      "text": "Du kan støtte podcasten på www.buymeacoff.ee/danskioererne.",
+      "whisperText": "Du kan støtte podcasten på buymeacoffee",
+      "textSource": "official",
+      "translation": "می‌توانید از پادکست در www.buymeacoff.ee/danskioererne حمایت کنید."
+    },
+    {
+      "id": 85,
+      "start": 540.760009765625,
+      "end": 542.760009765625,
+      "text": "Tak fordi du lyttede med!",
+      "whisperText": "Tak fordi du lyttede med",
+      "textSource": "official",
+      "translation": "از اینکه با ما بودید متشکرم!"
+    },
+    {
+      "id": 86,
+      "start": 543.0599975585938,
+      "end": 545.760009765625,
+      "text": "Tak fordi du lyttede med",
+      "whisperText": "Tak fordi du lyttede med",
+      "textSource": "whisper",
+      "translation": "از اینکه با ما بودید متشکرم"
+    }
+  ],
+  "sourceText": "official",
+  "translatedAt": "2026-12-11T06:29:46.851Z"
+}

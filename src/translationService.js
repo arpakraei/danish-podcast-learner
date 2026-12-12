@@ -144,7 +144,7 @@ function loadTranslation(podcastId) {
 /**
  * Main function: Translate podcast transcript
  */
-async function translatePodcast(podcastId) {
+async function translatePodcast(podcastId, { force = false } = {}) {
   console.log('\n' + '='.repeat(70));
   console.log(`🌐 Translating Podcast #${podcastId}`);
   console.log('='.repeat(70));
@@ -152,19 +152,24 @@ async function translatePodcast(podcastId) {
   try {
     // Check if translation already exists
     const existingTranslation = loadTranslation(podcastId);
-    if (existingTranslation) {
+    if (existingTranslation && !force) {
       console.log('✅ Translation already exists, loading from cache...');
       return existingTranslation;
     }
     
-    // Load transcript
-    const transcriptPath = path.join(__dirname, '..', 'data', 'transcripts', `podcast_${podcastId}.json`);
+    // Load transcript: prefer the official text aligned to Whisper timings
+    // (src/alignTranscripts.js), fall back to Whisper's own text
+    const officialPath = path.join(__dirname, '..', 'data', 'transcripts_official', `podcast_${podcastId}.json`);
+    const whisperPath = path.join(__dirname, '..', 'data', 'transcripts', `podcast_${podcastId}.json`);
+    const transcriptPath = fs.existsSync(officialPath) ? officialPath : whisperPath;
     
     if (!fs.existsSync(transcriptPath)) {
       throw new Error(`Transcript not found for podcast ${podcastId}`);
     }
     
     const transcript = JSON.parse(fs.readFileSync(transcriptPath, 'utf-8'));
+    const sourceText = transcriptPath === officialPath ? 'official' : 'whisper';
+    console.log(`📄 Translating from ${sourceText} text`);
     
     // Translate segments
     const translatedSegments = await translateSegments(transcript.segments);
@@ -173,6 +178,7 @@ async function translatePodcast(podcastId) {
     const translatedData = {
       ...transcript,
       segments: translatedSegments,
+      sourceText,
       translatedAt: new Date().toISOString()
     };
     

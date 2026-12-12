@@ -1,0 +1,362 @@
+{
+  "text": "Download episoden her.Hej, og velkommen til ”Dansk i ørerne”. I denne episode vil jeg fortælle om Statens Uddannelsesstøtte, ofte blot kaldet ”SU”. Du kan finde teksten til episoden på podcastens hjemmeside.\n\nSU er navnet på den økonomiske uddannelsesstøtte, som studerende i Danmark kan modtage. Man kan modtage SU fra man fylder 18 år, og SU gives både til studerende på ungdomsuddannelser og videregående uddannelser. Man skal dog opfylde forskellige krav og betingelser for at modtage SU. Den danske stat bruger hvert år omkring 15 milliarder kroner på at udbetale SU til studerende på videregående uddannelser.  Selvom SU’en først blev indført i år 1970, var der før det flere forskellige lignende systemer, der gav økonomisk støtte til studerende. I år 1913 blev ”Dansk Studiefond” stiftet. Det var en privat fond, hvor studerende kunne søge om studielån. I 1952 blev ”ungdommens uddannelsesfond” oprettet. Den blev finansieret af virksomheden ”Danske Spil”. Og i 1970 blev SU-systemet så indført. De to vigtigste formål med indførslen af SU var at ingen skal forhindres i at tage den uddannelse de drømmer om, af økonomiske årsager, og at man ønskede at begrænse nødvendigheden af at den studerende skal arbejde ved siden af sit studie. I år 1970 skulle man være fyldt 28 år for at modtage SU. Man kunne modtage 8.050 kroner om året, hvoraf halvdelen var et lån.\n\nI løbet af 1980’erne og 1990’erne blev der lavet flere forskellige ændringer i SU-systemet. Her blev det vedtaget at man kan modtage SU i maksimalt 6 år. I 00’erne blev systemet tilpasset, så man kan modtage ekstra SU, hvis man har en varig fysisk eller psykisk funktionsnedsættelse. Dette tillæg kaldes ”handicaptillæg”. Det blev også ændret, så man kan få SU i længere tid, hvis man har fået et barn og har været på barsel imens man har studeret.\n\nNår man går på en ungdomsuddannelse og bor hjemme ved sine forældre, får man hjemmeboende SU. SU-satsen varierer mellem 982-3181 kr. pr. måned, afhængig af ens forældres indkomst. Når man går på en videregående uddannelse, og bor væk fra sine forældre, så afhænger SU-satsen ikke længere af ens forældres indkomst. Her får alle det samme beløb hver måned, nemlig 6.397 kr. De fleste danske studerende på videregående uddannelser er flyttet hjemmefra, men hvis man vælger at blive boende hjemme, imens man studerer på en videregående uddannelse, så kan man få udbetalt mellem 994-2758 kr., afhængig af ens forældres indkomst. Udlændinge fra EU-lande kan også modtage SU, hvis de studerer i Danmark. De skal dog leve op til nogle andre krav, end de danske studerende. De skal bl.a. arbejde mindst 10-12 timer i ugen, ved siden af deres studier.\n\nGennem tiden har SU’en altså udviklet sig fra at være noget, man kun gav til særligt økonomisk trængende studerende, til at være en ret som alle studerende har. De fleste danskere synes at SU’en er en god ide, der giver alle unge lige mulighed for at tage en uddannelse. Men der er også nogle, der mener at SU-satsen er for høj, og helt eller delvist burde omlægges til et lån. For et par år siden nedsatte Folketinget et ekspertudvalg, der skulle ”gentænke” SU-systemet og komme med forslag til, hvordan det kan ændres. De foreslog en række ændringer, men det mest omdiskuterede forslag var, at fjerne SU’en på kandidatuddannelser, og omlægge den til et lån i stedet. Det mødte stor modstand blandt de studerende, og regeringen var hurtige til at melde ud, at det ikke ville blive indført.\n\nDanmarks SU-system er altså helt unikt. Selv når man sammenligner med Sverige og Norge. I Sverige og Norge får de studerende ikke lige så mange penge foræret, men kan i stedet låne flere penge med meget fordelagtige renter og tilbagebetalingsordninger.\n\nDet var alt for denne episode. Jeg håber du er blevet klogere på det danske SU-system. Du kan støtte podcasten på www.buymeacoff.ee/danskioererne.dk. Tak fordi du lyttede med.",
+  "language": "danish",
+  "duration": 441.989990234375,
+  "textSource": "official",
+  "matchRatio": 0.965,
+  "alignedAt": "2026-12-11T06:10:33.699Z",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0,
+      "end": 7.480000019073486,
+      "text": "Dansk i ørerne",
+      "whisperText": "Dansk i ørerne",
+      "textSource": "whisper"
+    },
+    {
+      "id": 1,
+      "start": 9.619999885559082,
+      "end": 14,
+      "text": "Hej, og velkommen til ”Dansk i ørerne”.",
+      "whisperText": "Hej og velkommen til Dansk i ørerne",
+      "textSource": "official"
+    },
+    {
+      "id": 2,
+      "start": 14.420000076293945,
+      "end": 23.18000030517578,
+      "text": "I denne episode vil jeg fortælle om Statens Uddannelsesstøtte, ofte blot kaldet ”SU”.",
+      "whisperText": "I denne episode vil jeg fortælle om statens uddannelsesstøtte, ofte blot kaldet SU",
+      "textSource": "official"
+    },
+    {
+      "id": 3,
+      "start": 23.780000686645508,
+      "end": 29,
+      "text": "Du kan finde teksten til episoden på podcastens hjemmeside.",
+      "whisperText": "Du kan finde teksten til episoden på podcastens hjemmeside",
+      "textSource": "official"
+    },
+    {
+      "id": 4,
+      "start": 30.200000762939453,
+      "end": 38.279998779296875,
+      "text": "SU er navnet på den økonomiske uddannelsesstøtte, som studerende i Danmark kan modtage.",
+      "whisperText": "SU er navnet på den økonomiske uddannelsesstøtte, som studerende i Danmark kan modtage",
+      "textSource": "official"
+    },
+    {
+      "id": 5,
+      "start": 38.880001068115234,
+      "end": 42.84000015258789,
+      "text": "Man kan modtage SU fra man fylder 18 år,",
+      "whisperText": "Man kan modtage SU, fra man fylder 18 år",
+      "textSource": "official"
+    },
+    {
+      "id": 6,
+      "start": 43.20000076293945,
+      "end": 50.720001220703125,
+      "text": "og SU gives både til studerende på ungdomsuddannelser og videregående uddannelser.",
+      "whisperText": "Og SU gives både til studerende på ungdomsuddannelser og videregående uddannelser",
+      "textSource": "official"
+    },
+    {
+      "id": 7,
+      "start": 51.79999923706055,
+      "end": 58.79999923706055,
+      "text": "Man skal dog opfylde forskellige krav og betingelser for at modtage SU.",
+      "whisperText": "Man skal dog opfylde forskellige krav og betingelser for at modtage SU",
+      "textSource": "official"
+    },
+    {
+      "id": 8,
+      "start": 59.2400016784668,
+      "end": 71.12000274658203,
+      "text": "Den danske stat bruger hvert år omkring 15 milliarder kroner på at udbetale SU til studerende på videregående uddannelser.",
+      "whisperText": "Den danske stat bruger hvert år omkring 15 milliarder kroner på at udbetale SU til studerende på videregående uddannelser",
+      "textSource": "official"
+    },
+    {
+      "id": 9,
+      "start": 72.08000183105469,
+      "end": 86.5199966430664,
+      "text": "Selvom SU’en først blev indført i år 1970, var der før det flere forskellige lignende systemer, der gav økonomisk støtte til studerende.",
+      "whisperText": "Selvom SU'en først blev indført i år 1970, var der før det flere forskellige lignende systemer, der gav økonomisk støtte til studerende",
+      "textSource": "official"
+    },
+    {
+      "id": 10,
+      "start": 87.08000183105469,
+      "end": 92.80000305175781,
+      "text": "I år 1913 blev ”Dansk Studiefond” stiftet.",
+      "whisperText": "I år 1913 blev Dansk Studiefond stiftet",
+      "textSource": "official"
+    },
+    {
+      "id": 11,
+      "start": 93,
+      "end": 99.04000091552734,
+      "text": "Det var en privat fond, hvor studerende kunne søge om studielån.",
+      "whisperText": "Det var en privat fond, hvor studerende kunne søge om studielån",
+      "textSource": "official"
+    },
+    {
+      "id": 12,
+      "start": 99.76000213623047,
+      "end": 106.4000015258789,
+      "text": "I 1952 blev ”ungdommens uddannelsesfond” oprettet.",
+      "whisperText": "I 1952 blev Ungdommens Uddannelsesfond oprettet",
+      "textSource": "official"
+    },
+    {
+      "id": 13,
+      "start": 106.80000305175781,
+      "end": 111.16000366210938,
+      "text": "Den blev finansieret af virksomheden ”Danske Spil”.",
+      "whisperText": "Den blev finansieret af virksomheden Danske Spil",
+      "textSource": "official"
+    },
+    {
+      "id": 14,
+      "start": 112.04000091552734,
+      "end": 117.83999633789062,
+      "text": "Og i 1970 blev SU-systemet så indført.",
+      "whisperText": "Og i 1970 blev SU-systemet så indført",
+      "textSource": "official"
+    },
+    {
+      "id": 15,
+      "start": 118.36000061035156,
+      "end": 132,
+      "text": "De to vigtigste formål med indførslen af SU var at ingen skal forhindres i at tage den uddannelse de drømmer om, af økonomiske årsager,",
+      "whisperText": "De to vigtigste formål med indførselen af SU var, at ingen skal forhindre sig i at tage den uddannelse, de drømmer om af økonomiske årsager",
+      "textSource": "official"
+    },
+    {
+      "id": 16,
+      "start": 132.32000732421875,
+      "end": 141.32000732421875,
+      "text": "og at man ønskede at begrænse nødvendigheden af at den studerende skal arbejde ved siden af sit studie.",
+      "whisperText": "og at man ønskede at begrænse nødvendigheden af, at den studerende skal arbejde ved siden af sit studie",
+      "textSource": "official"
+    },
+    {
+      "id": 17,
+      "start": 142.36000061035156,
+      "end": 150.27999877929688,
+      "text": "I år 1970 skulle man være fyldt 28 år for at modtage SU.",
+      "whisperText": "I år 1970 skulle man være fyldt 28 år for at modtage SU",
+      "textSource": "official"
+    },
+    {
+      "id": 18,
+      "start": 150.83999633789062,
+      "end": 159.0800018310547,
+      "text": "Man kunne modtage 8.050 kroner om året, hvoraf halvdelen var et lån.",
+      "whisperText": "Man kunne modtage 8.050 kroner om året, hvoraf halvdelen var et lån",
+      "textSource": "official"
+    },
+    {
+      "id": 19,
+      "start": 160,
+      "end": 171.39999389648438,
+      "text": "I løbet af 1980’erne og 1990’erne blev der lavet flere forskellige ændringer i SU-systemet.",
+      "whisperText": "I løbet af 1980'erne og 1990'erne blev der lavet flere forskellige ændringer i SU-systemet",
+      "textSource": "official"
+    },
+    {
+      "id": 20,
+      "start": 171.83999633789062,
+      "end": 178.8000030517578,
+      "text": "Her blev det vedtaget at man kan modtage SU i maksimalt 6 år.",
+      "whisperText": "Her blev det vedtaget, at man kan modtage SU i maksimalt 6 år",
+      "textSource": "official"
+    },
+    {
+      "id": 21,
+      "start": 179.39999389648438,
+      "end": 191.9199981689453,
+      "text": "I 00’erne blev systemet tilpasset, så man kan modtage ekstra SU, hvis man har en varig fysisk eller psykisk funktionsnedsættelse.",
+      "whisperText": "I 0'erne blev systemet tilpasset, så man kan modtage ekstra SU, hvis man har en varig fysisk eller psykisk funktionsnedsættelse",
+      "textSource": "official"
+    },
+    {
+      "id": 22,
+      "start": 192.67999267578125,
+      "end": 196.1999969482422,
+      "text": "Dette tillæg kaldes ”handicaptillæg”.",
+      "whisperText": "Dette tillæg kaldes handicaptillæg",
+      "textSource": "official"
+    },
+    {
+      "id": 23,
+      "start": 196.9199981689453,
+      "end": 207.9199981689453,
+      "text": "Det blev også ændret, så man kan få SU i længere tid, hvis man har fået et barn og har været på barsel imens man har studeret.",
+      "whisperText": "Det blev også ændret, så man kan få SU i længere tid, hvis man har fået et barn og været på barsel imens man har studeret",
+      "textSource": "official"
+    },
+    {
+      "id": 24,
+      "start": 209.1199951171875,
+      "end": 218.9199981689453,
+      "text": "Når man går på en ungdomsuddannelse og bor hjemme ved sine forældre, får man hjemmeboende SU.",
+      "whisperText": "Når man går på en ungdomsuddannelse og bor hjemme ved sine forældre, får man hjemmeboende SU",
+      "textSource": "official"
+    },
+    {
+      "id": 25,
+      "start": 219.39999389648438,
+      "end": 232.9199981689453,
+      "text": "SU-satsen varierer mellem 982-3181 kr. pr. måned, afhængig af ens forældres indkomst.",
+      "whisperText": "SU-satsen varierer mellem 982 og 3.181 kroner per måned, afhængig af ens forældres indkomst",
+      "textSource": "official"
+    },
+    {
+      "id": 26,
+      "start": 233.63999938964844,
+      "end": 245.83999633789062,
+      "text": "Når man går på en videregående uddannelse, og bor væk fra sine forældre, så afhænger SU-satsen ikke længere af ens forældres indkomst.",
+      "whisperText": "Når man går på en videregående uddannelse og bor væk fra sine forældre, så afhænger SU-satsen ikke længere af ens forældres indkomst",
+      "textSource": "official"
+    },
+    {
+      "id": 27,
+      "start": 246.52000427246094,
+      "end": 256.0400085449219,
+      "text": "Her får alle det samme beløb hver måned, nemlig 6.397 kr.",
+      "whisperText": "Her får alle det samme beløb hver måned, nemlig 6.397 kroner",
+      "textSource": "official"
+    },
+    {
+      "id": 28,
+      "start": 256.9599914550781,
+      "end": 264.9599914550781,
+      "text": "De fleste danske studerende på videregående uddannelser er flyttet hjemmefra,",
+      "whisperText": "De fleste danske studerende på videregående uddannelser er flyttet hjemmefra",
+      "textSource": "official"
+    },
+    {
+      "id": 29,
+      "start": 265.2799987792969,
+      "end": 285.8800048828125,
+      "text": "men hvis man vælger at blive boende hjemme, imens man studerer på en videregående uddannelse, så kan man få udbetalt mellem 994-2758 kr., afhængig af ens forældres indkomst.",
+      "whisperText": "Men hvis man vælger at blive boende hjemme imens man studerer på en videregående uddannelse, så kan man få udbetalt mellem 994 og 2.758 kroner, afhængig af ens forældres indkomst",
+      "textSource": "official"
+    },
+    {
+      "id": 30,
+      "start": 286.79998779296875,
+      "end": 294.79998779296875,
+      "text": "Udlændinge fra EU-lande kan også modtage SU, hvis de studerer i Danmark.",
+      "whisperText": "Udlændinge fra EU-lande kan også modtage SU, hvis de studerer i Danmark",
+      "textSource": "official"
+    },
+    {
+      "id": 31,
+      "start": 295.79998779296875,
+      "end": 300.79998779296875,
+      "text": "De skal dog leve op til nogle andre krav, end de danske studerende.",
+      "whisperText": "De skal dog leve op til nogle andre krav end de danske studerende",
+      "textSource": "official"
+    },
+    {
+      "id": 32,
+      "start": 301.79998779296875,
+      "end": 310.79998779296875,
+      "text": "De skal bl.a. arbejde mindst 10-12 timer i ugen, ved siden af deres studier.",
+      "whisperText": "De skal bl.a. arbejde mindst 10-12 timer i ugen ved siden af deres studier",
+      "textSource": "official"
+    },
+    {
+      "id": 33,
+      "start": 311.7200012207031,
+      "end": 326.7200012207031,
+      "text": "Gennem tiden har SU’en altså udviklet sig fra at være noget, man kun gav til særligt økonomisk trængende studerende, til at være en ret som alle studerende har.",
+      "whisperText": "Gennem tiden har SU'en altså udviklet sig fra at være noget man kun gav til særligt økonomisk trængende studerende, til at være en ret som alle studerende har",
+      "textSource": "official"
+    },
+    {
+      "id": 34,
+      "start": 327.7200012207031,
+      "end": 338.7200012207031,
+      "text": "De fleste danskere synes at SU’en er en god ide, der giver alle unge lige mulighed for at tage en uddannelse.",
+      "whisperText": "De fleste danskere synes at SU'en er en god idé, der giver alle unge lige mulighed for at tage en uddannelse",
+      "textSource": "official"
+    },
+    {
+      "id": 35,
+      "start": 339.6400146484375,
+      "end": 350.6400146484375,
+      "text": "Men der er også nogle, der mener at SU-satsen er for høj, og helt eller delvist burde omlægges til et lån.",
+      "whisperText": "Men der er også nogen der mener at SU-satsen er for høj og helt eller delvist burde omlægges til et lån",
+      "textSource": "official"
+    },
+    {
+      "id": 36,
+      "start": 351.6400146484375,
+      "end": 364.6400146484375,
+      "text": "For et par år siden nedsatte Folketinget et ekspertudvalg, der skulle ”gentænke” SU-systemet og komme med forslag til, hvordan det kan ændres.",
+      "whisperText": "For et par år siden nedsatte Folketinget et ekspertudvalg der skulle gentænke SU-systemet og komme med forslag til hvordan det kan ændres",
+      "textSource": "official"
+    },
+    {
+      "id": 37,
+      "start": 365.55999755859375,
+      "end": 380.55999755859375,
+      "text": "De foreslog en række ændringer, men det mest omdiskuterede forslag var, at fjerne SU’en på kandidatuddannelser, og omlægge den til et lån i stedet.",
+      "whisperText": "De foreslog en række ændringer, men det mest omdiskuterede forslag var at fjerne SU'en på kandidatuddannelser og omlægge den til et lån i stedet",
+      "textSource": "official"
+    },
+    {
+      "id": 38,
+      "start": 381.55999755859375,
+      "end": 393.55999755859375,
+      "text": "Det mødte stor modstand blandt de studerende, og regeringen var hurtige til at melde ud, at det ikke ville blive indført.",
+      "whisperText": "Det mødte stor modstand blandt de studerende og regeringen var hurtige til at melde ud at det ikke ville blive indført",
+      "textSource": "official"
+    },
+    {
+      "id": 39,
+      "start": 394.4800109863281,
+      "end": 402.4800109863281,
+      "text": "Danmarks SU-system er altså helt unikt. Selv når man sammenligner med Sverige og Norge.",
+      "whisperText": "Danmarks SU-system er altså helt unikt, selv når man sammenligner med Sverige og Norge",
+      "textSource": "official"
+    },
+    {
+      "id": 40,
+      "start": 403.4800109863281,
+      "end": 417.4800109863281,
+      "text": "I Sverige og Norge får de studerende ikke lige så mange penge foræret, men kan i stedet låne flere penge med meget fordelagtige renter og tilbagebetalingsordninger.",
+      "whisperText": "I Sverige og Norge får de studerende ikke lige så mange penge for æret, men kan i stedet låne flere penge med meget fordelagtige renter og tilbagebetalingsordninger",
+      "textSource": "official"
+    },
+    {
+      "id": 41,
+      "start": 418.3999938964844,
+      "end": 425.3999938964844,
+      "text": "Det var alt for denne episode. Jeg håber du er blevet klogere på det danske SU-system.",
+      "whisperText": "Det var alt for denne episode, jeg håber du er blevet klogere på det danske SU-system",
+      "textSource": "official"
+    },
+    {
+      "id": 42,
+      "start": 426.3999938964844,
+      "end": 429.3999938964844,
+      "text": "Du kan støtte podcasten på www.buymeacoff.ee/danskioererne.dk.",
+      "whisperText": "Du kan støtte podcasten på Bymia Coffee",
+      "textSource": "official"
+    },
+    {
+      "id": 43,
+      "start": 430.3999938964844,
+      "end": 432.3999938964844,
+      "text": "Tak fordi du lyttede med.",
+      "whisperText": "Tak fordi du lyttede med",
+      "textSource": "official"
+    }
+  ]
+}

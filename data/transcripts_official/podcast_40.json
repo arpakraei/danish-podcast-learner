@@ -1,0 +1,578 @@
+{
+  "text": "Hej, og velkommen til ”Dansk i ørerne”. I denne episode vil jeg tale lidt om danske navne. Jeg vil forklare forskellen på fornavne, mellemnavne og efternavne, hvilke navne der er mest populære i Danmark, og hvilke traditioner der er omkring efternavne, når man bliver gift. Du kan finde teksten til episoden på podcastens hjemmeside. På www.buymeacoff.ee/danskioererne kan du finde ordlister og opgaver til episoderne, samt støtte podcasten.\n\nEt fornavn er det første navn, du har. Fx er mit fornavn Sofie. Et efternavn er det sidste navn du har. Mellemnavne er alle de navne, der hverken er fornavne eller efternavne. Fx kan man hedde Sofie Østergaard Hansen. Så er Sofie fornavnet, Østergaard er mellemnavnet og Hansen er efternavnet. Man kan godt have flere fornavne og mellemnavne, men man kan kun have ét efternavn. Der er også mange, der slet ikke har noget mellemnavn. Fx kan man hedde Sofie Hansen. Når forældre skal navngive deres børn, så vælger man ofte et mellemnavn og et efternavn, hvor det ene kommer fra moren og det andet fra faren. I dag er der ikke nogen særlige traditioner for, om det er farens eller morens navn, der skal være efternavnet. Man vælger typisk rækkefølgen på navnene ud fra hvad der lyder godt. Mange danske efternavne slutter på ”-sen”. Fx Jensen, Hansen og Andersen. -Sen-efternavne vil som regel være efternavnet, mens det andet navn bliver mellemnavnet.\n\nHvis man går tilbage til middelalderen, så brugte de fleste danskere kun fornavne. Kun de adelige havde efternavne. I år 1526 gjorde den danske konge det faktisk til lov, at adelige familier skulle have et efternavn. Adelige familier andre steder i Europa havde nemlig efternavne, og man ønskede at de danske adelige familier skulle være på samme niveau. Alle andre danskere i 1500-tallet havde også efternavne, men på en anden måde end vi kender til i dag. Forældre kunne bl.a. vælge at bruge farens fornavn og bruge det som efternavn til deres børn. En mand, der hed Anders, kunne fx bruge ”Anderssøn” og ”Andersdatter” til henholdsvis sin søn og sin datter. Andre fik tildelt et efternavn efter deres arbejde. Fx kunne man hedde Anders Smed eller Jens Bager.\n\nDisse traditioner betød at utrolig mange danskere havde de samme efternavne, mens der stadig var nogle danskere, der slet ikke havde noget efternavn. I år 1828 besluttede staten at alle danskere skulle have et efternavn, og at døtre og sønner skulle have det samme efternavn. Danskerne fik frit valg til at vælge deres efternavn. Nogle valgte et efternavn, der var opkaldt efter deres gård, fx Nørgaard og Vestergaard, som er ret almindelige efternavne i dag. Mange valgte at holde fast i de gamle traditioner, og derfor hedder så mange mennesker Jensen, Sørensen, Hansen, Larsen osv. i dag.\n\nDe seneste to årtier har en tendens udviklet sig, hvor det er mere populært at have unikke navne. Det gælder både fornavne og efternavne. Derfor har man set et fald i hvor mange danskere, der har de klassiske ”sen-efternavne”. Der er også færre der får det samme fornavn. I 1997 var der fx 969 piger, der fik navnet Cecilie, som var det mest populære pigenavn det år. I 2021 var det mest populære pigenavn Alma, men kun 482 piger fik det navn. Der findes en lang liste med godkendte for- og efternavne. Hvis man ønsker at bruge et navn til sit barn, der ikke står på listen, så skal man søge godkendelse. Langt de fleste navne bliver godkendt, men hvis det bliver vurderet som værende upassende eller at det vil være en ulempe for barnet, så bliver ansøgningen afvist.\n\nDet er meget forskelligt, hvordan par gør når de bliver gift. Før i tiden var der meget faste traditioner omkring navneskift ved ægteskab. Det var nemlig en tradition, at kvinden tog mandens efternavn. I dag er det helt normalt, at manden og kvinden tager et af modpartens navne, men samtidig beholder et eller flere af sine egne. Det er også normalt at den ene part tager den andens efternavn, uden at beholde sine gamle navne. Nogle par ændrer slet ikke deres efternavne når de bliver gift.\n\nDu kan altid skifte både fornavn, mellemnavn og efternavn, hvis du vil. Du kan vælge blandt alle godkendte fornavne. Med efternavne er det lidt anderledes. Der findes en liste med frie efternavne, som alle kan benytte. Hvis et efternavn er sjældent, og mindre end 2000 personer har efternavnet, så er det et beskyttet efternavn. Hvis efternavnet ikke findes i din slægt, så skal du bede om tilladelse fra alle andre bærere af det beskyttede efternavn, for at få lov til at bruge det. Det koster 518 kr. at ændre sit navn.\n\nDet var alt for denne episode. Jeg håber du er blevet klogere på danske navne. Tak fordi du lyttede med!",
+  "language": "danish",
+  "duration": 494.07000732421875,
+  "textSource": "official",
+  "matchRatio": 0.937,
+  "alignedAt": "2026-12-11T06:10:33.800Z",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0,
+      "end": 7.5,
+      "text": "Dansk i ørene",
+      "whisperText": "Dansk i ørene",
+      "textSource": "whisper"
+    },
+    {
+      "id": 1,
+      "start": 9.5,
+      "end": 13.5,
+      "text": "Hej, og velkommen til ”Dansk i ørerne”.",
+      "whisperText": "Hej og velkommen til Dansk i ørerne",
+      "textSource": "official"
+    },
+    {
+      "id": 2,
+      "start": 14,
+      "end": 19,
+      "text": "I denne episode vil jeg tale lidt om danske navne.",
+      "whisperText": "I denne episode vil jeg tale lidt om danske navne",
+      "textSource": "official"
+    },
+    {
+      "id": 3,
+      "start": 19.5,
+      "end": 26,
+      "text": "Jeg vil forklare forskellen på fornavne, mellemnavne og efternavne,",
+      "whisperText": "Jeg vil forklare forskellen på fornavne, mellemnavne og efternavne",
+      "textSource": "official"
+    },
+    {
+      "id": 4,
+      "start": 26,
+      "end": 30,
+      "text": "hvilke navne der er mest populære i Danmark,",
+      "whisperText": "Hvilke navne der er mest populære i Danmark",
+      "textSource": "official"
+    },
+    {
+      "id": 5,
+      "start": 30.5,
+      "end": 37,
+      "text": "og hvilke traditioner der er omkring efternavne, når man bliver gift.",
+      "whisperText": "Og hvilke traditioner der er omkring efternavne, når man bliver gift",
+      "textSource": "official"
+    },
+    {
+      "id": 6,
+      "start": 37.5,
+      "end": 42,
+      "text": "Du kan finde teksten til episoden på podcastens hjemmeside.",
+      "whisperText": "Du kan finde teksten til episoden på podcastens hjemmeside",
+      "textSource": "official"
+    },
+    {
+      "id": 7,
+      "start": 42.5,
+      "end": 51,
+      "text": "På www.buymeacoff.ee/danskioererne kan du finde ordlister og opgaver til episoderne, samt støtte podcasten.",
+      "whisperText": "På By Mia Coffee kan du finde ordlister og opgaver til episoderne, samt støtte podcasten",
+      "textSource": "official"
+    },
+    {
+      "id": 8,
+      "start": 52,
+      "end": 56,
+      "text": "Et fornavn er det første navn, du har.",
+      "whisperText": "Et fornavn er det første navn du har",
+      "textSource": "official"
+    },
+    {
+      "id": 9,
+      "start": 57,
+      "end": 60,
+      "text": "Fx er mit fornavn Sofie.",
+      "whisperText": "For eksempel er mit fornavn Sofie",
+      "textSource": "official"
+    },
+    {
+      "id": 10,
+      "start": 61,
+      "end": 64,
+      "text": "Et efternavn er det sidste navn du har.",
+      "whisperText": "Et efternavn er det sidste navn du har",
+      "textSource": "official"
+    },
+    {
+      "id": 11,
+      "start": 65,
+      "end": 71,
+      "text": "Mellemnavne er alle de navne, der hverken er fornavne eller efternavne.",
+      "whisperText": "Mellemnavne er alle de navne, der hverken er fornavne eller efternavne",
+      "textSource": "official"
+    },
+    {
+      "id": 12,
+      "start": 72,
+      "end": 77,
+      "text": "Fx kan man hedde Sofie Østergaard Hansen.",
+      "whisperText": "For eksempel kan man hedde Sofie Østergaard Hansen",
+      "textSource": "official"
+    },
+    {
+      "id": 13,
+      "start": 77,
+      "end": 85,
+      "text": "Så er Sofie fornavnet, Østergaard er mellemnavnet og Hansen er efternavnet.",
+      "whisperText": "Så er Sofie fornavnet, Østergaard er mellemnavnet og Hansen er efternavnet",
+      "textSource": "official"
+    },
+    {
+      "id": 14,
+      "start": 87,
+      "end": 95,
+      "text": "Man kan godt have flere fornavne og mellemnavne, men man kan kun have ét efternavn.",
+      "whisperText": "Man kan godt have flere fornavne og mellemnavne, men man kan kun have ét efternavn",
+      "textSource": "official"
+    },
+    {
+      "id": 15,
+      "start": 96,
+      "end": 100,
+      "text": "Der er også mange, der slet ikke har noget mellemnavn.",
+      "whisperText": "Der er også mange, der slet ikke har noget mellemnavn",
+      "textSource": "official"
+    },
+    {
+      "id": 16,
+      "start": 101,
+      "end": 104,
+      "text": "Fx kan man hedde Sofie Hansen.",
+      "whisperText": "For eksempel kan man hedde Sofie Hansen",
+      "textSource": "official"
+    },
+    {
+      "id": 17,
+      "start": 104,
+      "end": 112,
+      "text": "Når forældre skal navngive deres børn, så vælger man ofte et mellemnavn og et efternavn,",
+      "whisperText": "Når forældre skal navngive deres børn, så vælger man ofte et mellemnavn og et efternavn",
+      "textSource": "official"
+    },
+    {
+      "id": 18,
+      "start": 113,
+      "end": 117,
+      "text": "hvor det ene kommer fra moren og det andet fra faren.",
+      "whisperText": "Hvor det ene kommer fra moren og det andet fra faren",
+      "textSource": "official"
+    },
+    {
+      "id": 19,
+      "start": 118,
+      "end": 128,
+      "text": "I dag er der ikke nogen særlige traditioner for, om det er farens eller morens navn, der skal være efternavnet.",
+      "whisperText": "I dag er der ikke nogen særlige traditioner for, om det er farens eller morens navn, der skal være efternavnet",
+      "textSource": "official"
+    },
+    {
+      "id": 20,
+      "start": 128,
+      "end": 133,
+      "text": "Man vælger typisk rækkefølgen på navnene ud fra hvad der lyder godt.",
+      "whisperText": "Man vælger typisk rækkefølgen på navnene, ud fra hvad der lyder godt",
+      "textSource": "official"
+    },
+    {
+      "id": 21,
+      "start": 134,
+      "end": 137,
+      "text": "Mange danske efternavne slutter på ”-sen”.",
+      "whisperText": "Mange danske efternavne slutter på søn",
+      "textSource": "official"
+    },
+    {
+      "id": 22,
+      "start": 138,
+      "end": 142,
+      "text": "Fx Jensen, Hansen og Andersen.",
+      "whisperText": "For eksempel Jensen, Hansen og Andersen",
+      "textSource": "official"
+    },
+    {
+      "id": 23,
+      "start": 143,
+      "end": 150,
+      "text": "-Sen-efternavne vil som regel være efternavnet, mens det andet navn bliver mellemnavnet.",
+      "whisperText": "Søn-efternavne vil som regel være efternavnet, mens det andet navn bliver mellemnavnet",
+      "textSource": "official"
+    },
+    {
+      "id": 24,
+      "start": 150,
+      "end": 157,
+      "text": "Hvis man går tilbage til middelalderen, så brugte de fleste danskere kun fornavne.",
+      "whisperText": "Hvis man går tilbage til middelalderen, så brugte de fleste danskere kun fornavne",
+      "textSource": "official"
+    },
+    {
+      "id": 25,
+      "start": 158,
+      "end": 162,
+      "text": "Kun de adelige havde efternavne.",
+      "whisperText": "Kun de adelige havde efternavne",
+      "textSource": "official"
+    },
+    {
+      "id": 26,
+      "start": 162,
+      "end": 171,
+      "text": "I år 1526 gjorde den danske konge det faktisk til lov, at adelige familier skulle have et efternavn.",
+      "whisperText": "I år 1526 gjorde den danske konge det faktisk til lov, at adelige familier skulle have et efternavn",
+      "textSource": "official"
+    },
+    {
+      "id": 27,
+      "start": 172,
+      "end": 178,
+      "text": "Adelige familier andre steder i Europa havde nemlig efternavne,",
+      "whisperText": "Adelige familier andre steder i Europa havde nemlig efternavne",
+      "textSource": "official"
+    },
+    {
+      "id": 28,
+      "start": 179,
+      "end": 183,
+      "text": "og man ønskede at de danske adelige",
+      "whisperText": "Og man ønskede, at de danske adelige havde et efternavn",
+      "textSource": "official"
+    },
+    {
+      "id": 29,
+      "start": 183,
+      "end": 188,
+      "text": "familier",
+      "whisperText": "Adelige familier andre steder i Europa havde nemlig efternavne",
+      "textSource": "official"
+    },
+    {
+      "id": 30,
+      "start": 189,
+      "end": 195,
+      "text": "skulle være på samme niveau.",
+      "whisperText": "Og man ønskede, at de danske adelige familier skulle være på samme niveau",
+      "textSource": "official"
+    },
+    {
+      "id": 31,
+      "start": 196,
+      "end": 206,
+      "text": "Alle andre danskere i 1500-tallet havde også efternavne, men på en anden måde end vi kender til i dag.",
+      "whisperText": "Alle andre danskere i 1500-tallet havde også efternavne, men på en anden måde end vi kender til i dag",
+      "textSource": "official"
+    },
+    {
+      "id": 32,
+      "start": 207,
+      "end": 216,
+      "text": "Forældre kunne bl.a. vælge at bruge farens fornavn og bruge det som efternavn til deres børn.",
+      "whisperText": "Forældre kunne blandt andet vælge at bruge farens fornavn og bruge det som efternavn til deres børn",
+      "textSource": "official"
+    },
+    {
+      "id": 33,
+      "start": 217,
+      "end": 228,
+      "text": "En mand, der hed Anders, kunne fx bruge ”Anderssøn” og ”Andersdatter” til henholdsvis sin søn og sin datter.",
+      "whisperText": "En mand der hed Anders, kunne for eksempel bruge Anders søn og Anders datter til henholdsvis sin søn og sin datter",
+      "textSource": "official"
+    },
+    {
+      "id": 34,
+      "start": 229,
+      "end": 233,
+      "text": "Andre fik tildelt et efternavn efter deres arbejde.",
+      "whisperText": "Andre fik tildelt et efternavn efter deres arbejde",
+      "textSource": "official"
+    },
+    {
+      "id": 35,
+      "start": 233,
+      "end": 239,
+      "text": "Fx kunne man hedde Anders Smed eller Jens Bager.",
+      "whisperText": "For eksempel kunne man hedde Anders Smed eller Jens Bager",
+      "textSource": "official"
+    },
+    {
+      "id": 36,
+      "start": 240,
+      "end": 247,
+      "text": "Disse traditioner betød at utrolig mange danskere havde de samme efternavne,",
+      "whisperText": "Disse traditioner betød, at utrolig mange danskere havde de samme efternavne",
+      "textSource": "official"
+    },
+    {
+      "id": 37,
+      "start": 248,
+      "end": 253,
+      "text": "mens der stadig var nogle danskere, der slet ikke havde noget efternavn.",
+      "whisperText": "Mens der stadig var nogle danskere, der slet ikke havde noget efternavn",
+      "textSource": "official"
+    },
+    {
+      "id": 38,
+      "start": 254,
+      "end": 261,
+      "text": "I år 1828 besluttede staten at alle danskere skulle have et efternavn,",
+      "whisperText": "I år 1828 besluttede staten, at alle danskere skulle have et efternavn",
+      "textSource": "official"
+    },
+    {
+      "id": 39,
+      "start": 262,
+      "end": 267,
+      "text": "og at døtre og sønner skulle have det samme efternavn.",
+      "whisperText": "Og at døtre og sønner skulle have det samme efternavn",
+      "textSource": "official"
+    },
+    {
+      "id": 40,
+      "start": 268,
+      "end": 272,
+      "text": "Danskerne fik frit valg til at vælge deres efternavn.",
+      "whisperText": "Danskerne fik frit valg til at vælge deres efternavn",
+      "textSource": "official"
+    },
+    {
+      "id": 41,
+      "start": 273,
+      "end": 278,
+      "text": "Nogle valgte et efternavn, der var opkaldt efter deres gård, fx Nørgaard",
+      "whisperText": "Nogle valgte et efternavn, der var opkaldt efter deres gård",
+      "textSource": "official"
+    },
+    {
+      "id": 42,
+      "start": 278,
+      "end": 285,
+      "text": "og Vestergaard, som er ret almindelige efternavne i dag.",
+      "whisperText": "For eksempel Nørregård og Vestergaard, som er ret almindelige efternavne i dag",
+      "textSource": "official"
+    },
+    {
+      "id": 43,
+      "start": 286,
+      "end": 289,
+      "text": "Mange valgte at holde fast i de gamle traditioner,",
+      "whisperText": "Mange valgte at holde fast i de gamle traditioner",
+      "textSource": "official"
+    },
+    {
+      "id": 44,
+      "start": 290,
+      "end": 298,
+      "text": "og derfor hedder så mange mennesker Jensen, Sørensen, Hansen, Larsen osv. i dag.",
+      "whisperText": "Og derfor hedder så mange mennesker Jensen, Sørensen, Hansen, Larsen osv. i dag",
+      "textSource": "official"
+    },
+    {
+      "id": 45,
+      "start": 299,
+      "end": 308,
+      "text": "De seneste to årtier har en tendens udviklet sig, hvor det er mere populært at have unikke navne.",
+      "whisperText": "De seneste to årtier har en tendens udviklet sig, hvor det er mere populært at have unikke navne",
+      "textSource": "official"
+    },
+    {
+      "id": 46,
+      "start": 309,
+      "end": 312,
+      "text": "Det gælder både fornavne og efternavne.",
+      "whisperText": "Det gælder både fornavne og efternavne",
+      "textSource": "official"
+    },
+    {
+      "id": 47,
+      "start": 313,
+      "end": 320,
+      "text": "Derfor har man set et fald i hvor mange danskere, der har de klassiske ”sen-efternavne”.",
+      "whisperText": "Derfor har man set et fald i, hvor mange danskere, der har de klassiske søn-efternavne",
+      "textSource": "official"
+    },
+    {
+      "id": 48,
+      "start": 321,
+      "end": 325,
+      "text": "Der er også færre der får det samme fornavn.",
+      "whisperText": "Der er også færgere, der får det samme fornavn",
+      "textSource": "official"
+    },
+    {
+      "id": 49,
+      "start": 326,
+      "end": 339,
+      "text": "I 1997 var der fx 969 piger, der fik navnet Cecilie, som var det mest populære pigenavn det år.",
+      "whisperText": "I 1997 var der for eksempel 969 piger, der fik navnet Cecilie, som var det mest populære pigenavn det år",
+      "textSource": "official"
+    },
+    {
+      "id": 50,
+      "start": 340,
+      "end": 350,
+      "text": "I 2021 var det mest populære pigenavn Alma, men kun 482 piger fik det navn.",
+      "whisperText": "I 2021 var det mest populære pigenavn Alma, men kun 482 piger fik det navn",
+      "textSource": "official"
+    },
+    {
+      "id": 51,
+      "start": 351,
+      "end": 356,
+      "text": "Der findes en lang liste med godkendte for- og efternavne.",
+      "whisperText": "Der findes en lang liste med godkendte for- og efternavne",
+      "textSource": "official"
+    },
+    {
+      "id": 52,
+      "start": 357,
+      "end": 365,
+      "text": "Hvis man ønsker at bruge et navn til sit barn, der ikke står på listen, så skal man søge godkendelse.",
+      "whisperText": "Hvis man ønsker at bruge et navn til sit barn, der ikke står på listen, så skal man søge godkendelse",
+      "textSource": "official"
+    },
+    {
+      "id": 53,
+      "start": 366,
+      "end": 373,
+      "text": "Langt de fleste navne bliver godkendt, men hvis det bliver vurderet som værende upassende",
+      "whisperText": "Langt de fleste navne bliver godkendt, men hvis det bliver vurderet som værende upassende",
+      "textSource": "official"
+    },
+    {
+      "id": 54,
+      "start": 374,
+      "end": 379,
+      "text": "eller at det vil være en ulempe for barnet, så bliver ansøgningen afvist.",
+      "whisperText": "eller at det vil være en ulempe for barnet, så bliver ansøgningen afvist",
+      "textSource": "official"
+    },
+    {
+      "id": 55,
+      "start": 380,
+      "end": 386,
+      "text": "Det er meget forskelligt, hvordan par gør når de bliver gift.",
+      "whisperText": "Det er meget forskelligt, hvordan par gør, når de bliver gift",
+      "textSource": "official"
+    },
+    {
+      "id": 56,
+      "start": 387,
+      "end": 393,
+      "text": "Før i tiden var der meget faste traditioner omkring navneskift ved ægteskab.",
+      "whisperText": "Før i tiden var der meget faste traditioner omkring navneskift ved ægteskab",
+      "textSource": "official"
+    },
+    {
+      "id": 57,
+      "start": 394,
+      "end": 399,
+      "text": "Det var nemlig en tradition, at kvinden tog mandens efternavn.",
+      "whisperText": "Det var nemlig en tradition, at kvinden tog mandens efternavn",
+      "textSource": "official"
+    },
+    {
+      "id": 58,
+      "start": 400,
+      "end": 411,
+      "text": "I dag er det helt normalt, at manden og kvinden tager et af modpartens navne, men samtidig beholder et eller flere af sine egne.",
+      "whisperText": "I dag er det helt normalt, at manden og kvinden tager et af modpartens navne, men samtidig beholder et eller flere af sine egne",
+      "textSource": "official"
+    },
+    {
+      "id": 59,
+      "start": 412,
+      "end": 420,
+      "text": "Det er også normalt at den ene part tager den andens efternavn, uden at beholde sine gamle navne.",
+      "whisperText": "Det er også normalt, at den ene part tager den andens efternavn, uden at beholde sine gamle navne",
+      "textSource": "official"
+    },
+    {
+      "id": 60,
+      "start": 421,
+      "end": 426,
+      "text": "Nogle par ændrer slet ikke deres efternavne når de bliver gift.",
+      "whisperText": "Nogle par ændrer slet ikke deres efternavne, når de bliver gift",
+      "textSource": "official"
+    },
+    {
+      "id": 61,
+      "start": 426,
+      "end": 432,
+      "text": "Du kan altid skifte både fornavn, mellemnavn og efternavn, hvis du vil.",
+      "whisperText": "Du kan altid skifte både fornavn, mellemnavn og efternavn, hvis du vil",
+      "textSource": "official"
+    },
+    {
+      "id": 62,
+      "start": 433,
+      "end": 436,
+      "text": "Du kan vælge blandt alle godkendte fornavne.",
+      "whisperText": "Du kan vælge blandt alle godkendte fornavne",
+      "textSource": "official"
+    },
+    {
+      "id": 63,
+      "start": 437,
+      "end": 440,
+      "text": "Med efternavne er det lidt anderledes.",
+      "whisperText": "Med efternavne er det lidt anderledes",
+      "textSource": "official"
+    },
+    {
+      "id": 64,
+      "start": 441,
+      "end": 446,
+      "text": "Der findes en liste med frie efternavne, som alle kan benytte.",
+      "whisperText": "Der findes en liste med frie efternavne, som alle kan benytte",
+      "textSource": "official"
+    },
+    {
+      "id": 65,
+      "start": 447,
+      "end": 457,
+      "text": "Hvis et efternavn er sjældent, og mindre end 2000 personer har efternavnet, så er det et beskyttet efternavn.",
+      "whisperText": "Hvis et efternavn er sjældent og mindre end 2000 personer har efternavnet, så er det et beskyttet efternavn",
+      "textSource": "official"
+    },
+    {
+      "id": 66,
+      "start": 458,
+      "end": 470,
+      "text": "Hvis efternavnet ikke findes i din slægt, så skal du bede om tilladelse fra alle andre bærere af det beskyttede efternavn, for at få lov til at bruge det.",
+      "whisperText": "Hvis efternavnet ikke findes i din slægt, så skal du bede om tilladelse fra alle bærere af det beskyttede efternavn, for at få lov til at bruge det",
+      "textSource": "official"
+    },
+    {
+      "id": 67,
+      "start": 471,
+      "end": 475,
+      "text": "Det koster 518 kr. at ændre sit navn.",
+      "whisperText": "Det koster 518 kr. at ændre sit navn",
+      "textSource": "official"
+    },
+    {
+      "id": 68,
+      "start": 476,
+      "end": 478,
+      "text": "Det var alt for denne episode.",
+      "whisperText": "Det var alt for denne episode",
+      "textSource": "official"
+    },
+    {
+      "id": 69,
+      "start": 479,
+      "end": 482,
+      "text": "Jeg håber du er blevet klogere på danske navne.",
+      "whisperText": "Jeg håber du er blevet klogere på danske navne",
+      "textSource": "official"
+    },
+    {
+      "id": 70,
+      "start": 483,
+      "end": 485,
+      "text": "Tak fordi du lyttede med!",
+      "whisperText": "Tak fordi du lyttede med",
+      "textSource": "official"
+    }
+  ]
+}

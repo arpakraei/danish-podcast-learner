@@ -1,0 +1,314 @@
+{
+  "text": "Hej, og velkommen til ”Dansk i ørerne”. I denne episode vil jeg fortælle om en af de mest populære madvarer i Danmark, nemlig kartoflen. Du kan finde teksten til episoden på podcastens hjemmeside. På www.buymeacoff.ee/danskioererne kan du støtte podcasten.\n\nKartofler er en af jordens mest dyrkede afgrøder. Kartoflen er egentlig en grøntsag, men pga. dens høje kulhydratindhold kategoriserer Fødevarestyrelsen den i samme kategori som ris, pasta og gryn. Fødevarestyrelsen anbefaler danskerne at spise kartofler ofte. Kartofler indeholder mindre fedt end hvede, og mere protein end majs. Kartoflen er en god kilde til vitamin B, C og K, samt forskellige vigtige mineraler.\n\nDe kartofler, der dyrkes i dag, stammer oprindeligt fra Sydamerika. Da Spanien invaderede Sydamerika, opdagede de at kartoflen både var billig og let at gro. De forsøgte at udbrede kartoflen hjemme i Europa, men det var en helt anden kartoffelsort end vi kender i dag, og den var ikke populær hos europæerne.\n\nKartoflen kom til Danmark i starten af 1700-tallet med franske og tyske indvandrere. Danskerne mente ikke at kartoflerne var egnede til menneskeføde, og brugte den i stedet som grisefoder. Det var faktisk ikke på grund af smagen, at danskerne valgte kartoflen fra. Det var faktisk primært pga. religion. Danskerne var skeptiske ved at kartoflen gror under jorden, da det er der djævlen hører til. De danske præster fremhævede også, at kartoflen ikke er nævnt i biblen. På et tidspunkt begyndte godsejerne at satse på kartoffeldyrkning, og efterhånden fulgte mange gårdejere efter. Kartoflen blev især vigtig for den fattige del af befolkningen. Den var nemlig meget let at gro, også i næringsfattig jord, og så kan den holde sig utroligt længe, hvis den opbevares korrekt. De fattige bønder kunne dermed gemme en god høst til dårligere tider.\n\nI gennemsnit spiser hver dansker 40 kilo kartofler om året! Tallet er dog faldende, og især de sidste 20 år har der været et fald i kartoffelindtaget. Hvis man er ekstra nysgerrig på kartoflen, så findes der faktisk et dansk kartoffelmuseum! Det ligger på Fyn og hedder ”Danmarks Kartoffel Museum”. Der findes mange dejlige danske retter, hvor kartoflen indgår som kulhydratkilde. Jeg vil især anbefale at spise nye, danske kartofler. De sælges primært i maj, juni og juli måned. De er typisk mindre end andre kartofler, og skrællen er papirstynd og sidder løst. Nye kartofler har en mere frisk og grøntsagsagtig smag, og er ofte en smule sødere end almindelige kartofler. De kan nydes med en helt simpel tilberedning. Man vasker den tynde skræl af og koger kartoflerne. Herefter drysser man lidt salt på, og lader en klat hvidløgssmør smelte på de varme, kogte kartofler. Det smager af dansk sommer!\n\nDet var alt for denne episode. Jeg håber du blev klogere på kartoflen, og måske er blevet fristet til at spise de dejlige danske kartofler, der sælges i supermarkedet. Tak fordi du lyttede med.",
+  "language": "danish",
+  "duration": 328.6300048828125,
+  "textSource": "official",
+  "matchRatio": 0.941,
+  "alignedAt": "2026-12-11T06:10:33.848Z",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0,
+      "end": 14,
+      "text": "Hej, og velkommen til ”Dansk i ørerne”.",
+      "whisperText": "Hej og velkommen til Dansk I Ørene.",
+      "textSource": "official"
+    },
+    {
+      "id": 1,
+      "start": 14,
+      "end": 24,
+      "text": "I denne episode vil jeg fortælle om en af de mest populære madvarer i Danmark, nemlig kartoflen.",
+      "whisperText": "I denne episode vil jeg fortælle om en af de mest populære madvarer i Danmark, nemlig kartoflen.",
+      "textSource": "official"
+    },
+    {
+      "id": 2,
+      "start": 24,
+      "end": 30,
+      "text": "Du kan finde teksten til episoden på podcastens hjemmeside.",
+      "whisperText": "Du kan finde teksten til episoden på podcastens hjemmeside.",
+      "textSource": "official"
+    },
+    {
+      "id": 3,
+      "start": 30,
+      "end": 35,
+      "text": "På www.buymeacoff.ee/danskioererne kan du støtte podcasten.",
+      "whisperText": "På buymeacoffee kan du støtte podcasten.",
+      "textSource": "official"
+    },
+    {
+      "id": 4,
+      "start": 35,
+      "end": 41,
+      "text": "Kartofler er en af jordens mest dyrkede afgrøder.",
+      "whisperText": "Kartofler er en af jordens mest dyrkede afgrøder.",
+      "textSource": "official"
+    },
+    {
+      "id": 5,
+      "start": 41,
+      "end": 58,
+      "text": "Kartoflen er egentlig en grøntsag, men pga. dens høje kulhydratindhold kategoriserer Fødevarestyrelsen den i samme kategori som ris, pasta og gryn.",
+      "whisperText": "Kartoflen er egentlig en grønsag, men på grund af dens høje koldhydratindhold kategoriserer Fødevarestyrelsen den i samme kategori som ris, pasta og grøn.",
+      "textSource": "official"
+    },
+    {
+      "id": 6,
+      "start": 58,
+      "end": 65,
+      "text": "Fødevarestyrelsen anbefaler danskerne at spise kartofler ofte.",
+      "whisperText": "Fødevarestyrelsen anbefaler danskerne at spise kartofler ofte.",
+      "textSource": "official"
+    },
+    {
+      "id": 7,
+      "start": 65,
+      "end": 73,
+      "text": "Kartofler indeholder mindre fedt end hvede, og mere protein end majs.",
+      "whisperText": "Kartofler indeholder mindre fedt end hvide og mere protein end majs.",
+      "textSource": "official"
+    },
+    {
+      "id": 8,
+      "start": 73,
+      "end": 84,
+      "text": "Kartoflen er en god kilde til vitamin B, C og K, samt forskellige vigtige mineraler.",
+      "whisperText": "Kartoflen er en god kilde til vitamin B, C og K samt forskellige vigtige mineraler.",
+      "textSource": "official"
+    },
+    {
+      "id": 9,
+      "start": 84,
+      "end": 91,
+      "text": "De kartofler, der dyrkes i dag, stammer oprindeligt fra Sydamerika.",
+      "whisperText": "De kartofler der dyrkes i dag stammer oprindeligt fra Sydamerika.",
+      "textSource": "official"
+    },
+    {
+      "id": 10,
+      "start": 91,
+      "end": 101,
+      "text": "Da Spanien invaderede Sydamerika, opdagede de at kartoflen både var billig og let at gro.",
+      "whisperText": "Da Spanien invaderede Sydamerika opdagede de at kartoflen var både billig og let at grue.",
+      "textSource": "official"
+    },
+    {
+      "id": 11,
+      "start": 101,
+      "end": 117,
+      "text": "De forsøgte at udbrede kartoflen hjemme i Europa, men det var en helt anden kartoffelsort end vi kender i dag, og den var ikke populær hos europæerne.",
+      "whisperText": "De forsøgte at udbrede kartoflen hjemme i Europa, men det var en helt anden kartofelsort end vi kender i dag og den var ikke populær hos europæerne.",
+      "textSource": "official"
+    },
+    {
+      "id": 12,
+      "start": 117,
+      "end": 126,
+      "text": "Kartoflen kom til Danmark i starten af 1700-tallet med franske og tyske indvandrere.",
+      "whisperText": "Kartoflen kom til Danmark i starten af 1700-tallet med franske og tyske indvandrere.",
+      "textSource": "official"
+    },
+    {
+      "id": 13,
+      "start": 126,
+      "end": 136,
+      "text": "Danskerne mente ikke at kartoflerne var egnede til menneskeføde, og brugte den i stedet som grisefoder.",
+      "whisperText": "Danskerne mente ikke at kartoflen var egnet til menneskeføde og brugte den i stedet som grisefoder.",
+      "textSource": "official"
+    },
+    {
+      "id": 14,
+      "start": 136,
+      "end": 145,
+      "text": "Det var faktisk ikke på grund af smagen, at danskerne valgte kartoflen fra.",
+      "whisperText": "Det var faktisk ikke på grund af smagen at danskerne valgte kartoflen fra.",
+      "textSource": "official"
+    },
+    {
+      "id": 15,
+      "start": 145,
+      "end": 150,
+      "text": "Det var faktisk primært pga. religion.",
+      "whisperText": "Det var faktisk primært på grund af religion.",
+      "textSource": "official"
+    },
+    {
+      "id": 16,
+      "start": 150,
+      "end": 159,
+      "text": "Danskerne var skeptiske ved at kartoflen gror under jorden, da det er der djævlen hører til.",
+      "whisperText": "Danskerne var skeptiske ved at kartoflen gror under jorden, da det er der djævlen hører til.",
+      "textSource": "official"
+    },
+    {
+      "id": 17,
+      "start": 159,
+      "end": 167,
+      "text": "De danske præster fremhævede også, at kartoflen ikke er nævnt i biblen.",
+      "whisperText": "De danske præster fremhævde også at kartoflen ikke er nævnt i Bibelen.",
+      "textSource": "official"
+    },
+    {
+      "id": 18,
+      "start": 167,
+      "end": 178,
+      "text": "På et tidspunkt begyndte godsejerne at satse på kartoffeldyrkning, og efterhånden fulgte mange gårdejere efter.",
+      "whisperText": "På et tidspunkt begyndte godsejerne at satse på kartofldyrkning og efterhånden fulgte mange gårdejere efter.",
+      "textSource": "official"
+    },
+    {
+      "id": 19,
+      "start": 178,
+      "end": 185,
+      "text": "Kartoflen blev især vigtig for den fattige del af befolkningen.",
+      "whisperText": "Kartoflen blev især vigtig for den fattige del af befolkningen.",
+      "textSource": "official"
+    },
+    {
+      "id": 20,
+      "start": 185,
+      "end": 197,
+      "text": "Den var nemlig meget let at gro, også i næringsfattig jord, og så kan den holde sig utroligt længe, hvis den opbevares korrekt.",
+      "whisperText": "Den var nemlig meget let at gro, også i næringsfattig jord, og så kan den holde sig utroligt længe, hvis den opbevares korrekt.",
+      "textSource": "official"
+    },
+    {
+      "id": 21,
+      "start": 197,
+      "end": 205,
+      "text": "De fattige bønder kunne dermed gemme en god høst til dårligere tider.",
+      "whisperText": "De fattige bønder kunne dermed gemme en god høst til dårligere tider.",
+      "textSource": "official"
+    },
+    {
+      "id": 22,
+      "start": 205,
+      "end": 212,
+      "text": "I gennemsnit spiser hver dansker 40 kilo kartofler om året!",
+      "whisperText": "I gennemsnit spiser hver dansker 40 kg kartofler om året.",
+      "textSource": "official"
+    },
+    {
+      "id": 23,
+      "start": 212,
+      "end": 222,
+      "text": "Tallet er dog faldende, og især de sidste 20 år har der været et fald i kartoffelindtaget.",
+      "whisperText": "Tallet er dog faldende, og især de sidste 20 år har der været et fald i kartoffelindtaget.",
+      "textSource": "official"
+    },
+    {
+      "id": 24,
+      "start": 222,
+      "end": 231,
+      "text": "Hvis man er ekstra nysgerrig på kartoflen, så findes der faktisk et dansk kartoffelmuseum!",
+      "whisperText": "Hvis man er ekstra nysgerrig på kartoflen, så findes der faktisk et dansk kartoffelmuseum.",
+      "textSource": "official"
+    },
+    {
+      "id": 25,
+      "start": 231,
+      "end": 237,
+      "text": "Det ligger på Fyn og hedder ”Danmarks Kartoffel Museum”.",
+      "whisperText": "Det ligger på Fyn og hedder Danmarks Kartoffelmuseum.",
+      "textSource": "official"
+    },
+    {
+      "id": 26,
+      "start": 237,
+      "end": 245,
+      "text": "Der findes mange dejlige danske retter, hvor kartoflen indgår som kulhydratkilde.",
+      "whisperText": "Der findes mange dejlige danske retter, hvor kartoflen indgår som kulhydratkilde.",
+      "textSource": "official"
+    },
+    {
+      "id": 27,
+      "start": 245,
+      "end": 251,
+      "text": "Jeg vil især anbefale at spise nye, danske kartofler.",
+      "whisperText": "Jeg vil især anbefale at spise nye danske kartofler.",
+      "textSource": "official"
+    },
+    {
+      "id": 28,
+      "start": 251,
+      "end": 257,
+      "text": "De sælges primært i maj, juni og juli måned.",
+      "whisperText": "De sælges primært i maj, juni og juli måned.",
+      "textSource": "official"
+    },
+    {
+      "id": 29,
+      "start": 257,
+      "end": 266,
+      "text": "De er typisk mindre end andre kartofler, og skrællen er papirstynd og sidder løst.",
+      "whisperText": "De er typisk mindre end andre kartofler, og skralden er papirstønd og sidder løst.",
+      "textSource": "official"
+    },
+    {
+      "id": 30,
+      "start": 266,
+      "end": 278,
+      "text": "Nye kartofler har en mere frisk og grøntsagsagtig smag, og er ofte en smule sødere end almindelige kartofler.",
+      "whisperText": "Nye kartofler har en mere frisk og grøntsagsagtig smag og er ofte en smule sødere end almindelige kartofler.",
+      "textSource": "official"
+    },
+    {
+      "id": 31,
+      "start": 278,
+      "end": 283,
+      "text": "De kan nydes med en helt simpel tilberedning.",
+      "whisperText": "De kan nydes med en helt simpel tilberedning.",
+      "textSource": "official"
+    },
+    {
+      "id": 32,
+      "start": 283,
+      "end": 289,
+      "text": "Man vasker den tynde skræl af og koger kartoflerne.",
+      "whisperText": "Man vasker den tynde skrald af og koger kartoflerne.",
+      "textSource": "official"
+    },
+    {
+      "id": 33,
+      "start": 289,
+      "end": 299,
+      "text": "Herefter drysser man lidt salt på, og lader en klat hvidløgssmør smelte på de varme, kogte kartofler.",
+      "whisperText": "Herefter drysser man lidt salt på og laver en klat hvidløgsmør smelte på de varme kokte kartofler.",
+      "textSource": "official"
+    },
+    {
+      "id": 34,
+      "start": 299,
+      "end": 302,
+      "text": "Det smager af dansk sommer!",
+      "whisperText": "Det smager af dansk sommer.",
+      "textSource": "official"
+    },
+    {
+      "id": 35,
+      "start": 302,
+      "end": 305,
+      "text": "Det var alt for denne episode.",
+      "whisperText": "Det var alt for denne episode.",
+      "textSource": "official"
+    },
+    {
+      "id": 36,
+      "start": 305,
+      "end": 317,
+      "text": "Jeg håber du blev klogere på kartoflen, og måske er blevet fristet til at spise de dejlige danske kartofler, der sælges i supermarkedet.",
+      "whisperText": "Jeg håber du blev klogere på kartoflen og måske er blevet fristet til at spise de dejlige danske kartofler, der sælges i supermarkedet.",
+      "textSource": "official"
+    },
+    {
+      "id": 37,
+      "start": 317,
+      "end": 319,
+      "text": "Tak fordi du lyttede med.",
+      "whisperText": "Tak fordi du lyttede med.",
+      "textSource": "official"
+    }
+  ]
+}

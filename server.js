@@ -141,17 +141,27 @@ app.post('/api/transcribe', async (req, res) => {
 
     console.log(`🎙️ Starting transcription for podcast ${podcastId}...`);
     
-    // Check if we already have transcript with timestamps
+    // Check if we already have transcript with timestamps.
+    // Prefer the official website text aligned to Whisper's timings
+    // (made by src/alignTranscripts.js), since Whisper mishears words.
     const transcriptPath = path.join(__dirname, 'data', 'transcripts', `podcast_${podcastId}.json`);
+    const officialPath = path.join(__dirname, 'data', 'transcripts_official', `podcast_${podcastId}.json`);
+    const cachedPath = fs.existsSync(officialPath) ? officialPath : transcriptPath;
     
-    if (fs.existsSync(transcriptPath)) {
-      console.log(`✅ Using cached transcript for podcast ${podcastId}`);
-      const cachedData = JSON.parse(fs.readFileSync(transcriptPath, 'utf-8'));
+    if (fs.existsSync(cachedPath)) {
+      console.log(`✅ Using cached transcript for podcast ${podcastId} (${cachedPath === officialPath ? 'official text' : 'Whisper text'})`);
+      const cachedData = JSON.parse(fs.readFileSync(cachedPath, 'utf-8'));
       
-      // Check if translation exists
+      // Attach Persian translations by segment id. Translations made before the
+      // switch to official text were translated from Whisper's text.
       const translation = loadTranslation(podcastId);
       if (translation) {
-        cachedData.segments = translation.segments;
+        const byId = new Map(translation.segments.map(s => [s.id, s.translation]));
+        cachedData.segments = cachedData.segments.map(s => ({
+          ...s,
+          translation: byId.get(s.id)
+        }));
+        cachedData.translationSource = translation.sourceText || 'whisper';
       }
       
       return res.json(cachedData);

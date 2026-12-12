@@ -1,0 +1,363 @@
+{
+  "text": "Hej, og velkommen til ”Dansk i ørerne”. I denne episode vil jeg fortælle om Danmarks Radio og ”public service”-konceptet. Du kan finde teksten til episoden på podcastens hjemmeside. Og hvis du bliver guldlytter på www.buymeacoff.ee/danskioererne kan du finde en ordliste og opgaver til episoden.\n\nDanmarks Radio forkortes ”DR”. Selskabet blev etableret helt tilbage i år 1925. Dengang hed det ”Statsradiofonien”. I første omgang blev det oprettet på forsøgsbasis, fordi staten ønskede at have monopol på at sende radio i Danmark. Efter et års forsøgsperiode, besluttede man at gøre radiokanalen permanent. Radioen blev finansieret gennem licensbetaling. Medielicens er en afgift, som staten opkræver. Alle, med adgang til internetforbindelse eller fjernsyn skulle betale medielicens. De første par år spillede radiokanalen primært klassisk musik, foredrag, gudstjenester og nyhedsudsendelser. Radiokanalen oprettede både et radioorkester og et børnekor, der kunne producere musik til radiokanalen. Gennem 1930’erne kom flere nye typer programmer på sendeplanen. Fx blev radioteater populært. Under 2. verdenskrig overtog den tyske besættelsesmagt kontrollen over radioen.\n\nEfter 2. verdenskrig begyndte Statsradiofonien at eksperimentere med at producere fjernsyn. De nye fjernsynsprogrammer blev hurtigt populære i befolkningen. I år 1959 kom der en ny radiolov, og i den forbindelse skiftede Statsradiofonien navn til Danmarks Radio. I år 1984 blev det tilladt at etablere lokale radiostationer, og DR fik for første gang konkurrence på radioområdet. I år 1988 blev tv-kanalen TV2 åbnet, og DR havde ikke længere monopol på tv.\n\nI dag har DR mange forskellige kanaler og funktioner, og det er ikke længere kun tv og radio. Der findes en lang række radiokanaler, der bl.a. sender musik i alle genrer, nyheder, underholdning og satire, dokumentarer og meget andet. Desuden producerer DR mange forskellige podcasts. DR har fire kanaler i fjernsynet: DR1, DR2, DR Ramasjang og DR Nyheder. DR Ramasjang er en kanal for børn, der blev etableret i år 2009. På DR’s hjemmeside kan man til enhver tid lytte til nye og gamle radio- og tv-programmer. Der ligger også et udvalg af danske og udenlandske film, som man kan se gratis.\n\nDR har hovedkontor i ”DR Byen” i København. Der arbejder omkring 2.500 mennesker i DR. Som tidligere nævnt, blev DR før i tiden delvist finansieret af medielicens, som alle danskere betalte. I 2018 blev danskerne opkrævet 2527 kr. årligt i medielicens. Der var mange, der kritiserede medielicensen, fordi den ikke tog hensyn til folks indkomst. En millionær betalte det samme, som en studerende og en pensionist. I år 2018 vedtog folketinget et nyt såkaldt medieforlig, hvor det blev bestemt at licens i stedet skulle betales gennem skatten. På den måde, bliver der nemlig taget hensyn til folks indkomst. Fra 2019-2021 blev licensen gradvist sænket, og fra år 2022 skulle danskerne ikke længere betale en selvstændig licensregning.\n\nPå DR’s hjemmeside kan du finde mange gode podcasts, nyhedsartikler og fjernsynsprogrammer. I DR’s nyhedspodcast, ”Genstart”, taler de også relativt langsomt og forklarer forskellige aktuelle danske- og udenlandske nyheder. Der er gode muligheder for at blive ved med at lytte til dansk, hvis denne podcast bliver for let for dig.\n\nDet var alt for denne episode. Du kan støtte podcasten på www.buymeacoff.ee/danskioererne. Tak fordi du lyttede med.",
+  "language": "danish",
+  "duration": 339.94000244140625,
+  "textSource": "official",
+  "matchRatio": 0.96,
+  "alignedAt": "2026-12-11T06:10:33.760Z",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0,
+      "end": 14,
+      "text": "Hej, og velkommen til ”Dansk i ørerne”.",
+      "whisperText": "Hej og velkommen til Dansk I Ørene",
+      "textSource": "official",
+      "translation": "سلام و خوش آمدید به \"دانمارکی در گوش‌ها\"."
+    },
+    {
+      "id": 1,
+      "start": 14,
+      "end": 23,
+      "text": "I denne episode vil jeg fortælle om Danmarks Radio og ”public service”-konceptet.",
+      "whisperText": "I denne episode vil jeg fortælle om Danmarks radio og public service konceptet",
+      "textSource": "official",
+      "translation": "در این قسمت می‌خواهم درباره رادیو دانمارک و مفهوم \"خدمات عمومی\" صحبت کنم."
+    },
+    {
+      "id": 2,
+      "start": 23,
+      "end": 29,
+      "text": "Du kan finde teksten til episoden på podcastens hjemmeside.",
+      "whisperText": "Du kan finde teksten til episoden på podcastens hjemmeside",
+      "textSource": "official",
+      "translation": "می‌توانید متن قسمت را در وب‌سایت پادکست پیدا کنید."
+    },
+    {
+      "id": 3,
+      "start": 29,
+      "end": 39,
+      "text": "Og hvis du bliver guldlytter på www.buymeacoff.ee/danskioererne kan du finde en ordliste og opgaver til episoden.",
+      "whisperText": "Og hvis du bliver guldlytter på ByMia Coffee, kan du finde en ordliste og opgaver til episoden",
+      "textSource": "official",
+      "translation": "و اگر به گلدلیست گوش‌دهنده در www.buymeacoff.ee/danskioererne تبدیل شوید، می‌توانید یک واژه‌نامه و تمرینات مربوط به قسمت را پیدا کنید."
+    },
+    {
+      "id": 4,
+      "start": 39,
+      "end": 44,
+      "text": "Danmarks Radio forkortes ”DR”.",
+      "whisperText": "Danmarks radio forkortes DR",
+      "textSource": "official",
+      "translation": "رادیو دانمارک به اختصار \"DR\" نامیده می‌شود."
+    },
+    {
+      "id": 5,
+      "start": 44,
+      "end": 51,
+      "text": "Selskabet blev etableret helt tilbage i år 1925.",
+      "whisperText": "Selskabet blev etableret helt tilbage i år 1925",
+      "textSource": "official",
+      "translation": "این شرکت در سال 1925 تأسیس شد."
+    },
+    {
+      "id": 6,
+      "start": 51,
+      "end": 56,
+      "text": "Dengang hed det ”Statsradiofonien”.",
+      "whisperText": "Dengang hed det Statsradiofonien",
+      "textSource": "official",
+      "translation": "آن زمان نامش \"رادیو دولتی\" بود."
+    },
+    {
+      "id": 7,
+      "start": 56,
+      "end": 69,
+      "text": "I første omgang blev det oprettet på forsøgsbasis, fordi staten ønskede at have monopol på at sende radio i Danmark.",
+      "whisperText": "I første omgang blev det oprettet på forsøgsbasis, fordi staten ønskede at have monopol på at sende radio i Danmark",
+      "textSource": "official",
+      "translation": "در ابتدا به صورت آزمایشی تأسیس شد، زیرا دولت می‌خواست انحصار پخش رادیو در دانمارک را داشته باشد."
+    },
+    {
+      "id": 8,
+      "start": 69,
+      "end": 77,
+      "text": "Efter et års forsøgsperiode, besluttede man at gøre radiokanalen permanent.",
+      "whisperText": "Efter et års forsøgsperiode besluttede man at gøre radiokanalen permanent",
+      "textSource": "official",
+      "translation": "پس از یک سال دوره آزمایشی، تصمیم گرفته شد که کانال رادیویی دائمی شود."
+    },
+    {
+      "id": 9,
+      "start": 77,
+      "end": 83,
+      "text": "Radioen blev finansieret gennem licensbetaling.",
+      "whisperText": "Radioen blev finansieret gennem licensbetaling",
+      "textSource": "official",
+      "translation": "رادیو از طریق پرداخت حق امتیاز تأمین مالی شد."
+    },
+    {
+      "id": 10,
+      "start": 83,
+      "end": 89,
+      "text": "Medielicens er en afgift, som staten opkræver.",
+      "whisperText": "Medielicens er en afgift som staten opkræver",
+      "textSource": "official",
+      "translation": "مجوز رسانه یک مالیات است که دولت دریافت می‌کند."
+    },
+    {
+      "id": 11,
+      "start": 89,
+      "end": 98,
+      "text": "Alle, med adgang til internetforbindelse eller fjernsyn skulle betale medielicens.",
+      "whisperText": "Alle med adgang til internetforbindelse eller fjernsyn skulle betale medielicens",
+      "textSource": "official",
+      "translation": "همه کسانی که به اینترنت یا تلویزیون دسترسی دارند باید مجوز رسانه پرداخت کنند."
+    },
+    {
+      "id": 12,
+      "start": 98,
+      "end": 110,
+      "text": "De første par år spillede radiokanalen primært klassisk musik, foredrag, gudstjenester og nyhedsudsendelser.",
+      "whisperText": "De første par år spillede radiokanalen primært klassisk musik, foredrag, gudstjenester og nyhedsudsendelser",
+      "textSource": "official",
+      "translation": "در چند سال اول، کانال رادیویی عمدتاً موسیقی کلاسیک، سخنرانی‌ها، مراسم مذهبی و برنامه‌های خبری پخش می‌کرد."
+    },
+    {
+      "id": 13,
+      "start": 110,
+      "end": 122,
+      "text": "Radiokanalen oprettede både et radioorkester og et børnekor, der kunne producere musik til radiokanalen.",
+      "whisperText": "Radiokanalen oprettede både et radioorkester og et børnekor, der kunne producere musik til radiokanalen",
+      "textSource": "official",
+      "translation": "کانال رادیویی هم یک ارکستر رادیویی و هم یک گروه کودکانه تأسیس کرد که می‌توانستند موسیقی برای کانال رادیویی تولید کنند."
+    },
+    {
+      "id": 14,
+      "start": 122,
+      "end": 130,
+      "text": "Gennem 1930’erne kom flere nye typer programmer på sendeplanen.",
+      "whisperText": "Gennem 1930'erne kom flere nye typer programmer på sendeplanen",
+      "textSource": "official",
+      "translation": "در دهه ۱۹۳۰، چند نوع برنامه جدید به جدول پخش اضافه شد."
+    },
+    {
+      "id": 15,
+      "start": 130,
+      "end": 135,
+      "text": "Fx blev radioteater populært.",
+      "whisperText": "For eksempel blev radioteater populært",
+      "textSource": "official",
+      "translation": "به عنوان مثال، رادیو تئاتر محبوب شد."
+    },
+    {
+      "id": 16,
+      "start": 135,
+      "end": 144,
+      "text": "Under 2. verdenskrig overtog den tyske besættelsesmagt kontrollen over radioen.",
+      "whisperText": "Under 2. verdenskrig overtog den tyske besættelsesmagt kontrollen over radioen",
+      "textSource": "official",
+      "translation": "در طول جنگ جهانی دوم، نیروهای اشغالگر آلمانی کنترل رادیو را به دست گرفتند."
+    },
+    {
+      "id": 17,
+      "start": 144,
+      "end": 155,
+      "text": "Efter 2. verdenskrig begyndte Statsradiofonien at eksperimentere med at producere fjernsyn.",
+      "whisperText": "Efter 2. verdenskrig begyndte statsradiofonien at eksperimentere med at producere fjernsyn",
+      "textSource": "official",
+      "translation": "پس از جنگ جهانی دوم، رادیو دولتی شروع به آزمایش برای تولید تلویزیون کرد."
+    },
+    {
+      "id": 18,
+      "start": 155,
+      "end": 162,
+      "text": "De nye fjernsynsprogrammer blev hurtigt populære i befolkningen.",
+      "whisperText": "De nye fjernsynsprogrammer blev hurtigt populære i befolkningen",
+      "textSource": "official",
+      "translation": "برنامه‌های تلویزیونی جدید به سرعت در بین مردم محبوب شدند."
+    },
+    {
+      "id": 19,
+      "start": 162,
+      "end": 167,
+      "text": "I år 1959 kom der en ny radiolov, og i den forbindelse skiftede Statsradiofonien navn til Danmarks Radio. I år 1984 blev det tilladt at etablere lokale radiostationer, og DR fik for første gang konkurrence på radioområdet. I år 1988 blev tv-kanalen TV2 åbnet, og DR havde ikke længere monopol på tv. I dag har DR mange forskellige kanaler og funktioner, og det er ikke længere kun tv og radio. Der findes en lang række radiokanaler, der bl.a. sender musik i alle genrer, nyheder, underholdning og satire, dokumentarer og meget andet. Desuden producerer DR mange forskellige podcasts. DR har fire kanaler i fjernsynet:",
+      "whisperText": "DR har 4 kanaler i fjernsynet",
+      "textSource": "official",
+      "translation": "در سال ۱۹۵۹، یک قانون رادیویی جدید تصویب شد و در این راستا، رادیو دولتی نامش را به رادیو دانمارک تغییر داد. در سال ۱۹۸۴ تأسیس ایستگاه‌های رادیویی محلی مجاز شد و DR برای اولین بار در زمینه رادیو با رقابت مواجه شد. در سال ۱۹۸۸، کانال تلویزیونی TV2 افتتاح شد و DR دیگر انحصار تلویزیون را نداشت. امروز DR کانال‌ها و عملکردهای مختلفی دارد و دیگر فقط تلویزیون و رادیو نیست. تعداد زیادی کانال رادیویی وجود دارد که به طور مثال موسیقی در تمام ژانرها، اخبار، سرگرمی و طنز، مستندها و موارد دیگر پخش می‌کنند. علاوه بر این، DR پادکست‌های مختلفی تولید می‌کند. DR چهار کانال در تلویزیون دارد:"
+    },
+    {
+      "id": 20,
+      "start": 167,
+      "end": 174,
+      "text": "DR1, DR2, DR Ramasjang og DR Nyheder.",
+      "whisperText": "DR1, DR2, DR Ramazan og DR Nyheder",
+      "textSource": "official",
+      "translation": "DR1، DR2، DR راماژانگ و DR اخبار."
+    },
+    {
+      "id": 21,
+      "start": 174,
+      "end": 182,
+      "text": "DR Ramasjang er en kanal for børn, der blev etableret i år 2009.",
+      "whisperText": "DR Ramazan er en kanal for børn, der blev etableret i år 2009",
+      "textSource": "official",
+      "translation": "DR راماژانگ یک کانال برای کودکان است که در سال 2009 تأسیس شد."
+    },
+    {
+      "id": 22,
+      "start": 182,
+      "end": 191,
+      "text": "På DR’s hjemmeside kan man til enhver tid lytte til nye og gamle radio- og tv-programmer.",
+      "whisperText": "På DR's hjemmeside kan man til enhver tid lytte til nye og gamle radio- og tv-programmer",
+      "textSource": "official",
+      "translation": "در وب‌سایت DR می‌توان در هر زمان به برنامه‌های رادیویی و تلویزیونی جدید و قدیمی گوش داد."
+    },
+    {
+      "id": 23,
+      "start": 191,
+      "end": 199,
+      "text": "Der ligger også et udvalg af danske og udenlandske film, som man kan se gratis.",
+      "whisperText": "Der ligger også et udvalg af danske og udenlandske film, som man kan se gratis",
+      "textSource": "official",
+      "translation": "همچنین یک مجموعه از فیلم‌های دانمارکی و خارجی وجود دارد که می‌توان به‌صورت رایگان تماشا کرد."
+    },
+    {
+      "id": 24,
+      "start": 199,
+      "end": 205,
+      "text": "DR har hovedkontor i ”DR Byen” i København.",
+      "whisperText": "DR har hovedkontor i DR-byen i København",
+      "textSource": "official",
+      "translation": "DR دفتر مرکزی خود را در \"شهر DR\" در کپنهاگ دارد."
+    },
+    {
+      "id": 25,
+      "start": 205,
+      "end": 211,
+      "text": "Der arbejder omkring 2.500 mennesker i DR.",
+      "whisperText": "Der arbejder omkring 2500 mennesker i DR",
+      "textSource": "official",
+      "translation": "حدود 2500 نفر در DR کار می‌کنند."
+    },
+    {
+      "id": 26,
+      "start": 212,
+      "end": 223,
+      "text": "Som tidligere nævnt, blev DR før i tiden delvist finansieret af medielicens, som alle danskere betalte.",
+      "whisperText": "Som tidligere nævnt blev DR før i tiden delvist finansieret af medielicens, som alle danskere betalte",
+      "textSource": "official",
+      "translation": "همان‌طور که قبلاً ذکر شد، DR در گذشته به‌طور جزئی از طریق مجوز رسانه‌ای که همه دانمارکی‌ها پرداخت می‌کردند، تأمین مالی می‌شد."
+    },
+    {
+      "id": 27,
+      "start": 223,
+      "end": 234,
+      "text": "I 2018 blev danskerne opkrævet 2527 kr. årligt i medielicens.",
+      "whisperText": "I 2018 blev danskerne opkrævet 2527 kr. årligt i medielicens",
+      "textSource": "official",
+      "translation": "در سال 2018، دانمارکی‌ها سالانه 2527 کرون بابت مجوز رسانه‌ای پرداخت کردند."
+    },
+    {
+      "id": 28,
+      "start": 234,
+      "end": 243,
+      "text": "Der var mange, der kritiserede medielicensen, fordi den ikke tog hensyn til folks indkomst.",
+      "whisperText": "Der var mange, der kritiserede medielicensen, fordi den ikke tog hensyn til folks indkomst",
+      "textSource": "official",
+      "translation": "بسیاری از افراد به مجوز رسانه‌ای انتقاد کردند زیرا به درآمد مردم توجهی نمی‌کرد."
+    },
+    {
+      "id": 29,
+      "start": 243,
+      "end": 250,
+      "text": "En millionær betalte det samme, som en studerende og en pensionist.",
+      "whisperText": "En millionær betalte det samme som en studerende og en pensionist",
+      "textSource": "official",
+      "translation": "یک میلیونر همان مقدار را پرداخت می‌کرد که یک دانشجو و یک بازنشسته."
+    },
+    {
+      "id": 30,
+      "start": 250,
+      "end": 258,
+      "text": "I år 2018 vedtog folketinget et nyt såkaldt medieforlig,",
+      "whisperText": "I år 2018 vedtog Folketinget et nyt såkaldt medieforlig",
+      "textSource": "official",
+      "translation": "در سال ۲۰۱۸، پارلمان دانمارک یک توافقنامه جدید به نام توافق رسانه‌ای را تصویب کرد،"
+    },
+    {
+      "id": 31,
+      "start": 258,
+      "end": 265,
+      "text": "hvor det blev bestemt at licens i stedet skulle betales gennem skatten.",
+      "whisperText": "Hvor det blev bestemt, at licens i stedet skulle betales gennem skatten",
+      "textSource": "official",
+      "translation": "که در آن تعیین شد که حق امتیاز به جای آن از طریق مالیات پرداخت شود."
+    },
+    {
+      "id": 32,
+      "start": 265,
+      "end": 272,
+      "text": "På den måde, bliver der nemlig taget hensyn til folks indkomst.",
+      "whisperText": "På den måde bliver DR nemlig taget hensyn til folks indkomst",
+      "textSource": "official",
+      "translation": "به این ترتیب، به درآمد مردم توجه می‌شود."
+    },
+    {
+      "id": 33,
+      "start": 272,
+      "end": 280,
+      "text": "Fra 2019-2021 blev licensen gradvist sænket,",
+      "whisperText": "Fra 2019 til 2021 blev licensen gradvist sænket",
+      "textSource": "official",
+      "translation": "از سال ۲۰۱۹ تا ۲۰۲۱، حق امتیاز به تدریج کاهش یافت،"
+    },
+    {
+      "id": 34,
+      "start": 280,
+      "end": 289,
+      "text": "og fra år 2022 skulle danskerne ikke længere betale en selvstændig licensregning.",
+      "whisperText": "Og fra år 2022 skulle danskerne ikke længere betale en selvstændig licensregning",
+      "textSource": "official",
+      "translation": "و از سال ۲۰۲۲، دانمارکی‌ها دیگر نیازی به پرداخت صورتحساب حق امتیاز مستقل نداشتند."
+    },
+    {
+      "id": 35,
+      "start": 289,
+      "end": 299,
+      "text": "På DR’s hjemmeside kan du finde mange gode podcasts, nyhedsartikler og fjernsynsprogrammer.",
+      "whisperText": "På DR´s hjemmeside kan du finde mange gode podcast, nyhedsartikler og fjernsynsprogrammer",
+      "textSource": "official",
+      "translation": "در وب‌سایت DR می‌توانید پادکست‌ها، مقالات خبری و برنامه‌های تلویزیونی خوبی پیدا کنید."
+    },
+    {
+      "id": 36,
+      "start": 299,
+      "end": 312,
+      "text": "I DR’s nyhedspodcast, ”Genstart”, taler de også relativt langsomt og forklarer forskellige aktuelle danske- og udenlandske nyheder.",
+      "whisperText": "I DR´s nyhedspodcast Genstart taler de også relativt langsomt og forklarer forskellige aktuelle danske og udenlandske nyheder",
+      "textSource": "official",
+      "translation": "در پادکست خبری DR به نام \"Genstart\"، آن‌ها همچنین نسبتاً آرام صحبت می‌کنند و اخبار مختلف دانمارکی و خارجی را توضیح می‌دهند."
+    },
+    {
+      "id": 37,
+      "start": 312,
+      "end": 322,
+      "text": "Der er gode muligheder for at blive ved med at lytte til dansk, hvis denne podcast bliver for let for dig.",
+      "whisperText": "Der er gode muligheder for at blive ved med at lytte til dansk, hvis denne podcast bliver for let for dig",
+      "textSource": "official",
+      "translation": "اگر این پادکست برای شما خیلی آسان باشد، فرصت‌های خوبی برای ادامه گوش دادن به زبان دانمارکی وجود دارد."
+    },
+    {
+      "id": 38,
+      "start": 322,
+      "end": 330,
+      "text": "Det var alt for denne episode. Du kan støtte podcasten på www.buymeacoff.ee/danskioererne. Tak fordi du lyttede med.",
+      "whisperText": "Det var alt for denne episode. Du kan støtte podcasten på ByMiaKoffee. Tak fordi du lyttede med",
+      "textSource": "official",
+      "translation": "این همه برای این قسمت بود. شما می‌توانید از پادکست در www.buymeacoff.ee/danskioererne حمایت کنید. از اینکه گوش دادید، متشکرم."
+    }
+  ],
+  "sourceText": "official",
+  "translatedAt": "2026-12-11T06:31:38.988Z"
+}

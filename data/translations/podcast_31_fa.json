@@ -1,0 +1,606 @@
+{
+  "text": "Download episoden her.Hej, og velkommen til ”dansk i ørerne”. Podcasten har holdt en lille pause, men nu udkommer der igen en ny episode hver tirsdag. I denne episode vil jeg fortælle om den danske ø, Bornholm. Du kan finde teksten til episoden på podcastens hjemmeside.\n\nBornholm er en dansk ø, der ligger i Østersøen. Den ligger øst for Danmark og syd for Sverige. Der bor omkring 40.000 mennesker på Bornholm. Øen er ikke så stor: nord- og sydsiden er 40 km lang, mens øst- og vestsiden er 30 km lang. Bornholm er en del af Region Hovedstaden, men har sin egen kommune, kaldet Bornholms regionskommune.\n\nDer har boet mennesker på Bornholm i rigtig mange år. Historikere mener, at der har boet mennesker på Bornholm siden den tidlige stenalder. I vikingetiden og middelalderen udviklede øen sig meget, og Bornholm fik bl.a. sin egen konge. Der blev også opført flere borge på øen. I denne periode begyndte Danmark og Sverige også at strides om, hvem der skulle styre Bornholm. I en periode frem til år 1658, hørte Bornholm til Danmark, men efter Danmark tabte en krig mod Sverige, kom Bornholm til at høre til Sverige. Bornholmerne gjorde dog oprør og løsrev sig efter kort tid fra Sverige, så de i 1660 igen officielt hørte til det danske kongerige.\n\nBornholm spillede en vigtig rolle i 2. verdenskrig. Bornholm blev besat af Tyskland den 10. april år 1940 – altså dagen efter at resten af Danmark blev besat. Med Bornholms beliggenhed lige midt i Østersøen, var øen et godt strategisk mål for tyskerne. De etablerede flere observationsposter, både radarstationer og målestationer. Desuden startede de byggeriet af to store kanonanlæg, der ville kunne skyde mere end 100 km. Kanonerne blev dog aldrig færdigbygget. Den 5. maj år 1945 blev Danmark befriet fra tyskerne, og til at starte med troede bornholmerne, at de også ville blive befriet. Det ville tyskerne ikke. Tyskerne havde nemlig brug for Bornholm, som en evakueringsrute for de tyske soldater. Den 7. og 8. maj bombede Rusland Bornholm, for at få tyskerne til at overgive sig. Både bornholmere og tyskere døde i angrebene, og mere end 200 bygninger blev ødelagt. Dagen efter det sidste bombardement gik de russiske soldater i land på Bornholm, og herefter var Bornholm besat af Rusland. I de danske historiebøger kaldes perioden for ”den russiske besættelse”, mens russerne omtaler perioden som ”befrielsen af Bornholm”. Bornholm var under russisk styre i omkring et år. Den 5. april år 1946 blev Bornholm endeligt befriet.\n\nBornholms natur og geologi er meget anderledes end resten af Danmark. Der er nemlig klipper på Bornholm. Der findes mange plante- og dyrearter på Bornholm, som ikke findes nogen andre steder i Danmark. Fx findes der fugleedderkopper på Bornholm, samt intet mindre end 9 forskellige flagermusarter. Bornholm kaldes sommetider for ”solskinsøen”, fordi det er det sted i Danmark hvor solen skinner mest. Derfor er Bornholm også en populær feriedestination, både for danskere og for udlændinge.\n\nDen største by på Bornholm hedder Rønne og har omkring 13.000 indbyggere. I byen ligger Bornholms hospital, avisen ”Bornholms Tidende”, og Bornholms største uddannelsesinstitution. Der er også forskellige attraktioner, bl.a. Bornholms museum, Bornholms forsvarsmuseum og Rønne teater. Rønne ligger ud til kysten, og der er mange hyggelige bindingsværkshuse i byen.\n\nPå Bornholm ligger der fire meget specielle kirker – nemlig rundkirker. Som navnet antyder, er det kirker, der er runde i stedet for kantede. Rundkirkerne er meget populære turistdestinationer. En anden populær turistattraktion på øen er Hammershus borgruin, der er Nordeuropas største borgruin og har en lang, spændende historie. Helligdomsklipperne ligger tæt på Bornholms kunstmuseum, og er et meget smukt klippeområde. Danmarks største vandfald findes på Bornholm. Svaneke Bryghus producerer øl på Bornholm. Der findes et stykke smørrebrød, som er opkaldt efter den bornholmske by Gudhjem. Smørrebrødet hedder ”sol over Gudhjem”, og er en skive rugbrød med røget sild, en rå æggeblomme, løg eller purløg, og sommetider radiser.\n\nMan kan rejse til Bornholm med fly eller med færge. Der ligger en lufthavn tæt på Rønne. Man kan sejle mellem Bornholm og Køge på Sjælland. Det tager 5,5 time. Man kan også sejle fra Ystad i Sverige, og så tager rejsen kun 80 minutter.\n\nDet var alt for denne episode. Jeg håber at du er blevet klogere på solskinsøen Bornholm. Du kan støtte podcasten på www.buymeacoff.ee/danskioererne. Tak fordi du lyttede med!",
+  "language": "danish",
+  "duration": 513.8300170898438,
+  "textSource": "official",
+  "matchRatio": 0.96,
+  "alignedAt": "2026-12-11T06:10:33.738Z",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0,
+      "end": 13.5,
+      "text": "Hej, og velkommen til ”dansk i ørerne”.",
+      "whisperText": "Hej og velkommen til Dansk i Ørene.",
+      "textSource": "official",
+      "translation": "سلام و خوش آمدید به \"دانش در گوش‌ها\"."
+    },
+    {
+      "id": 1,
+      "start": 13.5,
+      "end": 23.360000610351562,
+      "text": "Podcasten har holdt en lille pause, men nu udkommer der igen en ny episode hver tirsdag.",
+      "whisperText": "Podcasten har holdt en lille pause, men nu udkommer der igen en ny episode hver tirsdag.",
+      "textSource": "official",
+      "translation": "پادکست یک وقفه کوچک داشته است، اما حالا هر سه‌شنبه یک قسمت جدید منتشر می‌شود."
+    },
+    {
+      "id": 2,
+      "start": 23.959999084472656,
+      "end": 31.15999984741211,
+      "text": "I denne episode vil jeg fortælle om den danske ø, Bornholm.",
+      "whisperText": "I denne episode vil jeg fortælle om den danske ø Bornholm.",
+      "textSource": "official",
+      "translation": "در این قسمت می‌خواهم درباره جزیره دانمارکی، بورنهولم صحبت کنم."
+    },
+    {
+      "id": 3,
+      "start": 31.15999984741211,
+      "end": 36.959999084472656,
+      "text": "Du kan finde teksten til episoden på podcastens hjemmeside.",
+      "whisperText": "Du kan finde teksten til episoden på podcastens hjemmeside.",
+      "textSource": "official",
+      "translation": "می‌توانید متن قسمت را در وب‌سایت پادکست پیدا کنید."
+    },
+    {
+      "id": 4,
+      "start": 36.959999084472656,
+      "end": 42.36000061035156,
+      "text": "Bornholm er en dansk ø, der ligger i Østersøen.",
+      "whisperText": "Bornholm er en dansk ø, der ligger i Østersøen.",
+      "textSource": "official",
+      "translation": "بورنهولم یک جزیره دانمارکی است که در دریای بالتیک واقع شده است."
+    },
+    {
+      "id": 5,
+      "start": 42.36000061035156,
+      "end": 47.099998474121094,
+      "text": "Den ligger øst for Danmark og syd for Sverige.",
+      "whisperText": "Den ligger øst for Danmark og syd for Sverige.",
+      "textSource": "official",
+      "translation": "این جزیره در شرق دانمارک و جنوب سوئد قرار دارد."
+    },
+    {
+      "id": 6,
+      "start": 47.099998474121094,
+      "end": 52.65999984741211,
+      "text": "Der bor omkring 40.000 mennesker på Bornholm.",
+      "whisperText": "Der bor omkring 40.000 mennesker på Bornholm.",
+      "textSource": "official",
+      "translation": "حدود ۴۰,۰۰۰ نفر در بورنهولم زندگی می‌کنند."
+    },
+    {
+      "id": 7,
+      "start": 52.65999984741211,
+      "end": 67.12000274658203,
+      "text": "Øen er ikke så stor: nord- og sydsiden er 40 km lang, mens øst- og vestsiden er 30 km lang.",
+      "whisperText": "Øen er ikke så stor. Nord- og sydsiden er 40 km lang, mens øst- og vestsiden er 30 km lang.",
+      "textSource": "official",
+      "translation": "این جزیره خیلی بزرگ نیست: سمت شمال و جنوب آن ۴۰ کیلومتر طول دارد، در حالی که سمت شرق و غرب آن ۳۰ کیلومتر طول دارد."
+    },
+    {
+      "id": 8,
+      "start": 67.12000274658203,
+      "end": 78.76000213623047,
+      "text": "Bornholm er en del af Region Hovedstaden, men har sin egen kommune, kaldet Bornholms regionskommune.",
+      "whisperText": "Bornholm er en del af Region Sjælland, men har sin egen kommune, kaldet Bornholms Regionskommune.",
+      "textSource": "official",
+      "translation": "بورنهولم بخشی از منطقه هودستادن است، اما شهرداری مخصوص به خود را دارد که به آن شهرداری منطقه بورنهولم می‌گویند."
+    },
+    {
+      "id": 9,
+      "start": 78.76000213623047,
+      "end": 84.55999755859375,
+      "text": "Der har boet mennesker på Bornholm i rigtig mange år.",
+      "whisperText": "Der har boet mennesker på Bornholm i rigtig mange år.",
+      "textSource": "official",
+      "translation": "مردم سال‌هاست که در بورنهولم زندگی می‌کنند."
+    },
+    {
+      "id": 10,
+      "start": 84.55999755859375,
+      "end": 93.86000061035156,
+      "text": "Historikere mener, at der har boet mennesker på Bornholm siden den tidlige stenalder.",
+      "whisperText": "Historikere mener, at der har boet mennesker på Bornholm siden den tidlige stenalder.",
+      "textSource": "official",
+      "translation": "تاریخ‌نگاران معتقدند که انسان‌ها از دوران پارینه‌سنگی در بورنهولم زندگی کرده‌اند."
+    },
+    {
+      "id": 11,
+      "start": 93.86000061035156,
+      "end": 104.95999908447266,
+      "text": "I vikingetiden og middelalderen udviklede øen sig meget, og Bornholm fik bl.a. sin egen konge.",
+      "whisperText": "I vikingetiden og middelalderen udviklede øen sig meget, og Bornholm fik bl.a. sin egen konge.",
+      "textSource": "official",
+      "translation": "در دوران وایکینگ‌ها و قرون وسطی، این جزیره بسیار توسعه یافت و بورنهولم به‌ویژه دارای پادشاه خود شد."
+    },
+    {
+      "id": 12,
+      "start": 104.95999908447266,
+      "end": 109.76000213623047,
+      "text": "Der blev også opført flere borge på øen.",
+      "whisperText": "Der blev også opført flere borge på øen.",
+      "textSource": "official",
+      "translation": "همچنین چندین قلعه در این جزیره ساخته شد."
+    },
+    {
+      "id": 13,
+      "start": 109.76000213623047,
+      "end": 119.66000366210938,
+      "text": "I denne periode begyndte Danmark og Sverige også at strides om, hvem der skulle styre Bornholm.",
+      "whisperText": "I denne periode begyndte Danmark og Sverige også at strides om, hvem der skulle styre Bornholm.",
+      "textSource": "official",
+      "translation": "در این دوره، دانمارک و سوئد نیز بر سر اینکه چه کسی باید بر بورنهولم حکومت کند، به نزاع پرداختند."
+    },
+    {
+      "id": 14,
+      "start": 119.66000366210938,
+      "end": 132.55999755859375,
+      "text": "I en periode frem til år 1658, hørte Bornholm til Danmark, men efter Danmark tabte en krig mod Sverige,",
+      "whisperText": "I en periode frem til år 1658 hørte Bornholm til Danmark, men efter Danmark tabte en krig mod Sverige,",
+      "textSource": "official",
+      "translation": "در دوره‌ای تا سال ۱۶۵۸، بورنهولم به دانمارک تعلق داشت، اما پس از اینکه دانمارک جنگی را علیه سوئد باخت،"
+    },
+    {
+      "id": 15,
+      "start": 132.55999755859375,
+      "end": 136.9600067138672,
+      "text": "kom Bornholm til at høre til Sverige.",
+      "whisperText": "kom Bornholm til at høre til Sverige.",
+      "textSource": "official",
+      "translation": "بورنهولم به سوئد تعلق گرفت."
+    },
+    {
+      "id": 16,
+      "start": 136.9600067138672,
+      "end": 143.55999755859375,
+      "text": "Bornholmerne gjorde dog oprør og løsrev sig efter kort tid fra Sverige,",
+      "whisperText": "Bornholmerne gjorde dog oprør og løsrev sig efter kort tid fra Sverige,",
+      "textSource": "official",
+      "translation": "اما مردم بورنهولم شورش کردند و پس از مدت کوتاهی از سوئد جدا شدند،"
+    },
+    {
+      "id": 17,
+      "start": 143.55999755859375,
+      "end": 151.75999450683594,
+      "text": "så de i 1660 igen officielt hørte til det danske kongerige.",
+      "whisperText": "så de i 1660 igen officielt hørte til det danske kongerige.",
+      "textSource": "official",
+      "translation": "به طوری که در سال ۱۶۶۰ دوباره به‌طور رسمی به پادشاهی دانمارک تعلق گرفتند."
+    },
+    {
+      "id": 18,
+      "start": 151.75999450683594,
+      "end": 157.86000061035156,
+      "text": "Bornholm spillede en vigtig rolle i 2. verdenskrig.",
+      "whisperText": "Bornholm spillede en vigtig rolle i 2. verdenskrig.",
+      "textSource": "official",
+      "translation": "بورنهولم در جنگ جهانی دوم نقش مهمی ایفا کرد."
+    },
+    {
+      "id": 19,
+      "start": 157.86000061035156,
+      "end": 171.05999755859375,
+      "text": "Bornholm blev besat af Tyskland den 10. april år 1940 – altså dagen efter at resten af Danmark blev besat.",
+      "whisperText": "Bornholm blev besat af Tyskland den 10. april år 1940, altså dagen efter at resten af Danmark blev besat.",
+      "textSource": "official",
+      "translation": "بورنهولم در تاریخ ۱۰ آوریل ۱۹۴۰ توسط آلمان اشغال شد - یعنی روز بعد از اینکه بقیه دانمارک اشغال شد."
+    },
+    {
+      "id": 20,
+      "start": 171.05999755859375,
+      "end": 181.16000366210938,
+      "text": "Med Bornholms beliggenhed lige midt i Østersøen, var øen et godt strategisk mål for tyskerne.",
+      "whisperText": "Med Bornholms belægenhed lige midt i Østersøen var øen et godt strategisk mål for tyskerne.",
+      "textSource": "official",
+      "translation": "با موقعیت جزیره بورنهولم در وسط دریای بالتیک، این جزیره هدفی استراتژیک برای آلمانی‌ها بود."
+    },
+    {
+      "id": 21,
+      "start": 181.16000366210938,
+      "end": 190.86000061035156,
+      "text": "De etablerede flere observationsposter, både radarstationer og målestationer.",
+      "whisperText": "De etablerede flere observationsposter, både radarstationer og målestationer.",
+      "textSource": "official",
+      "translation": "آن‌ها چندین پایگاه مشاهده‌ای، شامل ایستگاه‌های راداری و ایستگاه‌های هدف، تأسیس کردند."
+    },
+    {
+      "id": 22,
+      "start": 190.86000061035156,
+      "end": 203.05999755859375,
+      "text": "Desuden startede de byggeriet af to store kanonanlæg, der ville kunne skyde mere end 100 km.",
+      "whisperText": "Desuden startede de byggeriet af to store kanonanlæg, der ville kunne skyde mere end 100 km.",
+      "textSource": "official",
+      "translation": "علاوه بر این، آن‌ها ساخت دو تأسیسات بزرگ توپخانه‌ای را آغاز کردند که می‌توانستند بیش از 100 کیلومتر شلیک کنند."
+    },
+    {
+      "id": 23,
+      "start": 203.05999755859375,
+      "end": 207.4600067138672,
+      "text": "Kanonerne blev dog aldrig færdigbygget.",
+      "whisperText": "Kanonerne blev dog aldrig færdigbygget.",
+      "textSource": "official",
+      "translation": "اما توپ‌ها هرگز به پایان نرسیدند."
+    },
+    {
+      "id": 24,
+      "start": 207.4600067138672,
+      "end": 214.55999755859375,
+      "text": "Den 5. maj år 1945 blev Danmark befriet fra tyskerne,",
+      "whisperText": "Den 5. maj år 1945 blev Danmark befriet fra tyskerne,",
+      "textSource": "official",
+      "translation": "در 5 مه 1945 دانمارک از دست آلمانی‌ها آزاد شد،"
+    },
+    {
+      "id": 25,
+      "start": 214.55999755859375,
+      "end": 222.05999755859375,
+      "text": "og til at starte med troede bornholmerne, at de også ville blive befriet.",
+      "whisperText": "og til at starte med troede Bornholmerne, at de også ville blive befriet.",
+      "textSource": "official",
+      "translation": "و در ابتدا مردم بورنهولم فکر کردند که آن‌ها نیز آزاد خواهند شد."
+    },
+    {
+      "id": 26,
+      "start": 222.05999755859375,
+      "end": 225.05999755859375,
+      "text": "Det ville tyskerne ikke.",
+      "whisperText": "Det ville tyskerne ikke.",
+      "textSource": "official",
+      "translation": "اما آلمانی‌ها نمی‌خواستند."
+    },
+    {
+      "id": 27,
+      "start": 225.05999755859375,
+      "end": 233.55999755859375,
+      "text": "Tyskerne havde nemlig brug for Bornholm, som en evakueringsrute for de tyske soldater.",
+      "whisperText": "Tyskerne havde nemlig brug for Bornholm som en evakueringsrute for de tyske soldater.",
+      "textSource": "official",
+      "translation": "آلمانی‌ها به بورنهولم نیاز داشتند، به عنوان یک مسیر تخلیه برای سربازان آلمانی."
+    },
+    {
+      "id": 28,
+      "start": 233.55999755859375,
+      "end": 243.16000366210938,
+      "text": "Den 7. og 8. maj bombede Rusland Bornholm, for at få tyskerne til at overgive sig.",
+      "whisperText": "Den 7. og 8. maj bombede Rusland Bornholm for at få tyskerne til at overgive sig.",
+      "textSource": "official",
+      "translation": "در 7 و 8 مه، روسیه بورنهولم را بمباران کرد تا آلمانی‌ها تسلیم شوند."
+    },
+    {
+      "id": 29,
+      "start": 243.16000366210938,
+      "end": 252.66000366210938,
+      "text": "Både bornholmere og tyskere døde i angrebene, og mere end 200 bygninger blev ødelagt.",
+      "whisperText": "Både Bornholmere og tyskere døde i angrebene, og mere end 200 bygninger blev ødelagt.",
+      "textSource": "official",
+      "translation": "هم مردم بورنهولم و هم آلمانی‌ها در حملات جان باختند و بیش از 200 ساختمان ویران شد."
+    },
+    {
+      "id": 30,
+      "start": 252.66000366210938,
+      "end": 260.260009765625,
+      "text": "Dagen efter det sidste bombardement gik de russiske soldater i land på Bornholm,",
+      "whisperText": "Dagen efter det sidste bombardement gik de russiske soldater i land på Bornholm,",
+      "textSource": "official",
+      "translation": "روز بعد از آخرین بمباران، سربازان روسی در بورنهولم پیاده شدند،"
+    },
+    {
+      "id": 31,
+      "start": 260.260009765625,
+      "end": 265.3599853515625,
+      "text": "og herefter var Bornholm besat af Rusland.",
+      "whisperText": "og herefter var Bornholm besat af Rusland.",
+      "textSource": "official",
+      "translation": "و از آن پس بورنهولم تحت اشغال روسیه بود."
+    },
+    {
+      "id": 32,
+      "start": 265.3599853515625,
+      "end": 272.05999755859375,
+      "text": "I de danske historiebøger kaldes perioden for ”den russiske besættelse”,",
+      "whisperText": "I de danske historiebøger kaldes perioden for den russiske besættelse,",
+      "textSource": "official",
+      "translation": "در کتاب‌های تاریخ دانمارکی، این دوره به عنوان \"اشغال روسی\" شناخته می‌شود،"
+    },
+    {
+      "id": 33,
+      "start": 272.05999755859375,
+      "end": 279.05999755859375,
+      "text": "mens russerne omtaler perioden som ”befrielsen af Bornholm”.",
+      "whisperText": "mens russerne omtaler perioden som befrielsen af Bornholm.",
+      "textSource": "official",
+      "translation": "در حالی که روس‌ها این دوره را \"آزادی بورنهولم\" می‌نامند."
+    },
+    {
+      "id": 34,
+      "start": 279.05999755859375,
+      "end": 284.55999755859375,
+      "text": "Bornholm var under russisk styre i omkring et år.",
+      "whisperText": "Bornholm var under russisk styre i omkring et år.",
+      "textSource": "official",
+      "translation": "بورنهولم به مدت حدود یک سال تحت کنترل روسیه بود."
+    },
+    {
+      "id": 35,
+      "start": 284.55999755859375,
+      "end": 292.55999755859375,
+      "text": "Den 5. april år 1946 blev Bornholm endeligt befriet.",
+      "whisperText": "Den 5. april år 1946 blev Bornholm endeligt befriet.",
+      "textSource": "official",
+      "translation": "در تاریخ ۵ آوریل ۱۹۴۶، بورنهولم به طور کامل آزاد شد."
+    },
+    {
+      "id": 36,
+      "start": 294.55999755859375,
+      "end": 302.3599853515625,
+      "text": "Bornholms natur og geologi er meget anderledes end resten af Danmark.",
+      "whisperText": "Bornholms natur og geologi er meget anderledes end resten af Danmark.",
+      "textSource": "official",
+      "translation": "طبیعت و زمین‌شناسی بورنهولم بسیار متفاوت از بقیه دانمارک است."
+    },
+    {
+      "id": 37,
+      "start": 302.3599853515625,
+      "end": 306.05999755859375,
+      "text": "Der er nemlig klipper på Bornholm.",
+      "whisperText": "Der er nemlig klipper på Bornholm.",
+      "textSource": "official",
+      "translation": "زیرا در بورنهولم صخره‌هایی وجود دارد."
+    },
+    {
+      "id": 38,
+      "start": 306.05999755859375,
+      "end": 315.260009765625,
+      "text": "Der findes mange plante- og dyrearter på Bornholm, som ikke findes nogen andre steder i Danmark.",
+      "whisperText": "Der findes mange plante- og dyrearter på Bornholm, som ikke findes nogen andre steder i Danmark.",
+      "textSource": "official",
+      "translation": "گونه‌های زیادی از گیاهان و جانوران در بورنهولم وجود دارد که در هیچ جای دیگری در دانمارک یافت نمی‌شود."
+    },
+    {
+      "id": 39,
+      "start": 315.260009765625,
+      "end": 325.8599853515625,
+      "text": "Fx findes der fugleedderkopper på Bornholm, samt intet mindre end 9 forskellige flagermusarter.",
+      "whisperText": "For eksempel findes der fugleederkopper på Bornholm, samt intet mindre end 9 forskellige flowermousse arter.",
+      "textSource": "official",
+      "translation": "به عنوان مثال، در بورنهولم عنکبوت‌های پرنده و همچنین نه گونه مختلف خفاش وجود دارد."
+    },
+    {
+      "id": 40,
+      "start": 325.8599853515625,
+      "end": 330.55999755859375,
+      "text": "Bornholm kaldes sommetider for ”solskinsøen”,",
+      "whisperText": "Bornholm kaldes sommetider for solskindsøen,",
+      "textSource": "official",
+      "translation": "بورنهولم گاهی اوقات به \"جزیره آفتابی\" معروف است،"
+    },
+    {
+      "id": 41,
+      "start": 330.55999755859375,
+      "end": 336.8599853515625,
+      "text": "fordi det er det sted i Danmark hvor solen skinner mest.",
+      "whisperText": "fordi det er det sted i Danmark, hvor solen skinner mest.",
+      "textSource": "official",
+      "translation": "زیرا این مکان در دانمارک است که خورشید بیشتر می‌تابد."
+    },
+    {
+      "id": 42,
+      "start": 336.8599853515625,
+      "end": 346.8599853515625,
+      "text": "Derfor er Bornholm også en populær feriedestination, både for danskere og for udlændinge.",
+      "whisperText": "Derfor er Bornholm også en populær feriedestination, både for danskere og for udlændinge.",
+      "textSource": "official",
+      "translation": "به همین دلیل، بورنهولم همچنین یک مقصد محبوب تعطیلات است، هم برای دانمارکی‌ها و هم برای خارجی‌ها."
+    },
+    {
+      "id": 43,
+      "start": 346.8599853515625,
+      "end": 355.05999755859375,
+      "text": "Den største by på Bornholm hedder Rønne og har omkring 13.000 indbyggere.",
+      "whisperText": "Den største by på Bornholm hedder Rønne og har omkring 13.000 indbyggere.",
+      "textSource": "official",
+      "translation": "بزرگ‌ترین شهر بورنهولم به نام رونه شناخته می‌شود و حدود ۱۳,۰۰۰ نفر جمعیت دارد."
+    },
+    {
+      "id": 44,
+      "start": 355.05999755859375,
+      "end": 366.05999755859375,
+      "text": "I byen ligger Bornholms hospital, avisen ”Bornholms Tidende”, og Bornholms største uddannelsesinstitution.",
+      "whisperText": "I byen ligger Bornholms Hospital, Avisen Bornholms Tidene og Bornholms største uddannelsesinstitution.",
+      "textSource": "official",
+      "translation": "در این شهر بیمارستان بورنهولم، روزنامه \"بورنهولم تیند\" و بزرگ‌ترین مؤسسه آموزشی بورنهولم قرار دارد."
+    },
+    {
+      "id": 45,
+      "start": 366.05999755859375,
+      "end": 378.05999755859375,
+      "text": "Der er også forskellige attraktioner, bl.a. Bornholms museum, Bornholms forsvarsmuseum og Rønne teater.",
+      "whisperText": "Der er også forskellige attraktioner, blandt andet Bornholms Museum, Bornholms Forsvarsmuseum og Rønne Teater.",
+      "textSource": "official",
+      "translation": "همچنین جاذبه‌های مختلفی وجود دارد، از جمله موزه بورنهولم، موزه دفاعی بورنهولم و تئاتر رونه."
+    },
+    {
+      "id": 46,
+      "start": 378.05999755859375,
+      "end": 386.05999755859375,
+      "text": "Rønne ligger ud til kysten, og der er mange hyggelige bindingsværkshuse i byen.",
+      "whisperText": "Rønne ligger ud til kysten og der er mange hyggelige bindingsværkshuse i byen.",
+      "textSource": "official",
+      "translation": "رونه در کنار سواحل قرار دارد و در این شهر خانه‌های چوبی دنج زیادی وجود دارد."
+    },
+    {
+      "id": 47,
+      "start": 386.05999755859375,
+      "end": 394.05999755859375,
+      "text": "På Bornholm ligger der fire meget specielle kirker – nemlig rundkirker.",
+      "whisperText": "På Bornholm ligger der fire meget specielle kirker, nemlig Rundkirker.",
+      "textSource": "official",
+      "translation": "در بورنهولم چهار کلیسای بسیار خاص وجود دارد - به نام کلیساهای گرد."
+    },
+    {
+      "id": 48,
+      "start": 394.05999755859375,
+      "end": 401.05999755859375,
+      "text": "Som navnet antyder, er det kirker, der er runde i stedet for kantede.",
+      "whisperText": "Som navnet antyder, er det kirker, der er runde i stedet for kantede.",
+      "textSource": "official",
+      "translation": "همانطور که نامش نشان می‌دهد، این کلیساها گرد هستند به جای زاویه‌دار."
+    },
+    {
+      "id": 49,
+      "start": 401.05999755859375,
+      "end": 406.55999755859375,
+      "text": "Rundkirkerne er meget populære turistdestinationer.",
+      "whisperText": "Rundkirkerne er meget populære turistdestinationer.",
+      "textSource": "official",
+      "translation": "کلیساهای گرد مقاصد گردشگری بسیار محبوبی هستند."
+    },
+    {
+      "id": 50,
+      "start": 406.55999755859375,
+      "end": 421.55999755859375,
+      "text": "En anden populær turistattraktion på øen er Hammershus borgruin, der er Nordeuropas største borgruin og har en lang, spændende historie.",
+      "whisperText": "En anden populær turistattraktion på øen er Hammershus Borgruin, der er Nordeuropas største borgruin og har en lang spændende historie.",
+      "textSource": "official",
+      "translation": "یک جاذبه گردشگری محبوب دیگر در جزیره، ویرانه قلعه هامرشهوس است که بزرگترین ویرانه قلعه در شمال اروپا بوده و تاریخ طولانی و جالبی دارد."
+    },
+    {
+      "id": 51,
+      "start": 421.55999755859375,
+      "end": 431.55999755859375,
+      "text": "Helligdomsklipperne ligger tæt på Bornholms kunstmuseum, og er et meget smukt klippeområde.",
+      "whisperText": "Helligdomsklipperne ligger tæt på Bornholms Kunstmuseum og er et meget smukt klippeområde.",
+      "textSource": "official",
+      "translation": "صخره‌های مقدس در نزدیکی موزه هنر برنهولم قرار دارند و منطقه‌ای بسیار زیبا از صخره‌هاست."
+    },
+    {
+      "id": 52,
+      "start": 432.55999755859375,
+      "end": 437.55999755859375,
+      "text": "Danmarks største vandfald findes på Bornholm.",
+      "whisperText": "Danmarks største vandfald findes på Bornholm.",
+      "textSource": "official",
+      "translation": "بزرگترین آبشار دانمارک در برنهولم قرار دارد."
+    },
+    {
+      "id": 53,
+      "start": 437.55999755859375,
+      "end": 442.55999755859375,
+      "text": "Svaneke Bryghus producerer øl på Bornholm.",
+      "whisperText": "Svannege Bryghus producerer øl på Bornholm.",
+      "textSource": "official",
+      "translation": "کارخانه آبجوسازی سووانکه در برنهولم آبجو تولید می‌کند."
+    },
+    {
+      "id": 54,
+      "start": 442.55999755859375,
+      "end": 450.55999755859375,
+      "text": "Der findes et stykke smørrebrød, som er opkaldt efter den bornholmske by Gudhjem.",
+      "whisperText": "Der findes et stykke smørrebrød, som er opkaldt efter den bolhomske by Gudhjem.",
+      "textSource": "official",
+      "translation": "یک نوع اسموربرود وجود دارد که به نام شهر برنهولمی گودهیم نامگذاری شده است."
+    },
+    {
+      "id": 55,
+      "start": 450.55999755859375,
+      "end": 464.55999755859375,
+      "text": "Smørrebrødet hedder ”sol over Gudhjem”, og er en skive rugbrød med røget sild, en rå æggeblomme, løg eller purløg, og sommetider radiser.",
+      "whisperText": "Smørrebrødet hedder Sol over Gudhjem og er en skive rugbrød med råget sild, en rå æggeblomme, løg eller purløg og somme tider radisser.",
+      "textSource": "official",
+      "translation": "اسموربرود به نام \"خورشید بر فراز گودهیم\" است و شامل یک برش نان چاودار با ماهی دودی، زرده تخم‌مرغ خام، پیاز یا پیازچه و گاهی هم تربچه است."
+    },
+    {
+      "id": 56,
+      "start": 464.55999755859375,
+      "end": 470.55999755859375,
+      "text": "Man kan rejse til Bornholm med fly eller med færge.",
+      "whisperText": "Man kan rejse til Bornholm med fly eller med færge.",
+      "textSource": "official",
+      "translation": "می‌توان با هواپیما یا قایق به برنهولم سفر کرد."
+    },
+    {
+      "id": 57,
+      "start": 470.55999755859375,
+      "end": 474.55999755859375,
+      "text": "Der ligger en lufthavn tæt på Rønne.",
+      "whisperText": "Der ligger en lufthavn tæt på Rønne.",
+      "textSource": "official",
+      "translation": "فرودگاهی نزدیک به رون قرار دارد."
+    },
+    {
+      "id": 58,
+      "start": 474.55999755859375,
+      "end": 478.55999755859375,
+      "text": "Man kan sejle mellem Bornholm og Køge på Sjælland.",
+      "whisperText": "Man kan sejle mellem Bornholm og Køge på Sjælland.",
+      "textSource": "official",
+      "translation": "می‌توان بین برنهولم و کوره در زلند سفر کرد."
+    },
+    {
+      "id": 59,
+      "start": 478.55999755859375,
+      "end": 482.55999755859375,
+      "text": "Det tager 5,5 time.",
+      "whisperText": "Det tager 5,5 time.",
+      "textSource": "official",
+      "translation": "این سفر ۵.۵ ساعت طول می‌کشد."
+    },
+    {
+      "id": 60,
+      "start": 482.55999755859375,
+      "end": 490.55999755859375,
+      "text": "Man kan også sejle fra Ystad i Sverige, og så tager rejsen kun 80 minutter.",
+      "whisperText": "Man kan også sejle fra Ystad i Sverige og så tager rejsen kun 80 minutter.",
+      "textSource": "official",
+      "translation": "همچنین می‌توان از یستاد در سوئد قایق‌سواری کرد و سفر فقط 80 دقیقه طول می‌کشد."
+    },
+    {
+      "id": 61,
+      "start": 490.55999755859375,
+      "end": 493.55999755859375,
+      "text": "Det var alt for denne episode.",
+      "whisperText": "Det var alt for denne episode.",
+      "textSource": "official",
+      "translation": "این همه برای این قسمت بود."
+    },
+    {
+      "id": 62,
+      "start": 493.55999755859375,
+      "end": 498.55999755859375,
+      "text": "Jeg håber at du er blevet klogere på solskinsøen Bornholm.",
+      "whisperText": "Jeg håber, at du er blevet klogere på solskindsøen Bornholm.",
+      "textSource": "official",
+      "translation": "امیدوارم که درباره جزیره آفتابی بورنهولم اطلاعات بیشتری کسب کرده باشید."
+    },
+    {
+      "id": 63,
+      "start": 498.55999755859375,
+      "end": 502.55999755859375,
+      "text": "Du kan støtte podcasten på www.buymeacoff.ee/danskioererne.",
+      "whisperText": "Du kan støtte podcasten på ByMiaCoffee.",
+      "textSource": "official",
+      "translation": "شما می‌توانید از پادکست در www.buymeacoff.ee/danskioererne حمایت کنید."
+    },
+    {
+      "id": 64,
+      "start": 502.55999755859375,
+      "end": 504.55999755859375,
+      "text": "Tak fordi du lyttede med!",
+      "whisperText": "Tak fordi du lyttede med.",
+      "textSource": "official",
+      "translation": "متشکرم که گوش دادید!"
+    },
+    {
+      "id": 65,
+      "start": 508.55999755859375,
+      "end": 513.5599975585938,
+      "text": "Danske tekster af Jesper Buhl Scandinavian Text Service 2018",
+      "whisperText": "Danske tekster af Jesper Buhl Scandinavian Text Service 2018",
+      "textSource": "whisper",
+      "translation": "متن‌های دانمارکی از یسپر بول، سرویس متن‌های اسکاندیناویایی 2018"
+    }
+  ],
+  "sourceText": "official",
+  "translatedAt": "2026-12-11T06:28:28.109Z"
+}

@@ -1,0 +1,578 @@
+{
+  "text": "Download episoden her.Hej, og velkommen til første episode af ”Dansk i ørerne”. ”Dansk i ørerne” er en ny podcast, hvor jeg i korte afsnit vil snakke om emner, der er relateret til Danmark og danskerne. Jeg vil forsøge at snakke lidt langsommere og mere tydeligt, så man kan lytte til podcasten, selvom man ikke har dansk som sit modersmål. Man kan finde teksten til denne episode på podcastens hjemmeside, www.danskioererne.dk.\n\nDenne episode handler om dansk foreningsliv. Danmark er et foreningsland, og mange mener at foreningslivet er en af grundstenene i vores samfund og kultur. En forening er defineret som en forsamling af mennesker, der har en fælles interesse. Man kan også kalde en forening for en ”klub”. Den danske grundlov sikrer, at alle har ret til at danne en forening, så længe foreningens formål ikke overskrider de danske love. Det er et krav, at en forening skal være åben for alle, der ønsker at være medlem.\n\nI Danmark er omkring 3 millioner mennesker medlem af en forening. Der findes cirka 100.000 foreninger i Danmark. Disse foreninger er oftest drevet af frivillige personer – man estimerer at op mod 600.000 danskere laver frivilligt arbejde i en forening. At lave frivilligt arbejde betyder at man ikke får løn for det arbejder man laver. De mange foreninger findes i alle størrelser og er spredt over hele landet. Mange foreninger er sportsforeninger, fx fodboldklubber, håndboldklubber og rideklubber, men der findes også mange foreninger med helt andre formål; fx spejderforeninger, teatergrupper og frimærkeklubber.\n\nBåde børn og voksne er medlemmer i foreninger. Hos børn er det ofte sportsforeninger, musikforeninger og spejderforeninger, der er mest populære. Langt de fleste børn dyrker sport i en forening et par gange i ugen. I 2020 var 182.000 børn og unge fx medlem af en fodboldklub. Ofte er det børnenes forældre, der er frivillige i børnenes foreninger. Fx ved at sidde i bestyrelsen, køre børnene til stævner og kampe og bage kage til arrangementerne i foreningen. Mange voksne er ligeledes medlemmer i en forening.\n\nEn forening styres af en bestyrelse. Mindst en gang om året holder foreningen en generalforsamling, hvor foreningens medlemmer stemmer om, hvem der skal sidde i bestyrelsen. Det er som regel frivilligt arbejde at være i en forenings bestyrelse. Bestyrelsen holder løbende møder og beslutter hvad foreningen skal gøre. Fx hvilke arrangementer og aktiviteter, som foreningen skal afholde.Den danske foreningskultur startede i 1700-tallet og udsprang i København. En af de første foreninger man kender til, er Det Kongelige Danske Videnskabernes Selskab, der blev stiftet i 1742 med det formål at fremme oplysningen om historie, filosofi, naturvidenskab og matematik. I starten var det primært de mere velstillede borgere i samfundet, der dannede foreninger. I løbet af 1800-tallet begyndte større dele af befolkningen også at engagere sig i foreninger. I 1849 blev det skrevet i den danske grundlov, at alle borgere havde ret til at stifte en forening. Foreningskulturen førte også til dannelsen af fagforeninger, men det vil jeg fortælle om i en anden episode.\n\nDer er mange fordele ved at være med i en forening. Det er en god mulighed for at danne netværk og finde nye venner, lære sproget og stifte bekendtskab med den danske kultur. Man kan finde en forening ved at spørge i sit netværk, eller søge på kommunens hjemmesider. De fleste kommuner har en foreningsportal på deres hjemmeside. Det koster som regel et mindre gebyr at være medlem af en forening. Dette gebyr bruges til at betale klubbens udgifter, fx leje af lokaler, og til at afholde arrangementer. Ofte kan man dog deltage i et par af foreningens arrangementer gratis, inden man beslutter sig for om man vil betale for at være medlem.\n\nDet var alt for denne episode! Jeg håber du blev klogere på dansk foreningskultur. Tak fordi du lyttede med.",
+  "language": "danish",
+  "duration": 430.30999755859375,
+  "textSource": "official",
+  "matchRatio": 0.959,
+  "alignedAt": "2026-12-11T06:10:33.569Z",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0,
+      "end": 7.5,
+      "text": "Dansk i ørerne",
+      "whisperText": "Dansk i ørerne",
+      "textSource": "whisper"
+    },
+    {
+      "id": 1,
+      "start": 9.5,
+      "end": 16,
+      "text": "Hej, og velkommen til første episode af ”Dansk i ørerne”.",
+      "whisperText": "Hej og velkommen til første episode af Dansk i ørerne",
+      "textSource": "official"
+    },
+    {
+      "id": 2,
+      "start": 16.639999389648438,
+      "end": 20.360000610351562,
+      "text": "”Dansk i ørerne” er en ny podcast,",
+      "whisperText": "Dansk i ørerne er en ny podcast",
+      "textSource": "official"
+    },
+    {
+      "id": 3,
+      "start": 20.360000610351562,
+      "end": 24.65999984741211,
+      "text": "hvor jeg i korte afsnit vil snakke om emner,",
+      "whisperText": "hvor jeg i korte afsnit vil snakke om emner",
+      "textSource": "official"
+    },
+    {
+      "id": 4,
+      "start": 24.65999984741211,
+      "end": 28.260000228881836,
+      "text": "der er relateret til Danmark og danskerne.",
+      "whisperText": "der er relateret til Danmark og danskerne",
+      "textSource": "official"
+    },
+    {
+      "id": 5,
+      "start": 28.920000076293945,
+      "end": 34,
+      "text": "Jeg vil forsøge at snakke lidt langsommere og mere tydeligt,",
+      "whisperText": "Jeg vil forsøge at snakke lidt langsommere og mere tydeligt",
+      "textSource": "official"
+    },
+    {
+      "id": 6,
+      "start": 34,
+      "end": 36.5,
+      "text": "så man kan lytte til podcasten,",
+      "whisperText": "så man kan lytte til podcasten",
+      "textSource": "official"
+    },
+    {
+      "id": 7,
+      "start": 36.5,
+      "end": 40.5,
+      "text": "selvom man ikke har dansk som sit modersmål.",
+      "whisperText": "selvom man ikke har dansk som sit modersmål",
+      "textSource": "official"
+    },
+    {
+      "id": 8,
+      "start": 41.29999923706055,
+      "end": 44.599998474121094,
+      "text": "Man kan finde teksten til denne episode",
+      "whisperText": "Man kan finde teksten til denne episode",
+      "textSource": "official"
+    },
+    {
+      "id": 9,
+      "start": 44.599998474121094,
+      "end": 52.5,
+      "text": "på podcastens hjemmeside, www.danskioererne.dk.",
+      "whisperText": "på podcastens hjemmeside www.dansk i ørerne.dk",
+      "textSource": "official"
+    },
+    {
+      "id": 10,
+      "start": 52.5,
+      "end": 58.060001373291016,
+      "text": "Denne episode handler om dansk foreningsliv.",
+      "whisperText": "Denne episode handler om dansk foreningsliv",
+      "textSource": "official"
+    },
+    {
+      "id": 11,
+      "start": 58.060001373291016,
+      "end": 60.91999816894531,
+      "text": "Danmark er et foreningsland,",
+      "whisperText": "Danmark er et foreningsland",
+      "textSource": "official"
+    },
+    {
+      "id": 12,
+      "start": 60.91999816894531,
+      "end": 64.22000122070312,
+      "text": "og mange mener at foreningslivet",
+      "whisperText": "og mange mener at foreningslivet",
+      "textSource": "official"
+    },
+    {
+      "id": 13,
+      "start": 64.22000122070312,
+      "end": 69.81999969482422,
+      "text": "er en af grundstenene i vores samfund og kultur.",
+      "whisperText": "er en af grundstenene i vores samfund og kultur",
+      "textSource": "official"
+    },
+    {
+      "id": 14,
+      "start": 69.81999969482422,
+      "end": 74.9000015258789,
+      "text": "En forening er defineret som en forsamling af mennesker,",
+      "whisperText": "En forening er defineret som en forsamling af mennesker",
+      "textSource": "official"
+    },
+    {
+      "id": 15,
+      "start": 74.9000015258789,
+      "end": 78.36000061035156,
+      "text": "der har en fælles interesse.",
+      "whisperText": "der har en fælles interesse",
+      "textSource": "official"
+    },
+    {
+      "id": 16,
+      "start": 78.36000061035156,
+      "end": 82.9000015258789,
+      "text": "Man kan også kalde en forening for en ”klub”.",
+      "whisperText": "Man kan også kalde en forening for en klub",
+      "textSource": "official"
+    },
+    {
+      "id": 17,
+      "start": 82.9000015258789,
+      "end": 85.31999969482422,
+      "text": "Den danske grundlov sikrer,",
+      "whisperText": "Den danske grundlov sikrer",
+      "textSource": "official"
+    },
+    {
+      "id": 18,
+      "start": 85.31999969482422,
+      "end": 88.91999816894531,
+      "text": "at alle har ret til at danne en forening,",
+      "whisperText": "at alle har ret til at danne en forening",
+      "textSource": "official"
+    },
+    {
+      "id": 19,
+      "start": 88.91999816894531,
+      "end": 91.87999725341797,
+      "text": "så længe foreningens formål",
+      "whisperText": "så længe foreningens formål",
+      "textSource": "official"
+    },
+    {
+      "id": 20,
+      "start": 91.87999725341797,
+      "end": 95.72000122070312,
+      "text": "ikke overskrider de danske love.",
+      "whisperText": "ikke overskrider de danske love",
+      "textSource": "official"
+    },
+    {
+      "id": 21,
+      "start": 95.72000122070312,
+      "end": 100.5199966430664,
+      "text": "Det er et krav, at en forening skal være åben for alle,",
+      "whisperText": "Det er et krav at en forening skal være åben for alle",
+      "textSource": "official"
+    },
+    {
+      "id": 22,
+      "start": 100.5199966430664,
+      "end": 104.68000030517578,
+      "text": "der ønsker at være medlem.",
+      "whisperText": "der ønsker at være medlem",
+      "textSource": "official"
+    },
+    {
+      "id": 23,
+      "start": 104.68000030517578,
+      "end": 109.27999877929688,
+      "text": "I Danmark er omkring 3 millioner mennesker",
+      "whisperText": "I Danmark er omkring 3 millioner mennesker",
+      "textSource": "official"
+    },
+    {
+      "id": 24,
+      "start": 109.27999877929688,
+      "end": 112.16000366210938,
+      "text": "medlem af en forening.",
+      "whisperText": "medlem af en forening",
+      "textSource": "official"
+    },
+    {
+      "id": 25,
+      "start": 112.16000366210938,
+      "end": 118.76000213623047,
+      "text": "Der findes cirka 100.000 foreninger i Danmark.",
+      "whisperText": "Der findes ca. 100.000 foreninger i Danmark",
+      "textSource": "official"
+    },
+    {
+      "id": 26,
+      "start": 118.76000213623047,
+      "end": 124.66000366210938,
+      "text": "Disse foreninger er oftest drevet af frivillige personer –",
+      "whisperText": "Disse foreninger er oftest drevet af frivillige personer",
+      "textSource": "official"
+    },
+    {
+      "id": 27,
+      "start": 124.66000366210938,
+      "end": 129.9600067138672,
+      "text": "man estimerer at op mod 600.000 danskere",
+      "whisperText": "Man estimerer at op mod 600.000 danskere",
+      "textSource": "official"
+    },
+    {
+      "id": 28,
+      "start": 129.9600067138672,
+      "end": 134.6199951171875,
+      "text": "laver frivilligt arbejde i en forening.",
+      "whisperText": "laver frivilligt arbejde i en forening",
+      "textSource": "official"
+    },
+    {
+      "id": 29,
+      "start": 134.6199951171875,
+      "end": 137.22000122070312,
+      "text": "At lave frivilligt arbejde",
+      "whisperText": "At lave frivilligt arbejde",
+      "textSource": "official"
+    },
+    {
+      "id": 30,
+      "start": 137.22000122070312,
+      "end": 142.9199981689453,
+      "text": "betyder at man ikke får løn for det arbejder man laver.",
+      "whisperText": "betyder at man ikke får løn for det arbejde man laver",
+      "textSource": "official"
+    },
+    {
+      "id": 31,
+      "start": 142.9199981689453,
+      "end": 147.02000427246094,
+      "text": "De mange foreninger findes i alle størrelser",
+      "whisperText": "De mange foreninger findes i alle størrelser",
+      "textSource": "official"
+    },
+    {
+      "id": 32,
+      "start": 147.02000427246094,
+      "end": 150.6199951171875,
+      "text": "og er spredt over hele landet.",
+      "whisperText": "og er spredt over hele landet",
+      "textSource": "official"
+    },
+    {
+      "id": 33,
+      "start": 150.6199951171875,
+      "end": 154.22000122070312,
+      "text": "Mange foreninger er sportsforeninger, fx",
+      "whisperText": "Mange foreninger er sportsforeninger",
+      "textSource": "official"
+    },
+    {
+      "id": 34,
+      "start": 154.22000122070312,
+      "end": 159.86000061035156,
+      "text": "fodboldklubber, håndboldklubber og rideklubber,",
+      "whisperText": "f.eks. fodboldklubber, håndboldklubber og rideklubber",
+      "textSource": "official"
+    },
+    {
+      "id": 35,
+      "start": 159.86000061035156,
+      "end": 165.25999450683594,
+      "text": "men der findes også mange foreninger med helt andre formål; fx",
+      "whisperText": "Men der findes også mange foreninger med helt andre formål",
+      "textSource": "official"
+    },
+    {
+      "id": 36,
+      "start": 165.25999450683594,
+      "end": 172.36000061035156,
+      "text": "spejderforeninger, teatergrupper og frimærkeklubber.",
+      "whisperText": "f.eks. spejderforeninger, teatergrupper og frimærkeklubber",
+      "textSource": "official"
+    },
+    {
+      "id": 37,
+      "start": 172.36000061035156,
+      "end": 177.55999755859375,
+      "text": "Både børn og voksne er medlemmer i foreninger.",
+      "whisperText": "Både børn og voksne er medlemmer i foreninger",
+      "textSource": "official"
+    },
+    {
+      "id": 38,
+      "start": 177.55999755859375,
+      "end": 185.36000061035156,
+      "text": "Hos børn er det ofte sportsforeninger, musikforeninger og spejderforeninger,",
+      "whisperText": "Hos børn er det ofte sportsforeninger, musikforeninger og spejderforeninger",
+      "textSource": "official"
+    },
+    {
+      "id": 39,
+      "start": 185.36000061035156,
+      "end": 188.36000061035156,
+      "text": "der er mest populære.",
+      "whisperText": "der er mest populære",
+      "textSource": "official"
+    },
+    {
+      "id": 40,
+      "start": 188.36000061035156,
+      "end": 196.16000366210938,
+      "text": "Langt de fleste børn dyrker sport i en forening et par gange i ugen.",
+      "whisperText": "Langt de fleste børn dyrker sport i en forening et par gange i ugen",
+      "textSource": "official"
+    },
+    {
+      "id": 41,
+      "start": 196.16000366210938,
+      "end": 207.36000061035156,
+      "text": "I 2020 var 182.000 børn og unge fx medlem af en fodboldklub.",
+      "whisperText": "I 2020 var 182.000 børn og unge f.eks. medlem af en fodboldklub",
+      "textSource": "official"
+    },
+    {
+      "id": 42,
+      "start": 207.36000061035156,
+      "end": 214.66000366210938,
+      "text": "Ofte er det børnenes forældre, der er frivillige i børnenes foreninger.",
+      "whisperText": "Ofte er det børnenes forældre der er frivillige i børnenes foreninger",
+      "textSource": "official"
+    },
+    {
+      "id": 43,
+      "start": 214.66000366210938,
+      "end": 221.25999450683594,
+      "text": "Fx ved at sidde i bestyrelsen, køre børnene til stævner og kampe",
+      "whisperText": "f.eks. ved at sidde i bestyrelsen, køre børnene til stævner og kampe",
+      "textSource": "official"
+    },
+    {
+      "id": 44,
+      "start": 221.25999450683594,
+      "end": 226.25999450683594,
+      "text": "og bage kage til arrangementerne i foreningen.",
+      "whisperText": "og bage kage til arrangementerne i foreningen",
+      "textSource": "official"
+    },
+    {
+      "id": 45,
+      "start": 226.25999450683594,
+      "end": 232.55999755859375,
+      "text": "Mange voksne er ligeledes medlemmer i en forening.",
+      "whisperText": "Mange voksne er ligeledes medlemmer i en forening",
+      "textSource": "official"
+    },
+    {
+      "id": 46,
+      "start": 232.55999755859375,
+      "end": 237.55999755859375,
+      "text": "En forening styres af en bestyrelse.",
+      "whisperText": "En forening styres af en bestyrelse",
+      "textSource": "official"
+    },
+    {
+      "id": 47,
+      "start": 237.55999755859375,
+      "end": 244.05999755859375,
+      "text": "Mindst en gang om året holder foreningen en generalforsamling,",
+      "whisperText": "Mindst én gang om året holder foreningen en generalforsamling",
+      "textSource": "official"
+    },
+    {
+      "id": 48,
+      "start": 244.05999755859375,
+      "end": 251.05999755859375,
+      "text": "hvor foreningens medlemmer stemmer om, hvem der skal sidde i bestyrelsen.",
+      "whisperText": "hvor foreningens medlemmer stemmer om hvem der skal sidde i bestyrelsen",
+      "textSource": "official"
+    },
+    {
+      "id": 49,
+      "start": 251.05999755859375,
+      "end": 258.05999755859375,
+      "text": "Det er som regel frivilligt arbejde at være i en forenings bestyrelse.",
+      "whisperText": "Det er som regel frivilligt arbejde at være i en foreningsbestyrelse",
+      "textSource": "official"
+    },
+    {
+      "id": 50,
+      "start": 258.05999755859375,
+      "end": 265.05999755859375,
+      "text": "Bestyrelsen holder løbende møder og beslutter hvad foreningen skal gøre.",
+      "whisperText": "Bestyrelsen holder løbende møder og beslutter hvad foreningen skal gøre",
+      "textSource": "official"
+    },
+    {
+      "id": 51,
+      "start": 265.05999755859375,
+      "end": 273.05999755859375,
+      "text": "Fx hvilke arrangementer og aktiviteter, som foreningen skal afholde.",
+      "whisperText": "f.eks. hvilke arrangementer og aktiviteter som foreningen skal afholde",
+      "textSource": "official"
+    },
+    {
+      "id": 52,
+      "start": 273.05999755859375,
+      "end": 282.05999755859375,
+      "text": "Den danske foreningskultur startede i 1700-tallet og udsprang i København.",
+      "whisperText": "Den danske foreningskultur startede i 1700-tallet og udsprang i København",
+      "textSource": "official"
+    },
+    {
+      "id": 53,
+      "start": 282.05999755859375,
+      "end": 291.05999755859375,
+      "text": "En af de første foreninger man kender til, er Det Kongelige Danske Videnskabernes Selskab,",
+      "whisperText": "En af de første foreninger man kender til er det Kongelige Danske Videnskabernes Selskab",
+      "textSource": "official"
+    },
+    {
+      "id": 54,
+      "start": 291.05999755859375,
+      "end": 298.05999755859375,
+      "text": "der blev stiftet i 1742 med det formål at fremme oplysningen",
+      "whisperText": "der blev stiftet i 1742 med det formål at fremme oplysningen",
+      "textSource": "official"
+    },
+    {
+      "id": 55,
+      "start": 298.05999755859375,
+      "end": 305.05999755859375,
+      "text": "om historie, filosofi, naturvidenskab og matematik.",
+      "whisperText": "om historie, filosofi, naturvidenskab og matematik",
+      "textSource": "official"
+    },
+    {
+      "id": 56,
+      "start": 305.05999755859375,
+      "end": 313.05999755859375,
+      "text": "I starten var det primært de mere velstillede borgere i samfundet, der dannede foreninger.",
+      "whisperText": "I starten var det primært de mere velstillede borgere i samfundet der dannede foreninger",
+      "textSource": "official"
+    },
+    {
+      "id": 57,
+      "start": 313.05999755859375,
+      "end": 323.05999755859375,
+      "text": "I løbet af 1800-tallet begyndte større dele af befolkningen også at engagere sig i foreninger.",
+      "whisperText": "I løbet af 1800-tallet begyndte større dele af befolkningen også at engagere sig i foreninger",
+      "textSource": "official"
+    },
+    {
+      "id": 58,
+      "start": 323.05999755859375,
+      "end": 335.05999755859375,
+      "text": "I 1849 blev det skrevet i den danske grundlov, at alle borgere havde ret til at stifte en forening.",
+      "whisperText": "I 1849 blev det skrevet i den danske grundlov at alle borgere havde ret til at stifte en forening",
+      "textSource": "official"
+    },
+    {
+      "id": 59,
+      "start": 335.05999755859375,
+      "end": 346.05999755859375,
+      "text": "Foreningskulturen førte også til dannelsen af fagforeninger, men det vil jeg fortælle om i en anden episode.",
+      "whisperText": "Foreningskulturen førte også til dannelsen af fagforeninger, men det vil jeg fortælle om i en anden episode",
+      "textSource": "official"
+    },
+    {
+      "id": 60,
+      "start": 347.05999755859375,
+      "end": 352.05999755859375,
+      "text": "Der er mange fordele ved at være med i en forening.",
+      "whisperText": "Der er mange fordele ved at være med i en forening",
+      "textSource": "official"
+    },
+    {
+      "id": 61,
+      "start": 352.05999755859375,
+      "end": 364.05999755859375,
+      "text": "Det er en god mulighed for at danne netværk og finde nye venner, lære sproget og stifte bekendtskab med den danske kultur.",
+      "whisperText": "Det er en god mulighed for at danne netværk og finde nye venner, lære sproget og stifte bekendtskab med den danske kultur",
+      "textSource": "official"
+    },
+    {
+      "id": 62,
+      "start": 364.05999755859375,
+      "end": 373.05999755859375,
+      "text": "Man kan finde en forening ved at spørge i sit netværk, eller søge på kommunens hjemmesider.",
+      "whisperText": "Man kan finde en forening ved at spørge i sit netværk eller søge på kommunens hjemmesider",
+      "textSource": "official"
+    },
+    {
+      "id": 63,
+      "start": 373.05999755859375,
+      "end": 379.05999755859375,
+      "text": "De fleste kommuner har en foreningsportal på deres hjemmeside.",
+      "whisperText": "De fleste kommuner har en foreningsportal på deres hjemmeside",
+      "textSource": "official"
+    },
+    {
+      "id": 64,
+      "start": 379.05999755859375,
+      "end": 386.05999755859375,
+      "text": "Det koster som regel et mindre gebyr at være medlem af en forening.",
+      "whisperText": "Det koster som regel et mindre gebyr at være medlem af en forening",
+      "textSource": "official"
+    },
+    {
+      "id": 65,
+      "start": 386.05999755859375,
+      "end": 398.05999755859375,
+      "text": "Dette gebyr bruges til at betale klubbens udgifter, fx leje af lokaler, og til at afholde arrangementer.",
+      "whisperText": "Dette gebyr bruges til at betale klubbens udgifter, for eksempel leje af lokaler og til at afholde arrangementer",
+      "textSource": "official"
+    },
+    {
+      "id": 66,
+      "start": 398.05999755859375,
+      "end": 410.05999755859375,
+      "text": "Ofte kan man dog deltage i et par af foreningens arrangementer gratis, inden man beslutter sig for om man vil betale for at være medlem.",
+      "whisperText": "Ofte kan man dog deltage i et par af foreningens arrangementer gratis, inden man beslutter sig for om man vil betale for at være medlem",
+      "textSource": "official"
+    },
+    {
+      "id": 67,
+      "start": 410.05999755859375,
+      "end": 414.05999755859375,
+      "text": "Det var alt for denne episode!",
+      "whisperText": "Det var alt for denne episode",
+      "textSource": "official"
+    },
+    {
+      "id": 68,
+      "start": 414.05999755859375,
+      "end": 418.05999755859375,
+      "text": "Jeg håber du blev klogere på dansk foreningskultur.",
+      "whisperText": "Jeg håber du blev klogere på dansk foreningskultur",
+      "textSource": "official"
+    },
+    {
+      "id": 69,
+      "start": 418.05999755859375,
+      "end": 421.05999755859375,
+      "text": "Tak fordi du lyttede med.",
+      "whisperText": "Tak fordi du lyttede med",
+      "textSource": "official"
+    },
+    {
+      "id": 70,
+      "start": 428.05999755859375,
+      "end": 432.05999755859375,
+      "text": "Danske tekster af Jesper Buhl Scandinavian Text Service 2018",
+      "whisperText": "Danske tekster af Jesper Buhl Scandinavian Text Service 2018",
+      "textSource": "whisper"
+    }
+  ]
+}

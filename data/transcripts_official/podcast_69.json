@@ -1,0 +1,586 @@
+{
+  "text": "Hej, og velkommen til ”Dansk i ørerne”. I denne episode vil jeg fortælle om sommertid og vintertid. Hvis du bor i Nordeuropa eller USA, så ved du nok at man skifter mellem sommertid og vintertid. Men mange steder i verden benytter man ikke sommer- og vintertid, og uanset hvilket tidssystem man lever med, så er det de færreste der ved hvorfor der overhovedet findes forskellige tider, hvornår det blev indført og hvilke regler der er om sommertid og vintertid. Det vil jeg forsøge at gøre jer klogere på i denne episode. Du kan finde teksten til episoden på podcastens hjemmeside. På www.buymeacoff.ee/danskiorerne kan du finde ordlister og niveau 2-udgaven af episoden hvor jeg taler i almindeligt tempo. Du kan også støtte podcasten økonomisk.\n\nI Danmark skifter vi fra vintertid til sommertid natten mellem den sidste lørdag og den sidste søndag i marts. I 2024 betyder det, at vi skifter fra vintertid til sommertid den 31. marts. Når klokken bliver 2 om natten søndag den 31. marts, så stiller vi uret en time frem, så klokken bliver 3 med det samme. På den måde bliver hele døgnet rykket med én time. De fleste telefoner, computere og smartwatches rykker automatisk en time frem. Men hold øje med væghængte ure, uret i bilen, på ovnen og lignende. Her skal du nemlig ofte selv rykke viseren en time frem. Den sidste søndag i oktober går vi så tilbage til vintertid. Det er helt samme koncept som med sommertid, bortset fra at uret så stilles en time tilbage, i stedet for en time frem.\n\nSommertid blev for første gang nævnt lidt som en vittighed af Benjamin Franklin i et essay han skrev i år 1784. På den måde ville man kunne spare stearinlys senere på dagen. I Danmark afprøvede man for første gang sommertid under 1. verdenskrig i år 1916. Det gjorde man primært fordi tyskerne allerede havde indført sommertid for at spare på kul og petroleum. Det blev dog ikke en succes hos danskerne, og det var kun dette ene år det blev gjort. Under 2. verdenskrig blev det igen indført kortvarigt for at spare resurser.\n\nFørst i år 1980 blev sommertid officielt vedtaget i folketinget. Endnu engang blev det indført for at spare på energien. I 1970’erne var der oliekrise, og mange europæiske lande indførte sommertidsordninger, for at spare på resurserne. I år 1996 indførte EU en samlet sommertidslovgivning, for at sikre at alle medlemslandene havde ens regler.\n\nI virkeligheden er vintertid den ”rigtige” tid. Det kaldes også for normaltid. Der er løbende diskussioner om hvorvidt vi skal beholde sommertid og vintertid. Der er nemlig både fordele og ulemper ved at stille uret frem og tilbage. Et dansk studie har vist at 11% flere bliver ramt af depression i ugen efter skiftet til vintertid. Andre studier peger på at vi er mindre effektive på arbejdet om mandagen efter skift til sommertid, fordi vi har sovet mindre om natten. En anerkendt søvnforsker har fx kaldt sommertid og vintertid for ”verdens største søvneksperiment”, hvor mere end 1,5 milliarder mennesker to gange om året er tvungne deltagere. Det oprindelige argument om energibesparelse holder heller ikke længere. Fordi vi bruger LED-lys og mere klimavenlige energikilder, så sparer vi faktisk kun 1-2% energi pga. sommertid og vintertid. Det betyder at en gennemsnitlig dansk husstand sparer cirka 100 kr. om året. I 2018 gennemførte EU en stor høring om indbyggernes holdning til sommertid. Den viste at 84% af europæerne helst ville afskaffe sommertid. I Danmark var det også mere end 80%, der ønskede sommertid afskaffet. Faktisk findes der en decideret modstandsforening, der kaldes ”Landsforeningen mod sommertid”.\n\nMen det er slet ikke så simpelt. For én ting er at blive enige om at afskaffe sommertid og vintertid. Men derefter skal man så beslutte om man skal have konstant sommertid eller konstant vintertid. Det mest oplagte ville nok være at have konstant vintertid, der jo trods alt er normaltid. Men så mister man de lyse eftermiddags- og aftentimer, og det er bl.a. mange danske sportsforeninger og restauranter modstandere af.\n\nSkift mellem sommertid og vintertid kan også sommetider være bøvlet for arbejdspladser, der er i gang 24 timer i døgnet. Fx skal DSB lave en særlig køreplan for deres nattoge imens vi skifter tid. På sygehuse og plejehjem er der særlige guides og instruktioner, især i forhold til den slags medicin der skal gives med bestemte tidsintervaller.\n\nUdover at vi snart skifter til sommertid, så er det også snart påske. I episode 13 af podcasten kan du blive klogere på de danske påsketraditioner. Det var alt for denne episode. Tak fordi du lyttede med!",
+  "language": "danish",
+  "duration": 513.9000244140625,
+  "textSource": "official",
+  "matchRatio": 0.965,
+  "alignedAt": "2026-12-11T06:10:33.933Z",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0,
+      "end": 2,
+      "text": "Dansk i ørerne",
+      "whisperText": "Dansk i ørerne",
+      "textSource": "whisper"
+    },
+    {
+      "id": 1,
+      "start": 10,
+      "end": 13.5,
+      "text": "Hej, og velkommen til ”Dansk i ørerne”.",
+      "whisperText": "Hej og velkommen til Dansk i ørerne",
+      "textSource": "official"
+    },
+    {
+      "id": 2,
+      "start": 13.5,
+      "end": 19.5,
+      "text": "I denne episode vil jeg fortælle om sommertid og vintertid.",
+      "whisperText": "I denne episode vil jeg fortælle om sommertid og vintertid",
+      "textSource": "official"
+    },
+    {
+      "id": 3,
+      "start": 19.5,
+      "end": 24,
+      "text": "Hvis du bor i Nordeuropa eller USA,",
+      "whisperText": "Hvis du bor i Nordeuropa eller USA",
+      "textSource": "official"
+    },
+    {
+      "id": 4,
+      "start": 24,
+      "end": 29,
+      "text": "så ved du nok at man skifter mellem sommertid og vintertid.",
+      "whisperText": "så ved du nok, at man skifter mellem sommertid og vintertid",
+      "textSource": "official"
+    },
+    {
+      "id": 5,
+      "start": 29,
+      "end": 35,
+      "text": "Men mange steder i verden benytter man ikke sommer- og vintertid,",
+      "whisperText": "Men mange steder i verden benytter man ikke sommer- og vintertid",
+      "textSource": "official"
+    },
+    {
+      "id": 6,
+      "start": 35,
+      "end": 40,
+      "text": "og uanset hvilket tidssystem man lever med,",
+      "whisperText": "Og uanset hvilket tidssystem man lever med",
+      "textSource": "official"
+    },
+    {
+      "id": 7,
+      "start": 40,
+      "end": 43,
+      "text": "så er det de færreste der ved",
+      "whisperText": "så er det de færreste, der ved",
+      "textSource": "official"
+    },
+    {
+      "id": 8,
+      "start": 43,
+      "end": 47,
+      "text": "hvorfor der overhovedet findes forskellige tider,",
+      "whisperText": "hvorfor der overhovedet findes forskellige tider",
+      "textSource": "official"
+    },
+    {
+      "id": 9,
+      "start": 47,
+      "end": 49,
+      "text": "hvornår det blev indført",
+      "whisperText": "hvornår det blev indført",
+      "textSource": "official"
+    },
+    {
+      "id": 10,
+      "start": 49,
+      "end": 54,
+      "text": "og hvilke regler der er om sommertid og vintertid.",
+      "whisperText": "og hvilke regler der er om sommertid og vintertid",
+      "textSource": "official"
+    },
+    {
+      "id": 11,
+      "start": 55,
+      "end": 61,
+      "text": "Det vil jeg forsøge at gøre jer klogere på i denne episode.",
+      "whisperText": "Det vil jeg forsøge at gøre jer klogere på i denne episode",
+      "textSource": "official"
+    },
+    {
+      "id": 12,
+      "start": 61,
+      "end": 67,
+      "text": "Du kan finde teksten til episoden på podcastens hjemmeside.",
+      "whisperText": "Du kan finde teksten til episoden på podcastens hjemmeside",
+      "textSource": "official"
+    },
+    {
+      "id": 13,
+      "start": 67,
+      "end": 74,
+      "text": "På www.buymeacoff.ee/danskiorerne kan du finde ordlister og niveau 2-udgaven af episoden",
+      "whisperText": "På Buymeacoffee kan du finde ordlister og niveau 2 udgaven af episoden",
+      "textSource": "official"
+    },
+    {
+      "id": 14,
+      "start": 74,
+      "end": 78,
+      "text": "hvor jeg taler i almindeligt tempo.",
+      "whisperText": "hvor jeg taler i almindelig tempo",
+      "textSource": "official"
+    },
+    {
+      "id": 15,
+      "start": 78,
+      "end": 82,
+      "text": "Du kan også støtte podcasten økonomisk.",
+      "whisperText": "Du kan også støtte podcasten økonomisk",
+      "textSource": "official"
+    },
+    {
+      "id": 16,
+      "start": 84,
+      "end": 88,
+      "text": "I Danmark skifter vi fra vintertid til sommertid",
+      "whisperText": "I Danmark skifter vi fra vintertid til sommertid",
+      "textSource": "official"
+    },
+    {
+      "id": 17,
+      "start": 88,
+      "end": 95,
+      "text": "natten mellem den sidste lørdag og den sidste søndag i marts.",
+      "whisperText": "natten mellem den sidste lørdag og den sidste søndag i marts",
+      "textSource": "official"
+    },
+    {
+      "id": 18,
+      "start": 95,
+      "end": 105,
+      "text": "I 2024 betyder det, at vi skifter fra vintertid til sommertid den 31. marts.",
+      "whisperText": "I 2024 betyder det, at vi skifter fra vintertid til sommertid den 31. marts",
+      "textSource": "official"
+    },
+    {
+      "id": 19,
+      "start": 105,
+      "end": 111,
+      "text": "Når klokken bliver 2 om natten søndag den 31. marts,",
+      "whisperText": "Når klokken bliver to om natten søndag den 31. marts",
+      "textSource": "official"
+    },
+    {
+      "id": 20,
+      "start": 111,
+      "end": 118,
+      "text": "så stiller vi uret en time frem, så klokken bliver 3 med det samme.",
+      "whisperText": "så stiller vi uret en time frem, så klokken bliver tre med det samme",
+      "textSource": "official"
+    },
+    {
+      "id": 21,
+      "start": 118,
+      "end": 124,
+      "text": "På den måde bliver hele døgnet rykket med én time.",
+      "whisperText": "På den måde bliver hele døgnet rykket med en time",
+      "textSource": "official"
+    },
+    {
+      "id": 22,
+      "start": 124,
+      "end": 133,
+      "text": "De fleste telefoner, computere og smartwatches rykker automatisk en time frem.",
+      "whisperText": "De fleste telefoner, computere og smartwatches rykker automatisk en time frem",
+      "textSource": "official"
+    },
+    {
+      "id": 23,
+      "start": 133,
+      "end": 141,
+      "text": "Men hold øje med væghængte ure, uret i bilen, på ovnen og lignende.",
+      "whisperText": "Men hold øje med vækhængte ure, uret i bilen, på ovnen og lignende",
+      "textSource": "official"
+    },
+    {
+      "id": 24,
+      "start": 141,
+      "end": 146,
+      "text": "Her skal du nemlig ofte selv rykke viseren en time frem.",
+      "whisperText": "Her skal du nemlig ofte selv rykke viseren en time frem",
+      "textSource": "official"
+    },
+    {
+      "id": 25,
+      "start": 146,
+      "end": 153,
+      "text": "Den sidste søndag i oktober går vi så tilbage til vintertid.",
+      "whisperText": "Den sidste søndag i oktober går vi så tilbage til vintertid",
+      "textSource": "official"
+    },
+    {
+      "id": 26,
+      "start": 153,
+      "end": 158,
+      "text": "Det er helt samme koncept som med sommertid,",
+      "whisperText": "Det er helt samme koncept som med sommertid",
+      "textSource": "official"
+    },
+    {
+      "id": 27,
+      "start": 158,
+      "end": 166,
+      "text": "bortset fra at uret så stilles en time tilbage, i stedet for en time frem.",
+      "whisperText": "Bortset fra, at uret så stilles en time tilbage i stedet for en time frem",
+      "textSource": "official"
+    },
+    {
+      "id": 28,
+      "start": 167,
+      "end": 175,
+      "text": "Sommertid blev for første gang nævnt lidt som en vittighed af Benjamin Franklin",
+      "whisperText": "Sommertid blev for første gang nævnt lidt som en vidighed af Benjamin Franklin",
+      "textSource": "official"
+    },
+    {
+      "id": 29,
+      "start": 175,
+      "end": 181,
+      "text": "i et essay han skrev i år 1784.",
+      "whisperText": "i et essay han skrev i år 1784",
+      "textSource": "official"
+    },
+    {
+      "id": 30,
+      "start": 181,
+      "end": 188,
+      "text": "På den måde ville man kunne spare stearinlys senere på dagen.",
+      "whisperText": "På den måde ville man kunne spare starinlys senere på dagen",
+      "textSource": "official"
+    },
+    {
+      "id": 31,
+      "start": 188,
+      "end": 198,
+      "text": "I Danmark afprøvede man for første gang sommertid under 1. verdenskrig i år 1916.",
+      "whisperText": "I Danmark afprøvede man for første gang sommertid under 1. verdenskrig i år 1916",
+      "textSource": "official"
+    },
+    {
+      "id": 32,
+      "start": 198,
+      "end": 205,
+      "text": "Det gjorde man primært fordi tyskerne allerede havde indført sommertid",
+      "whisperText": "Det gjorde man primært, fordi tyskerne allerede havde indført sommertid",
+      "textSource": "official"
+    },
+    {
+      "id": 33,
+      "start": 205,
+      "end": 209,
+      "text": "for at spare på kul og petroleum.",
+      "whisperText": "for at spare på kul og petroleum",
+      "textSource": "official"
+    },
+    {
+      "id": 34,
+      "start": 209,
+      "end": 217,
+      "text": "Det blev dog ikke en succes hos danskerne, og det var kun dette ene år det blev gjort.",
+      "whisperText": "Det blev dog ikke en succes hos danskerne, og det var kun dette ene år det blev gjort",
+      "textSource": "official"
+    },
+    {
+      "id": 35,
+      "start": 217,
+      "end": 226,
+      "text": "Under 2. verdenskrig blev det igen indført kortvarigt for at spare resurser.",
+      "whisperText": "Under 2. verdenskrig blev det igen indført kortvejet for at spare ressourcer",
+      "textSource": "official"
+    },
+    {
+      "id": 36,
+      "start": 226,
+      "end": 234,
+      "text": "Først i år 1980 blev sommertid officielt vedtaget i folketinget.",
+      "whisperText": "Først i år 1980 blev sommertid officielt vedtaget i Folketinget",
+      "textSource": "official"
+    },
+    {
+      "id": 37,
+      "start": 235,
+      "end": 241,
+      "text": "Endnu engang blev det indført for at spare på energien.",
+      "whisperText": "Endnu en gang blev det indført for at spare på energien",
+      "textSource": "official"
+    },
+    {
+      "id": 38,
+      "start": 241,
+      "end": 251,
+      "text": "I 1970’erne var der oliekrise, og mange europæiske lande indførte sommertidsordninger,",
+      "whisperText": "I 1970'erne var der oljekrise, og mange europæiske lande indførte sommertidsordninger",
+      "textSource": "official"
+    },
+    {
+      "id": 39,
+      "start": 251,
+      "end": 254,
+      "text": "for at spare på resurserne.",
+      "whisperText": "for at spare på ressourcerne",
+      "textSource": "official"
+    },
+    {
+      "id": 40,
+      "start": 254,
+      "end": 262,
+      "text": "I år 1996 indførte EU en samlet sommertidslovgivning,",
+      "whisperText": "I år 1996 indførte EU en samlet sommertidslovgivning",
+      "textSource": "official"
+    },
+    {
+      "id": 41,
+      "start": 262,
+      "end": 268,
+      "text": "for at sikre at alle medlemslandene havde ens regler.",
+      "whisperText": "for at sikre at alle medlemslandene havde ens regler",
+      "textSource": "official"
+    },
+    {
+      "id": 42,
+      "start": 271,
+      "end": 276,
+      "text": "I virkeligheden er vintertid den ”rigtige” tid.",
+      "whisperText": "I virkeligheden er vintertid den rigtige tid",
+      "textSource": "official"
+    },
+    {
+      "id": 43,
+      "start": 276,
+      "end": 279,
+      "text": "Det kaldes også for normaltid.",
+      "whisperText": "Det kaldes også for normaltid",
+      "textSource": "official"
+    },
+    {
+      "id": 44,
+      "start": 280,
+      "end": 287,
+      "text": "Der er løbende diskussioner om hvorvidt vi skal beholde sommertid og vintertid.",
+      "whisperText": "Der er løbende diskussioner om hvorvidt vi skal beholde sommertid og vintertid",
+      "textSource": "official"
+    },
+    {
+      "id": 45,
+      "start": 287,
+      "end": 295,
+      "text": "Der er nemlig både fordele og ulemper ved at stille uret frem og tilbage.",
+      "whisperText": "Der er nemlig både fordele og ulemper ved at stille uret frem og tilbage",
+      "textSource": "official"
+    },
+    {
+      "id": 46,
+      "start": 295,
+      "end": 307,
+      "text": "Et dansk studie har vist at 11% flere bliver ramt af depression i ugen efter skiftet til vintertid.",
+      "whisperText": "Et dansk studie har vist at 11% flere bliver ramt af depression i ugen efter skiftet til vintertid",
+      "textSource": "official"
+    },
+    {
+      "id": 47,
+      "start": 307,
+      "end": 317,
+      "text": "Andre studier peger på at vi er mindre effektive på arbejdet om mandagen efter skift til sommertid,",
+      "whisperText": "Andre studier peger på at vi er mindre effektive på arbejdet om mandagen efter skift til sommertid",
+      "textSource": "official"
+    },
+    {
+      "id": 48,
+      "start": 317,
+      "end": 321,
+      "text": "fordi vi har sovet mindre om natten.",
+      "whisperText": "fordi vi har sovet mindre om natten",
+      "textSource": "official"
+    },
+    {
+      "id": 49,
+      "start": 321,
+      "end": 331,
+      "text": "En anerkendt søvnforsker har fx kaldt sommertid og vintertid for ”verdens største søvneksperiment”,",
+      "whisperText": "En anerkendt søvnforsker har fx kaldt sommertid og vintertid for verdens største søvneksperiment",
+      "textSource": "official"
+    },
+    {
+      "id": 50,
+      "start": 331,
+      "end": 340,
+      "text": "hvor mere end 1,5 milliarder mennesker to gange om året er tvungne deltagere.",
+      "whisperText": "hvor mere end 1,5 milliarder mennesker to gange om året er tvungne deltagere",
+      "textSource": "official"
+    },
+    {
+      "id": 51,
+      "start": 340,
+      "end": 348,
+      "text": "Det oprindelige argument om energibesparelse holder heller ikke længere.",
+      "whisperText": "Det oprindelige argument om energibesparelse holder heller ikke længere",
+      "textSource": "official"
+    },
+    {
+      "id": 52,
+      "start": 348,
+      "end": 355,
+      "text": "Fordi vi bruger LED-lys og mere klimavenlige energikilder,",
+      "whisperText": "Fordi vi bruger LED-lys og mere klimavenlige energikilder",
+      "textSource": "official"
+    },
+    {
+      "id": 53,
+      "start": 355,
+      "end": 363,
+      "text": "så sparer vi faktisk kun 1-2% energi pga. sommertid og vintertid.",
+      "whisperText": "så sparer vi faktisk kun 1-2% energi på grund af sommertid og vintertid",
+      "textSource": "official"
+    },
+    {
+      "id": 54,
+      "start": 363,
+      "end": 371,
+      "text": "Det betyder at en gennemsnitlig dansk husstand sparer cirka 100 kr. om året.",
+      "whisperText": "Det betyder at en gennemsnitlig dansk husstand sparer ca. 100 kr. om året",
+      "textSource": "official"
+    },
+    {
+      "id": 55,
+      "start": 371,
+      "end": 381,
+      "text": "I 2018 gennemførte EU en stor høring om indbyggernes holdning til sommertid.",
+      "whisperText": "I 2018 gennemførte EU en stor høring om indbyggernes holdning til sommertid",
+      "textSource": "official"
+    },
+    {
+      "id": 56,
+      "start": 381,
+      "end": 389,
+      "text": "Den viste at 84% af europæerne helst ville afskaffe sommertid.",
+      "whisperText": "Den viste at 84% af europæerne helst ville afskaffe sommertid",
+      "textSource": "official"
+    },
+    {
+      "id": 57,
+      "start": 389,
+      "end": 396,
+      "text": "I Danmark var det også mere end 80%, der ønskede sommertid afskaffet.",
+      "whisperText": "I Danmark var det også mere end 80% der ønskede sommertid afskaffet",
+      "textSource": "official"
+    },
+    {
+      "id": 58,
+      "start": 396,
+      "end": 405,
+      "text": "Faktisk findes der en decideret modstandsforening, der kaldes ”Landsforeningen mod sommertid”.",
+      "whisperText": "Faktisk findes der en decideret modstandsforening der kaldes Landsforeningen mod sommertid",
+      "textSource": "official"
+    },
+    {
+      "id": 59,
+      "start": 405,
+      "end": 409,
+      "text": "Men det er slet ikke så simpelt.",
+      "whisperText": "Men det er slet ikke så simpelt",
+      "textSource": "official"
+    },
+    {
+      "id": 60,
+      "start": 409,
+      "end": 416,
+      "text": "For én ting er at blive enige om at afskaffe sommertid og vintertid.",
+      "whisperText": "For en ting er at blive enige om at afskaffe sommertid og vintertid",
+      "textSource": "official"
+    },
+    {
+      "id": 61,
+      "start": 416,
+      "end": 426,
+      "text": "Men derefter skal man så beslutte om man skal have konstant sommertid eller konstant vintertid.",
+      "whisperText": "Men derefter skal man så beslutte om man skal have konstant sommertid eller konstant vintertid",
+      "textSource": "official"
+    },
+    {
+      "id": 62,
+      "start": 426,
+      "end": 435,
+      "text": "Det mest oplagte ville nok være at have konstant vintertid, der jo trods alt er normaltid.",
+      "whisperText": "Det mest oplagte ville nok være at have konstant vintertid der jo trods alt er normaltid",
+      "textSource": "official"
+    },
+    {
+      "id": 63,
+      "start": 435,
+      "end": 441,
+      "text": "Men så mister man de lyse eftermiddags- og aftentimer,",
+      "whisperText": "Men så mister man de lyse eftermiddags- og aftentimer",
+      "textSource": "official"
+    },
+    {
+      "id": 64,
+      "start": 441,
+      "end": 448,
+      "text": "og det er bl.a. mange danske sportsforeninger og restauranter modstandere af.",
+      "whisperText": "og det er bl.a. mange danske sportsforeninger og restauranter modstandere af",
+      "textSource": "official"
+    },
+    {
+      "id": 65,
+      "start": 449,
+      "end": 462,
+      "text": "Skift mellem sommertid og vintertid kan også sommetider være bøvlet for arbejdspladser, der er i gang 24 timer i døgnet.",
+      "whisperText": "Skift mellem sommertid og vintertid kan også somme tider være bøvlet for arbejdspladser der er i gang 24 timer i døgnet",
+      "textSource": "official"
+    },
+    {
+      "id": 66,
+      "start": 462,
+      "end": 471,
+      "text": "Fx skal DSB lave en særlig køreplan for deres nattoge imens vi skifter tid.",
+      "whisperText": "F.eks. skal DSB lave en særlig køreplan for deres nattoge imens vi skifter tid",
+      "textSource": "official"
+    },
+    {
+      "id": 67,
+      "start": 471,
+      "end": 477,
+      "text": "På sygehuse og plejehjem er der særlige guides og instruktioner,",
+      "whisperText": "På sygehuse og plejehjem er der særlige guides og instruktioner",
+      "textSource": "official"
+    },
+    {
+      "id": 68,
+      "start": 477,
+      "end": 485,
+      "text": "især i forhold til den slags medicin der skal gives med bestemte tidsintervaller.",
+      "whisperText": "især i forhold til den slags medicin der skal gives med bestemte tidsintervaller",
+      "textSource": "official"
+    },
+    {
+      "id": 69,
+      "start": 485,
+      "end": 492,
+      "text": "Udover at vi snart skifter til sommertid, så er det også snart påske.",
+      "whisperText": "Udover at vi snart skifter til sommertid så er det også snart påske",
+      "textSource": "official"
+    },
+    {
+      "id": 70,
+      "start": 492,
+      "end": 499,
+      "text": "I episode 13 af podcasten kan du blive klogere på de danske påsketraditioner.",
+      "whisperText": "I episode 13 af podcasten kan du blive klogere på de danske påsketraditioner",
+      "textSource": "official"
+    },
+    {
+      "id": 71,
+      "start": 499,
+      "end": 504,
+      "text": "Det var alt for denne episode. Tak fordi du lyttede med!",
+      "whisperText": "Det var alt for denne episode. Tak fordi du lyttede med",
+      "textSource": "official"
+    }
+  ]
+}

@@ -56,7 +56,7 @@ function delay(ms) {
 /**
  * Batch translate podcasts
  */
-async function batchTranslate(startIndex = 0, limit = 10) {
+async function batchTranslate(startIndex = 0, limit = 10, { retranslate = false } = {}) {
   console.log('\n' + '='.repeat(70));
   console.log('🌐 BATCH TRANSLATION');
   console.log('='.repeat(70));
@@ -101,15 +101,18 @@ async function batchTranslate(startIndex = 0, limit = 10) {
     console.log(`[${current}/${endIndex}] Translating podcast #${podcastId}`);
     console.log('─'.repeat(70));
     
-    // Check if already translated
-    if (loadTranslation(podcastId)) {
+    // Check if already translated. With --retranslate, redo translations that
+    // were made from Whisper's text before the official text was available.
+    const existing = loadTranslation(podcastId);
+    const fromOfficial = existing && existing.sourceText === 'official';
+    if (existing && (!retranslate || fromOfficial)) {
       console.log('⏭️  SKIPPED: Translation already exists');
       skipped.push(podcastId);
       continue;
     }
     
     try {
-      await translatePodcast(podcastId);
+      await translatePodcast(podcastId, { force: retranslate });
       
       console.log(`✅ SUCCESS: Podcast #${podcastId} translated`);
       translated.push(podcastId);
@@ -184,7 +187,7 @@ async function main() {
   }
   
   try {
-    await batchTranslate(startIndex, limit);
+    await batchTranslate(startIndex, limit, { retranslate: args.includes('--retranslate') });
   } catch (error) {
     console.error('\n❌ Batch translation failed:', error.message);
     process.exit(1);

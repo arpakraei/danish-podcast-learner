@@ -1,0 +1,489 @@
+{
+  "text": "Download episoden her. Hej, og velkommen til ”Dansk i ørerne”. I denne episode vil jeg fortælle om Danmarks tredjestørste by, Odense. Du kan finde teksten til episoden på podcastens hjemmeside.\n\nOdense ligger på Fyn og har omkring 180.000 indbyggere. Odense er en del af region Syddanmark. Desuden er Odense en af Danmarks ældste byer. Man har fundet spor af jernalderbyer i udkanten af Odense, og byen nævnes første gang på skrift i år 988. I vikingetiden og middelalderen udviklede byen sig meget. Odense Å løber ind gennem byen og munder ud i Odense fjord, og derudover ligger det lige på vejen, når man krydser Fyn. Derfor havde byen en strategisk beliggenhed, der gjorde den god til handel via vej og via havet. I middelalderen ramte pesten store dele af Danmark, og også Odense, hvor en tredjedel af byens indbyggere døde af pest.\n\nI dag kan man stadig se mange gamle bygninger og bindingsværkshuse i Odense. Bl.a. har Odense flere gamle kirker, så som Odense Domkirke, kaldet Skt. Knuds Kirke, Sankt Hans Kirke og Dalum Kirke. Desuden ligger Odense Slot i Kongens Have i Odense. Nogle kalder Odense for ”villakvarterernes by”. Det skyldes, at de fleste indbyggere i Odense faktisk ikke bor i Odense centrum. I stedet findes der mange store parcelhuskvarterer i Odense.\n\nDen kendte digter og forfatter, H. C. Andersen blev født i Odense og havde en del af sin opvækst i byen. I Odense kan man besøge museet, ”H. C. Andersens hus”, der er et kreativt museum, hvor man bliver introduceret til H. C. Andersens liv, karriere og ikke mindst hans eventyr. Sammen med museet er der desuden bygget en smuk have.\n\nDanmarks tredjestørste universitet ligger i Odense, og hedder ”Syddansk Universitet”. I daglig tale kaldes det blot ”SDU”. Universitetet har dog også afdelinger i andre byer. Der er omkring 30.000 studerende og 3.700 ansatte på SDU. Universitetet blev grundlagt i år 1966, og størstedelen af universitetet ligger i et stort byggeri i den sydøstlige del af byen. Udover universitetet, findes flere store uddannelsesinstitutioner i Odense. Bl.a. Erhvervsakademiet Lillebælt og University College Lillebælt. Uddannelsesinstitutionerne trækker mange unge mennesker til Odense.\n\nI Odense ligger også et lokalt bryghus, kaldet ”Albani Bryggerierne”. Det blev grundlagt helt tilbage i år 1859. Bryggeriet blev en af de første store industrivirksomheder i Odense. Albani Bryggeri har omkring 200 medarbejdere, og har siden år 2000 været en del af ”Royal Unibrew”. Hvis man besøger Odense, kan man komme på rundvisning hos Albani og se hvordan ølbrygningen foregår. Og en lille sjov detalje er, at selveste H. C. Andersen faktisk var utroligt glad for Albani øl! I et brev til en ven skrev han følgende: ”Jeg kan ikke rose denne øl højt nok! Den er forfriskende, delikat og stærk. Prøv den!”.\n\nDer er mange spændende turistattraktioner og kulturtilbud i Odense. Odense Zoo er en af Danmarks mest populære turistattraktioner, og her bor der omkring 150 forskellige dyrearter. I udkanten af byen ligger ”Den Fynske Landsby”, et frilandsmuseum, der viser hvordan fynske landmænd levede i 1800-tallet. Odense Teater er en populær kulturinstitution i Odense, og faktisk også Danmarks næstældste teater. Det blev etableret i år 1796. H. C. Andersen havde sin debut som statist på Odense Teater.\n\nOdense har også en fodboldklub, der spiller i den bedste danske liga. Klubben hedder ”Odense Boldklub”, og kaldes ofte bare for ”OB”. Sidst OB vandt medalje i Superligaen, var i år 2010, hvor de vandt sølv. En af fodboldklubbens største sponsorer er naturligvis det lokale Albani Bryggeri.\n\nDet var alt for denne episode. Jeg håber du er blevet klogere på Odense. Du kan støtte podcasten på www.buymeacoff.ee/danskioererne. Tak fordi du lyttede med!",
+  "language": "danish",
+  "duration": 428.3299865722656,
+  "textSource": "official",
+  "matchRatio": 0.934,
+  "alignedAt": "2026-12-11T06:10:33.715Z",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0,
+      "end": 13.65999984741211,
+      "text": "Hej, og velkommen til ”Dansk i ørerne”.",
+      "whisperText": "Hej og velkommen til Dansk i Ørene.",
+      "textSource": "official",
+      "translation": "سلام و خوش آمدید به \"دانمارکی در گوش‌ها\"."
+    },
+    {
+      "id": 1,
+      "start": 13.65999984741211,
+      "end": 21.579999923706055,
+      "text": "I denne episode vil jeg fortælle om Danmarks tredjestørste by, Odense.",
+      "whisperText": "I denne episode vil jeg fortælle om Danmarks tredje største by, Odense.",
+      "textSource": "official",
+      "translation": "در این قسمت می‌خواهم درباره سومین شهر بزرگ دانمارک، اودنسه، صحبت کنم."
+    },
+    {
+      "id": 2,
+      "start": 21.579999923706055,
+      "end": 27.020000457763672,
+      "text": "Du kan finde teksten til episoden på podcastens hjemmeside.",
+      "whisperText": "Du kan finde teksten til episoden på podcastens hjemmeside.",
+      "textSource": "official",
+      "translation": "می‌توانید متن این قسمت را در وب‌سایت پادکست پیدا کنید."
+    },
+    {
+      "id": 3,
+      "start": 28.020000457763672,
+      "end": 36.02000045776367,
+      "text": "Odense ligger på Fyn og har omkring 180.000 indbyggere.",
+      "whisperText": "Odense ligger på Fyn og har omkring 180.000 indbyggere.",
+      "textSource": "official",
+      "translation": "اودنسه در جزیره فین قرار دارد و حدود ۱۸۰,۰۰۰ نفر جمعیت دارد."
+    },
+    {
+      "id": 4,
+      "start": 36.02000045776367,
+      "end": 40.02000045776367,
+      "text": "Odense er en del af region Syddanmark.",
+      "whisperText": "Odense er en del af Region Syddanmark.",
+      "textSource": "official",
+      "translation": "اودنسه بخشی از منطقه دانمارک جنوبی است."
+    },
+    {
+      "id": 5,
+      "start": 40.02000045776367,
+      "end": 46.02000045776367,
+      "text": "Desuden er Odense en af Danmarks ældste byer.",
+      "whisperText": "Desuden er Odense en af Danmarks ældste byer.",
+      "textSource": "official",
+      "translation": "علاوه بر این، اودنسه یکی از قدیمی‌ترین شهرهای دانمارک است."
+    },
+    {
+      "id": 6,
+      "start": 46.02000045776367,
+      "end": 52.02000045776367,
+      "text": "Man har fundet spor af jernalderbyer i udkanten af Odense,",
+      "whisperText": "Man har fundet spor af jernalderbyer i udkanten af Odense,",
+      "textSource": "official",
+      "translation": "آثار شهرهای دوره آهن در حاشیه اودنسه پیدا شده است،"
+    },
+    {
+      "id": 7,
+      "start": 52.02000045776367,
+      "end": 59.02000045776367,
+      "text": "og byen nævnes første gang på skrift i år 988.",
+      "whisperText": "og byen nævnes første gang på skrift i år 988.",
+      "textSource": "official",
+      "translation": "و این شهر برای اولین بار در سال ۹۸۸ به صورت مکتوب ذکر شده است."
+    },
+    {
+      "id": 8,
+      "start": 59.02000045776367,
+      "end": 66.0199966430664,
+      "text": "I vikingetiden og middelalderen udviklede byen sig meget.",
+      "whisperText": "I vikingetiden og middelalderen udviklede byen så meget.",
+      "textSource": "official",
+      "translation": "در دوران وایکینگ‌ها و قرون وسطی، شهر به شدت توسعه یافت."
+    },
+    {
+      "id": 9,
+      "start": 66.0199966430664,
+      "end": 72.0199966430664,
+      "text": "Odense Å løber ind gennem byen og munder ud i Odense fjord,",
+      "whisperText": "Odenseå løber ind gennem byen og mundter ud i Odensefjord,",
+      "textSource": "official",
+      "translation": "رودخانه اودنسه از میان شهر عبور می‌کند و به خلیج اودنسه می‌ریزد،"
+    },
+    {
+      "id": 10,
+      "start": 72.0199966430664,
+      "end": 78.0199966430664,
+      "text": "og derudover ligger det lige på vejen, når man krydser Fyn.",
+      "whisperText": "og derudover ligger det lige på vejen, når man krydser Fyn.",
+      "textSource": "official",
+      "translation": "و علاوه بر این، این شهر در مسیر است، زمانی که از فین عبور می‌کنید."
+    },
+    {
+      "id": 11,
+      "start": 78.0199966430664,
+      "end": 88.0199966430664,
+      "text": "Derfor havde byen en strategisk beliggenhed, der gjorde den god til handel via vej og via havet.",
+      "whisperText": "Derfor havde byen en strategisk beliggenhed, der gjorde den god til handel via vej og via havet.",
+      "textSource": "official",
+      "translation": "به همین دلیل، این شهر موقعیت استراتژیکی داشت که آن را برای تجارت از طریق جاده و دریا مناسب می‌کرد."
+    },
+    {
+      "id": 12,
+      "start": 88.0199966430664,
+      "end": 95.0199966430664,
+      "text": "I middelalderen ramte pesten store dele af Danmark, og også Odense,",
+      "whisperText": "I middelalderen ramte pesten store dele af Danmark og også Odense,",
+      "textSource": "official",
+      "translation": "در قرون وسطی، طاعون بخش‌های بزرگی از دانمارک را تحت تأثیر قرار داد و همچنین اودنسه،"
+    },
+    {
+      "id": 13,
+      "start": 95.0199966430664,
+      "end": 101.0199966430664,
+      "text": "hvor en tredjedel af byens indbyggere døde af pest.",
+      "whisperText": "hvor en tredjedel af byens indbyggere døde af pest.",
+      "textSource": "official",
+      "translation": "جایی که یک سوم از ساکنان شهر به طاعون مردند."
+    },
+    {
+      "id": 14,
+      "start": 101.0199966430664,
+      "end": 109.0199966430664,
+      "text": "I dag kan man stadig se mange gamle bygninger og bindingsværkshuse i Odense.",
+      "whisperText": "I dag kan man stadig se mange gamle bygninger og bindingsværkshuse i Odense.",
+      "textSource": "official",
+      "translation": "امروزه هنوز می‌توان بسیاری از ساختمان‌های قدیمی و خانه‌های چوبی در اودنسه را دید."
+    },
+    {
+      "id": 15,
+      "start": 109.0199966430664,
+      "end": 114.0199966430664,
+      "text": "Bl.a. har Odense flere gamle kirker, så som",
+      "whisperText": "Blandt andet har Odense flere gamle kirker,",
+      "textSource": "official",
+      "translation": "از جمله، اودنسه چندین کلیسای قدیمی دارد، مانند"
+    },
+    {
+      "id": 16,
+      "start": 114.0199966430664,
+      "end": 123.0199966430664,
+      "text": "Odense Domkirke, kaldet Skt. Knuds Kirke, Sankt Hans Kirke og Dalum Kirke.",
+      "whisperText": "såsom Odense Domkirke, kaldet Sankt Knuds Kirke, Sankthans Kirke og Dalum Kirke.",
+      "textSource": "official",
+      "translation": "کلیسای جامع اودنسه، که به نام کلیسای سنت کنتس، کلیسای سنت هانس و کلیسای دالوم شناخته می‌شود."
+    },
+    {
+      "id": 17,
+      "start": 123.0199966430664,
+      "end": 129.02000427246094,
+      "text": "Desuden ligger Odense Slot i Kongens Have i Odense.",
+      "whisperText": "Desuden ligger Odenses Slot i Kongens Have i Odense.",
+      "textSource": "official",
+      "translation": "علاوه بر این، قلعه اودنسه در باغ سلطنتی در اودنسه واقع شده است."
+    },
+    {
+      "id": 18,
+      "start": 129.02000427246094,
+      "end": 134.02000427246094,
+      "text": "Nogle kalder Odense for ”villakvarterernes by”.",
+      "whisperText": "Nogle kalder Odense for Villakvarterernes by.",
+      "textSource": "official",
+      "translation": "برخی اودنسه را \"شهر محله‌های ویلایی\" می‌نامند."
+    },
+    {
+      "id": 19,
+      "start": 134.02000427246094,
+      "end": 143.02000427246094,
+      "text": "Det skyldes, at de fleste indbyggere i Odense faktisk ikke bor i Odense centrum.",
+      "whisperText": "Det skyldes, at de fleste indbyggere i Odense faktisk ikke bor i Odenses centrum.",
+      "textSource": "official",
+      "translation": "این به این دلیل است که بیشتر ساکنان اودنسه در واقع در مرکز اودنسه زندگی نمی‌کنند."
+    },
+    {
+      "id": 20,
+      "start": 143.02000427246094,
+      "end": 150.02000427246094,
+      "text": "I stedet findes der mange store parcelhuskvarterer i Odense.",
+      "whisperText": "I stedet findes der mange store parcelhuskvarterer i Odense.",
+      "textSource": "official",
+      "translation": "در عوض، محله‌های بزرگ خانه‌های ویلایی زیادی در اودنسه وجود دارد."
+    },
+    {
+      "id": 21,
+      "start": 151.02000427246094,
+      "end": 162.02000427246094,
+      "text": "Den kendte digter og forfatter, H. C. Andersen blev født i Odense og havde en del af sin opvækst i byen.",
+      "whisperText": "Den kendte digter og forfatter H.C. Andersen blev født i Odense og havde en del af sin opvækst i byen.",
+      "textSource": "official",
+      "translation": "شاعر و نویسنده معروف، هانس کریستیان اندرسن در اودنسه به دنیا آمد و بخشی از دوران کودکی‌اش را در این شهر گذراند."
+    },
+    {
+      "id": 22,
+      "start": 162.02000427246094,
+      "end": 168.02000427246094,
+      "text": "I Odense kan man besøge museet, ”H. C. Andersens hus”,",
+      "whisperText": "I Odense kan man besøge museet H.C. Andersens Hus,",
+      "textSource": "official",
+      "translation": "در اودنسه می‌توان از موزه \"خانه هانس کریستیان اندرسن\" بازدید کرد،"
+    },
+    {
+      "id": 23,
+      "start": 168.02000427246094,
+      "end": 180.02000427246094,
+      "text": "der er et kreativt museum, hvor man bliver introduceret til H. C. Andersens liv, karriere og ikke mindst hans eventyr.",
+      "whisperText": "der er et kreativt museum, hvor man bliver introduceret til H.C. Andersens liv, karriere og ikke mindst hans eventyr.",
+      "textSource": "official",
+      "translation": "که یک موزه خلاقانه است و شما را با زندگی، حرفه و به ویژه داستان‌هایش آشنا می‌کند."
+    },
+    {
+      "id": 24,
+      "start": 180.02000427246094,
+      "end": 186.02000427246094,
+      "text": "Sammen med museet er der desuden bygget en smuk have.",
+      "whisperText": "Sammen med museet er der desuden bygget en smuk have.",
+      "textSource": "official",
+      "translation": "به همراه موزه، یک باغ زیبا نیز ساخته شده است."
+    },
+    {
+      "id": 25,
+      "start": 186.02000427246094,
+      "end": 195.02000427246094,
+      "text": "Danmarks tredjestørste universitet ligger i Odense, og hedder ”Syddansk Universitet”.",
+      "whisperText": "Danmarks tredje største universitet ligger i Odense og hedder Syddansk Universitet.",
+      "textSource": "official",
+      "translation": "سومین دانشگاه بزرگ دانمارک در اودنسه واقع شده و \"دانشگاه سیودانمارک\" نام دارد."
+    },
+    {
+      "id": 26,
+      "start": 195.02000427246094,
+      "end": 200.02000427246094,
+      "text": "I daglig tale kaldes det blot ”SDU”.",
+      "whisperText": "I daglig tale kaldes det blot SDU.",
+      "textSource": "official",
+      "translation": "در گفتار روزمره به سادگی \"SDU\" نامیده می‌شود."
+    },
+    {
+      "id": 27,
+      "start": 200.02000427246094,
+      "end": 206.02000427246094,
+      "text": "Universitetet har dog også afdelinger i andre byer.",
+      "whisperText": "Universitetet har dog også afdelinger i andre byer.",
+      "textSource": "official",
+      "translation": "با این حال، دانشگاه همچنین دارای شعبه‌هایی در شهرهای دیگر است."
+    },
+    {
+      "id": 28,
+      "start": 206.02000427246094,
+      "end": 215.02000427246094,
+      "text": "Der er omkring 30.000 studerende og 3.700 ansatte på SDU.",
+      "whisperText": "Der er omkring 30.000 studerende og 3.700 ansatte på SDU.",
+      "textSource": "official",
+      "translation": "حدود 30,000 دانشجو و 3,700 کارمند در SDU وجود دارد."
+    },
+    {
+      "id": 29,
+      "start": 215.02000427246094,
+      "end": 230.02000427246094,
+      "text": "Universitetet blev grundlagt i år 1966, og størstedelen af universitetet ligger i et stort byggeri i den sydøstlige del af byen.",
+      "whisperText": "Universitetet blev grundlagt i år 1966 og største delen af universitetet ligger i et stort byggeri i den sydøstlige del af byen.",
+      "textSource": "official",
+      "translation": "این دانشگاه در سال 1966 تأسیس شد و بخش عمده‌ای از آن در یک ساختمان بزرگ در قسمت جنوب شرقی شهر واقع شده است."
+    },
+    {
+      "id": 30,
+      "start": 230.02000427246094,
+      "end": 238.02000427246094,
+      "text": "Udover universitetet, findes flere store uddannelsesinstitutioner i Odense.",
+      "whisperText": "Udover universitetet findes flere store uddannelsesinstitutioner i Odense.",
+      "textSource": "official",
+      "translation": "علاوه بر دانشگاه، چندین مؤسسه آموزشی بزرگ در اودنس وجود دارد."
+    },
+    {
+      "id": 31,
+      "start": 238.02000427246094,
+      "end": 245.02000427246094,
+      "text": "Bl.a. Erhvervsakademiet Lillebælt og University College Lillebælt.",
+      "whisperText": "Blandt andet Erhvervsakademiet Lillebælt og University College Lillebælt.",
+      "textSource": "official",
+      "translation": "از جمله آکادمی بازرگانی لیلبلت و کالج دانشگاهی لیلبلت."
+    },
+    {
+      "id": 32,
+      "start": 245.02000427246094,
+      "end": 252.02000427246094,
+      "text": "Uddannelsesinstitutionerne trækker mange unge mennesker til Odense.",
+      "whisperText": "Uddannelsesinstitutionerne trækker mange unge mennesker til Odense.",
+      "textSource": "official",
+      "translation": "مؤسسات آموزشی جوانان زیادی را به اودنس جذب می‌کنند."
+    },
+    {
+      "id": 33,
+      "start": 252.02000427246094,
+      "end": 260.0199890136719,
+      "text": "I Odense ligger også et lokalt bryghus, kaldet ”Albani Bryggerierne”.",
+      "whisperText": "I Odense ligger også et lokalt bryghus kaldet Albanie Bryggerierne.",
+      "textSource": "official",
+      "translation": "در اودنس همچنین یک کارخانه محلی آبجو به نام \"آلبانی بریگری\" وجود دارد."
+    },
+    {
+      "id": 34,
+      "start": 260.0199890136719,
+      "end": 266.0199890136719,
+      "text": "Det blev grundlagt helt tilbage i år 1859.",
+      "whisperText": "Det blev grundlagt helt tilbage i år 1859.",
+      "textSource": "official",
+      "translation": "این کارخانه در سال ۱۸۵۹ تأسیس شد."
+    },
+    {
+      "id": 35,
+      "start": 266.0199890136719,
+      "end": 274.0199890136719,
+      "text": "Bryggeriet blev en af de første store industrivirksomheder i Odense.",
+      "whisperText": "Bryggeriet blev en af de første store industrivirksomheder i Odense.",
+      "textSource": "official",
+      "translation": "این کارخانه یکی از اولین شرکت‌های بزرگ صنعتی در اودنس بود."
+    },
+    {
+      "id": 36,
+      "start": 274.0199890136719,
+      "end": 286.0199890136719,
+      "text": "Albani Bryggeri har omkring 200 medarbejdere, og har siden år 2000 været en del af ”Royal Unibrew”.",
+      "whisperText": "Albanie Bryggeri har omkring 200 medarbejdere og har siden år 2000 været en del af Royal Unibrew.",
+      "textSource": "official",
+      "translation": "کارخانه آلبانی حدود ۲۰۰ کارمند دارد و از سال ۲۰۰۰ بخشی از \"رویال یونی‌بر\" بوده است."
+    },
+    {
+      "id": 37,
+      "start": 286.0199890136719,
+      "end": 296.0199890136719,
+      "text": "Hvis man besøger Odense, kan man komme på rundvisning hos Albani og se hvordan ølbrygningen foregår.",
+      "whisperText": "Hvis man besøger Odense kan man komme på rundvisning hos Albanie og se hvordan ølbrygningen foregår.",
+      "textSource": "official",
+      "translation": "اگر به اودنس سفر کنید، می‌توانید از کارخانه آلبانی بازدید کنید و ببینید که چگونه آبجو تهیه می‌شود."
+    },
+    {
+      "id": 38,
+      "start": 296.0199890136719,
+      "end": 305.0199890136719,
+      "text": "Og en lille sjov detalje er, at selveste H. C. Andersen faktisk var utroligt glad for Albani øl!",
+      "whisperText": "Og en lille sjov detalje er at selveste H.C. Andersen faktisk var utrolig glad for Albanie øl.",
+      "textSource": "official",
+      "translation": "و یک جزئیات جالب این است که خود ه. سی. آندرسن واقعاً از آبجو آلبانی خوشش می‌آمد!"
+    },
+    {
+      "id": 39,
+      "start": 305.0199890136719,
+      "end": 309.0199890136719,
+      "text": "I et brev til en ven skrev han følgende:",
+      "whisperText": "I et brev til en ven skrev han følgende.",
+      "textSource": "official",
+      "translation": "در نامه‌ای به یک دوست نوشت:"
+    },
+    {
+      "id": 40,
+      "start": 309.0199890136719,
+      "end": 319.0199890136719,
+      "text": "”Jeg kan ikke rose denne øl højt nok! Den er forfriskende, delikat og stærk. Prøv den!”.",
+      "whisperText": "Jeg kan ikke ruse denne øl højt nok. Den er forfriskende, delikat og stærk. Prøv den!",
+      "textSource": "official",
+      "translation": "\"من نمی‌توانم این آبجو را به اندازه کافی ستایش کنم! این آبجو تازه، لطیف و قوی است. آن را امتحان کنید!\""
+    },
+    {
+      "id": 41,
+      "start": 319.0199890136719,
+      "end": 326.0199890136719,
+      "text": "Der er mange spændende turistattraktioner og kulturtilbud i Odense.",
+      "whisperText": "Der er mange spændende turistattraktioner og kulturtilbud i Odense.",
+      "textSource": "official",
+      "translation": "جاذبه‌های گردشگری و پیشنهادات فرهنگی هیجان‌انگیزی در اودنسه وجود دارد."
+    },
+    {
+      "id": 42,
+      "start": 327.0199890136719,
+      "end": 340.0199890136719,
+      "text": "Odense Zoo er en af Danmarks mest populære turistattraktioner, og her bor der omkring 150 forskellige dyrearter.",
+      "whisperText": "Odense Zoo er en af Danmarks mest populære turistattraktioner og her bor der omkring 150 forskellige dyrearter.",
+      "textSource": "official",
+      "translation": "باغ‌وحش اودنسه یکی از محبوب‌ترین جاذبه‌های گردشگری دانمارک است و در آن حدود ۱۵۰ گونه مختلف حیوانات زندگی می‌کنند."
+    },
+    {
+      "id": 43,
+      "start": 340.0199890136719,
+      "end": 353.0199890136719,
+      "text": "I udkanten af byen ligger ”Den Fynske Landsby”, et frilandsmuseum, der viser hvordan fynske landmænd levede i 1800-tallet.",
+      "whisperText": "I udkanten af byen ligger den Fynske Landsby, et frilandsmuseum der viser hvordan fynske landmænd levede i 1800-tallet.",
+      "textSource": "official",
+      "translation": "در حاشیه شهر \"دهکده فینسکی\" قرار دارد، یک موزه فضای باز که نشان می‌دهد کشاورزان فینسکی در قرن نوزدهم چگونه زندگی می‌کردند."
+    },
+    {
+      "id": 44,
+      "start": 353.0199890136719,
+      "end": 364.0199890136719,
+      "text": "Odense Teater er en populær kulturinstitution i Odense, og faktisk også Danmarks næstældste teater.",
+      "whisperText": "Odense Teater er en populær kulturinstitution i Odense og faktisk også Danmarks næst ældste teater.",
+      "textSource": "official",
+      "translation": "تئاتر اودنسه یک نهاد فرهنگی محبوب در اودنسه است و در واقع دومین تئاتر قدیمی دانمارک نیز می‌باشد."
+    },
+    {
+      "id": 45,
+      "start": 364.0199890136719,
+      "end": 376.0199890136719,
+      "text": "Det blev etableret i år 1796. H. C. Andersen havde sin debut som statist på Odense Teater.",
+      "whisperText": "Det blev etableret i år 1796. H.C. Andersen havde sin debut som statist på Odense Teater.",
+      "textSource": "official",
+      "translation": "این تئاتر در سال ۱۷۹۶ تأسیس شد. هانس کریستیان آندرسن به عنوان بازیگر فرعی در تئاتر اودنسه به صحنه رفت."
+    },
+    {
+      "id": 46,
+      "start": 377.0199890136719,
+      "end": 383.0199890136719,
+      "text": "Odense har også en fodboldklub, der spiller i den bedste danske liga.",
+      "whisperText": "Odense har også en fodboldklub der spiller i den bedste danske liga.",
+      "textSource": "official",
+      "translation": "اودنسه همچنین یک باشگاه فوتبال دارد که در بهترین لیگ دانمارک بازی می‌کند."
+    },
+    {
+      "id": 47,
+      "start": 383.0199890136719,
+      "end": 390.0199890136719,
+      "text": "Klubben hedder ”Odense Boldklub”, og kaldes ofte bare for ”OB”.",
+      "whisperText": "Klubben hedder Odense Boldklub og kaldes ofte bare for OB.",
+      "textSource": "official",
+      "translation": "نام این باشگاه \"باشگاه فوتبال اودنسه\" است و اغلب به سادگی \"OB\" نامیده می‌شود."
+    },
+    {
+      "id": 48,
+      "start": 390.0199890136719,
+      "end": 398.0199890136719,
+      "text": "Sidst OB vandt medalje i Superligaen, var i år 2010, hvor de vandt sølv.",
+      "whisperText": "Sidst OB vandt medalje i Superligaen var i år 2010 hvor de vandt Søl.",
+      "textSource": "official",
+      "translation": "آخرین باری که OB مدال در سوپرلیگا کسب کرد، در سال ۲۰۱۰ بود که نقره را به دست آورد."
+    },
+    {
+      "id": 49,
+      "start": 398.0199890136719,
+      "end": 406.0199890136719,
+      "text": "En af fodboldklubbens største sponsorer er naturligvis det lokale Albani Bryggeri.",
+      "whisperText": "En af fodboldklubbens største sponsorer er naturligvis det lokale Albani Bryggeri.",
+      "textSource": "official",
+      "translation": "یکی از بزرگ‌ترین حامیان باشگاه فوتبال به طور طبیعی کارخانه محلی آبجوسازی آلبانی است."
+    },
+    {
+      "id": 50,
+      "start": 406.0199890136719,
+      "end": 413.0199890136719,
+      "text": "Det var alt for denne episode. Jeg håber du er blevet klogere på Odense.",
+      "whisperText": "Det var alt for denne episode. Jeg håber du er blevet klogere på Odense.",
+      "textSource": "official",
+      "translation": "این تمام چیزی بود که برای این قسمت داشتیم. امیدوارم درباره اودنس بیشتر دانسته باشید."
+    },
+    {
+      "id": 51,
+      "start": 413.0199890136719,
+      "end": 419.0199890136719,
+      "text": "Du kan støtte podcasten på www.buymeacoff.ee/danskioererne. Tak fordi du lyttede med!",
+      "whisperText": "Du kan støtte podcasten på BuyMeACoffee. Tak fordi du lyttede med.",
+      "textSource": "official",
+      "translation": "شما می‌توانید از پادکست در www.buymeacoff.ee/danskioererne حمایت کنید. از اینکه همراه ما بودید متشکرم!"
+    },
+    {
+      "id": 52,
+      "start": 428.0199890136719,
+      "end": 430.0199890136719,
+      "text": "Tak fordi du lyttede med.",
+      "whisperText": "Tak fordi du lyttede med.",
+      "textSource": "whisper",
+      "translation": "از اینکه همراه ما بودید متشکرم."
+    }
+  ],
+  "sourceText": "official",
+  "translatedAt": "2026-12-11T06:26:01.212Z"
+}

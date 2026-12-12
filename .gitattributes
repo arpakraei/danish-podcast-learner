@@ -1,0 +1,5 @@
+# Store text files with LF in the repo; Git converts to the local style on checkout
+* text=auto
+*.mp3 binary
+*.mp4 binary
+*.wav binary

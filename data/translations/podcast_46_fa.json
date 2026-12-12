@@ -1,0 +1,453 @@
+{
+  "text": "Hej, og velkommen til ”Dansk i ørerne”. I december fortalte den nye regering, at de vil afskaffe store bededag, og siden har de fleste danskere diskuteret det forslag rigtig meget. I denne episode vil jeg derfor fortælle om store bededag, hvorfor det er en helligdag, hvilke traditioner der er knyttet til denne dag, og hvorfor så mange danskere er imod afskaffelsen. Du kan finde teksten til episoden på podcastens hjemmeside, og på www.buymeacoff.ee/danskioererne kan du støtte podcasten og finde ordlister til episoderne.\n\nStore bededag falder altid fjerde fredag efter påske. Helligdagen blev indført i år 1686 af en biskop på Sjælland. Han navngav dagen ”ekstraordinær almindelig bededag”. På det tidspunkt var der nemlig flere forskellige bededage, som var blevet indført løbende, og disse bededage blev nu samlet på én dag. Det var tanken, at dagen skulle bruges på bøn og faste. Kirkeklokkerne ville ringe kl. 18 dagen før, og så skulle alle butikker og værtshuse lukke. Så var der større sandsynlighed for, at folk ville møde op ædru og til tiden dagen efter. På selve bededagen ville kirkeklokkerne kalde til bøn tre gange i løbet af dagen, og folk skulle faste indtil efter sidste gudstjeneste. I år 2023 er store bededag den 5. maj. Danmark er faktisk det eneste land, der holder store bededag.\n\nEn af de vigtigste bededagstraditioner i dag, er at man spiser varme hveder aftenen før store bededag. En hvede er en bolle, bagt på hvedemel og tilsat kardemomme. Traditionen skyldes, at bagerne var tvunget til at holde lukket på store bededag, så befolkningen kunne ikke købe friskt brød. I stedet bagte bagerne en stor mængde hveder dagen før, som man kunne købe og varme op efter gudstjenesterne.\n\nStore bededag er en helligdag, hvor de fleste holder fri fra arbejde og skolerne lukker. Mange konfirmationer bliver afholdt denne dag. Og nu foreslår regeringen altså at afskaffe bededagen fra år 2024. Det er kun regeringspartierne, Socialdemokratiet, Venstre og Moderaterne, der er for forslaget. Alle andre partier i Folketinget er meget uenige i forslaget, men da regeringen har et flertal i Folketinget, kan de gennemføre lovforslaget, hvis de vil. Årsagen til at regeringen vil afskaffe bededagen, er at de vil finde flere penge til at finansiere de stigende udgifter til det danske forsvar. Flere økonomiske eksperter er dog uenige i regeringens beregninger, og mener at det er for usikkert at konkludere, hvor mange penge staten kan spare, ved at fjerne helligdagen. Udover at forslaget har mødt stor kritik fra de andre partier, så er fagforeningerne og folkekirken også store modstandere af ideen. Der er oprettet en hjemmeside, www.bevarstorebededag.dk, hvor 466.000 danskere har skrevet under på, at de ønsker at bevare store bededag. I weekenden, den 5. februar blev der afholdt en stor demonstration i København imod forslaget.\n\nNu må vi se hvor det ender. Uanset hvad, så kan danskerne holde fri til store bededag den 5. maj 2023. Det var alt for denne episode. Jeg håber du er blevet klogere på diskussionen omkring store bededag. Tak fordi du lyttede med!",
+  "language": "danish",
+  "duration": 359.70001220703125,
+  "textSource": "official",
+  "matchRatio": 0.947,
+  "alignedAt": "2026-12-11T06:10:33.823Z",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0,
+      "end": 14.199999809265137,
+      "text": "Hej, og velkommen til ”Dansk i ørerne”.",
+      "whisperText": "Hej og velkommen til Dansk I Ørne.",
+      "textSource": "official",
+      "translation": "سلام و خوش آمدید به \"زبان دانمارکی در گوش‌ها\"."
+    },
+    {
+      "id": 1,
+      "start": 14.199999809265137,
+      "end": 22,
+      "text": "I december fortalte den nye regering, at de vil afskaffe store bededag,",
+      "whisperText": "I december fortalte den nye regering, at de vil afskaffe storbededag,",
+      "textSource": "official",
+      "translation": "در دسامبر، دولت جدید اعلام کرد که می‌خواهد روز بزرگ دعا را لغو کند،"
+    },
+    {
+      "id": 2,
+      "start": 22,
+      "end": 29,
+      "text": "og siden har de fleste danskere diskuteret det forslag rigtig meget.",
+      "whisperText": "og siden har de fleste danskere diskuteret det forslag rigtig meget.",
+      "textSource": "official",
+      "translation": "و از آن زمان، بیشتر دانمارکی‌ها به شدت درباره این پیشنهاد بحث کرده‌اند."
+    },
+    {
+      "id": 3,
+      "start": 29,
+      "end": 36,
+      "text": "I denne episode vil jeg derfor fortælle om store bededag,",
+      "whisperText": "I denne episode vil jeg derfor fortælle om storbededag,",
+      "textSource": "official",
+      "translation": "در این قسمت، بنابراین می‌خواهم درباره روز بزرگ دعا صحبت کنم،"
+    },
+    {
+      "id": 4,
+      "start": 36,
+      "end": 39,
+      "text": "hvorfor det er en helligdag,",
+      "whisperText": "hvorfor det er en helgedag,",
+      "textSource": "official",
+      "translation": "چرا این روز یک روز مقدس است،"
+    },
+    {
+      "id": 5,
+      "start": 39,
+      "end": 43,
+      "text": "hvilke traditioner der er knyttet til denne dag,",
+      "whisperText": "hvilke traditioner der er knyttet til denne dag",
+      "textSource": "official",
+      "translation": "چه سنت‌هایی به این روز مربوط می‌شود،"
+    },
+    {
+      "id": 6,
+      "start": 43,
+      "end": 49,
+      "text": "og hvorfor så mange danskere er imod afskaffelsen.",
+      "whisperText": "og hvorfor så mange danskere er imod afskaffelsen.",
+      "textSource": "official",
+      "translation": "و چرا این همه دانمارکی با لغو آن مخالف هستند."
+    },
+    {
+      "id": 7,
+      "start": 49,
+      "end": 55,
+      "text": "Du kan finde teksten til episoden på podcastens hjemmeside,",
+      "whisperText": "Du kan finde teksten til episoden på podcastens hjemmeside",
+      "textSource": "official",
+      "translation": "شما می‌توانید متن قسمت را در وب‌سایت پادکست پیدا کنید،"
+    },
+    {
+      "id": 8,
+      "start": 55,
+      "end": 64,
+      "text": "og på www.buymeacoff.ee/danskioererne kan du støtte podcasten og finde ordlister til episoderne.",
+      "whisperText": "og på buymeacoffee kan du støtte podcasten og finde ordlister til episoderne.",
+      "textSource": "official",
+      "translation": "و در www.buymeacoff.ee/danskioererne می‌توانید از پادکست حمایت کنید و فهرست واژه‌ها را برای قسمت‌ها پیدا کنید."
+    },
+    {
+      "id": 9,
+      "start": 64,
+      "end": 71,
+      "text": "Store bededag falder altid fjerde fredag efter påske.",
+      "whisperText": "Storbededag falder altid 4. fredag efter påske.",
+      "textSource": "official",
+      "translation": "روز بزرگ دعا همیشه در چهارمین جمعه بعد از عید پاک برگزار می‌شود."
+    },
+    {
+      "id": 10,
+      "start": 71,
+      "end": 81,
+      "text": "Helligdagen blev indført i år 1686 af en biskop på Sjælland.",
+      "whisperText": "Helgedagen blev indført i år 1686 af en biskop på Sjælland.",
+      "textSource": "official",
+      "translation": "این روز مقدس در سال ۱۶۸۶ توسط یک اسقف در شیلند معرفی شد."
+    },
+    {
+      "id": 11,
+      "start": 81,
+      "end": 88,
+      "text": "Han navngav dagen ”ekstraordinær almindelig bededag”.",
+      "whisperText": "Han navngav dagen ekstraordinær almindelig bededag.",
+      "textSource": "official",
+      "translation": "او نام این روز را \"روز دعا و نیایش فوق‌العاده عمومی\" گذاشت."
+    },
+    {
+      "id": 12,
+      "start": 88,
+      "end": 93,
+      "text": "På det tidspunkt var der nemlig flere forskellige bededage,",
+      "whisperText": "På det tidspunkt var der nemlig flere forskellige bededage,",
+      "textSource": "official",
+      "translation": "در آن زمان چندین روز دعا و نیایش مختلف وجود داشت،"
+    },
+    {
+      "id": 13,
+      "start": 93,
+      "end": 101,
+      "text": "som var blevet indført løbende, og disse bededage blev nu samlet på én dag.",
+      "whisperText": "som var blevet indført løbende, og disse bededage blev nu samlet på en dag.",
+      "textSource": "official",
+      "translation": "که به تدریج معرفی شده بودند و این روزهای دعا اکنون در یک روز جمع‌آوری شدند."
+    },
+    {
+      "id": 14,
+      "start": 101,
+      "end": 107,
+      "text": "Det var tanken, at dagen skulle bruges på bøn og faste.",
+      "whisperText": "Det var tanken, at dagen skulle bruges på bøn og faste.",
+      "textSource": "official",
+      "translation": "ایده این بود که روز برای دعا و روزه استفاده شود."
+    },
+    {
+      "id": 15,
+      "start": 108,
+      "end": 113,
+      "text": "Kirkeklokkerne ville ringe kl. 18 dagen før,",
+      "whisperText": "Kirkeklokkerne ville ringe kl. 18 dagen før,",
+      "textSource": "official",
+      "translation": "ناقوس‌های کلیسا روز قبل ساعت ۱۸ به صدا در می‌آمدند،"
+    },
+    {
+      "id": 16,
+      "start": 113,
+      "end": 118,
+      "text": "og så skulle alle butikker og værtshuse lukke.",
+      "whisperText": "og så skulle alle butikker og værtshuse lukke.",
+      "textSource": "official",
+      "translation": "و سپس همه فروشگاه‌ها و میخانه‌ها باید بسته می‌شدند."
+    },
+    {
+      "id": 17,
+      "start": 118,
+      "end": 127,
+      "text": "Så var der større sandsynlighed for, at folk ville møde op ædru og til tiden dagen efter.",
+      "whisperText": "Så var der større sandsynlighed for, at folk ville møde ædru og til tiden dagen efter.",
+      "textSource": "official",
+      "translation": "اینگونه احتمال بیشتری وجود داشت که مردم روز بعد به موقع و با حال خوب حاضر شوند."
+    },
+    {
+      "id": 18,
+      "start": 127,
+      "end": 136,
+      "text": "På selve bededagen ville kirkeklokkerne kalde til bøn tre gange i løbet af dagen,",
+      "whisperText": "På selve bededagen ville kirkeklokkerne kalde til bøn 3 gange i løbet af dagen,",
+      "textSource": "official",
+      "translation": "در روز دعا و نیایش، ناقوس‌های کلیسا سه بار در طول روز برای دعا صدا می‌زدند،"
+    },
+    {
+      "id": 19,
+      "start": 136,
+      "end": 143,
+      "text": "og folk skulle faste indtil efter sidste gudstjeneste.",
+      "whisperText": "og folk skulle faste indtil efter sidste gudstjeneste.",
+      "textSource": "official",
+      "translation": "و مردم باید تا بعد از آخرین مراسم عبادت روزه می‌گرفتند."
+    },
+    {
+      "id": 20,
+      "start": 143,
+      "end": 150,
+      "text": "I år 2023 er store bededag den 5. maj.",
+      "whisperText": "I år 2023 er Storbededag den 5. maj.",
+      "textSource": "official",
+      "translation": "در سال 2023، روز بزرگ دعا در 5 مه است."
+    },
+    {
+      "id": 21,
+      "start": 150,
+      "end": 156,
+      "text": "Danmark er faktisk det eneste land, der holder store bededag.",
+      "whisperText": "Danmark er faktisk det eneste land, der holder Storbededag.",
+      "textSource": "official",
+      "translation": "دانمارک در واقع تنها کشوری است که روز بزرگ دعا را برگزار می‌کند."
+    },
+    {
+      "id": 22,
+      "start": 156,
+      "end": 161,
+      "text": "En af de vigtigste bededagstraditioner i dag, er",
+      "whisperText": "En af de vigtigste bededagstraditioner i dag er,",
+      "textSource": "official",
+      "translation": "یکی از مهم‌ترین سنت‌های روز دعا در حال حاضر این است که"
+    },
+    {
+      "id": 23,
+      "start": 161,
+      "end": 167,
+      "text": "at man spiser varme hveder aftenen før store bededag.",
+      "whisperText": "at man spiser varme hveder aftenen før Storbededag.",
+      "textSource": "official",
+      "translation": "مردم شب قبل از روز بزرگ دعا نان‌های گرم گندم می‌خورند."
+    },
+    {
+      "id": 24,
+      "start": 167,
+      "end": 174,
+      "text": "En hvede er en bolle, bagt på hvedemel og tilsat kardemomme.",
+      "whisperText": "En hvede er en bolle, bagt på hvedemel og tilsat kardemomme.",
+      "textSource": "official",
+      "translation": "یک نان گندم، نانی است که با آرد گندم پخته شده و به آن هل اضافه شده است."
+    },
+    {
+      "id": 25,
+      "start": 174,
+      "end": 181,
+      "text": "Traditionen skyldes, at bagerne var tvunget til at holde lukket på store bededag,",
+      "whisperText": "Traditionen skyldes, at bægerne var tvunget til at holde lukket på Storbededag,",
+      "textSource": "official",
+      "translation": "این سنت به این دلیل است که نانوایان مجبور بودند در روز بزرگ دعا تعطیل کنند،"
+    },
+    {
+      "id": 26,
+      "start": 181,
+      "end": 186,
+      "text": "så befolkningen kunne ikke købe friskt brød.",
+      "whisperText": "så befolkningen kunne ikke købe friske brød.",
+      "textSource": "official",
+      "translation": "بنابراین مردم نمی‌توانستند نان تازه بخرند."
+    },
+    {
+      "id": 27,
+      "start": 186,
+      "end": 191,
+      "text": "I stedet bagte bagerne en stor mængde hveder dagen før,",
+      "whisperText": "I stedet bagte bægerne en stor mængde hveder dagen før,",
+      "textSource": "official",
+      "translation": "در عوض، نانوایان روز قبل مقدار زیادی نان گندم می‌پختند،"
+    },
+    {
+      "id": 28,
+      "start": 191,
+      "end": 197,
+      "text": "som man kunne købe og varme op efter gudstjenesterne.",
+      "whisperText": "som man kunne købe og varme op efter gudstjenesterne.",
+      "textSource": "official",
+      "translation": "که مردم می‌توانستند آن را بخرند و بعد از مراسم عبادت گرم کنند."
+    },
+    {
+      "id": 29,
+      "start": 197,
+      "end": 207,
+      "text": "Store bededag er en helligdag, hvor de fleste holder fri fra arbejde og skolerne lukker.",
+      "whisperText": "Storbededag er en heldig dag, hvor de fleste holder fri fra arbejde og skolerne lukker.",
+      "textSource": "official",
+      "translation": "روز بزرگ دعا یک روز تعطیل است که اکثر مردم از کار تعطیل می‌کنند و مدارس بسته می‌شوند."
+    },
+    {
+      "id": 30,
+      "start": 207,
+      "end": 212,
+      "text": "Mange konfirmationer bliver afholdt denne dag.",
+      "whisperText": "Mange konfirmationer bliver afholdt denne dag.",
+      "textSource": "official",
+      "translation": "بسیاری از مراسم تأیید در این روز برگزار می‌شود."
+    },
+    {
+      "id": 31,
+      "start": 212,
+      "end": 222,
+      "text": "Og nu foreslår regeringen altså at afskaffe bededagen fra år 2024.",
+      "whisperText": "Og nu foreslår regeringen altså, at afskaffe bededagen fra år 2024.",
+      "textSource": "official",
+      "translation": "و حالا دولت پیشنهاد می‌کند که روز دعا را از سال 2024 حذف کند."
+    },
+    {
+      "id": 32,
+      "start": 222,
+      "end": 233,
+      "text": "Det er kun regeringspartierne, Socialdemokratiet, Venstre og Moderaterne, der er for forslaget.",
+      "whisperText": "Det er kun regeringspartierne, Socialdemokratiet, Venstre og Moderaterne, der er forforslaget.",
+      "textSource": "official",
+      "translation": "تنها احزاب دولتی، حزب سوسیال دموکرات، حزب راست و حزب میانه‌رو از این پیشنهاد حمایت می‌کنند."
+    },
+    {
+      "id": 33,
+      "start": 233,
+      "end": 239,
+      "text": "Alle andre partier i Folketinget er meget uenige i forslaget,",
+      "whisperText": "Alle andre partier i Folketinget er meget uenige i forslaget,",
+      "textSource": "official",
+      "translation": "همه احزاب دیگر در پارلمان با این پیشنهاد بسیار مخالفند،"
+    },
+    {
+      "id": 34,
+      "start": 239,
+      "end": 250,
+      "text": "men da regeringen har et flertal i Folketinget, kan de gennemføre lovforslaget, hvis de vil.",
+      "whisperText": "men da regeringen har et flertal i Folketinget, kan de gennemføre lovforslaget, hvis de vil.",
+      "textSource": "official",
+      "translation": "اما از آنجایی که دولت در پارلمان اکثریت دارد، می‌تواند اگر بخواهد، لایحه را به تصویب برساند."
+    },
+    {
+      "id": 35,
+      "start": 250,
+      "end": 258,
+      "text": "Årsagen til at regeringen vil afskaffe bededagen, er at de vil finde flere penge",
+      "whisperText": "Årsagen til, at regeringen vil afskaffe bededagen, er, at de vil finde flere penge",
+      "textSource": "official",
+      "translation": "دلیل اینکه دولت می‌خواهد روز دعا را حذف کند، این است که می‌خواهد پول بیشتری پیدا کند"
+    },
+    {
+      "id": 36,
+      "start": 258,
+      "end": 266,
+      "text": "til at finansiere de stigende udgifter til det danske forsvar.",
+      "whisperText": "til at finansiere de stigende udgifter til det danske forsvar.",
+      "textSource": "official",
+      "translation": "تا هزینه‌های رو به افزایش دفاع دانمارک را تأمین کند."
+    },
+    {
+      "id": 37,
+      "start": 266,
+      "end": 273,
+      "text": "Flere økonomiske eksperter er dog uenige i regeringens beregninger,",
+      "whisperText": "Flere økonomiske eksperter er dog uenige i regeringens beregninger",
+      "textSource": "official",
+      "translation": "با این حال، چندین کارشناس اقتصادی با محاسبات دولت مخالفند،"
+    },
+    {
+      "id": 38,
+      "start": 273,
+      "end": 283,
+      "text": "og mener at det er for usikkert at konkludere, hvor mange penge staten kan spare, ved at fjerne helligdagen.",
+      "whisperText": "og mener, at det er for usikkert at konkludere, hvor mange penge staten kan spare ved at fjerne heldigdagen.",
+      "textSource": "official",
+      "translation": "و معتقدند که نتیجه‌گیری در مورد اینکه دولت چقدر می‌تواند با حذف این روز تعطیل صرفه‌جویی کند، بسیار نامشخص است."
+    },
+    {
+      "id": 39,
+      "start": 284,
+      "end": 290,
+      "text": "Udover at forslaget har mødt stor kritik fra de andre partier,",
+      "whisperText": "Udover at forslaget har mødt stor kritik fra de andre partier,",
+      "textSource": "official",
+      "translation": "علاوه بر اینکه این پیشنهاد با انتقادات زیادی از سوی دیگر احزاب مواجه شده است،"
+    },
+    {
+      "id": 40,
+      "start": 290,
+      "end": 297,
+      "text": "så er fagforeningerne og folkekirken også store modstandere af ideen.",
+      "whisperText": "så er fagforeningerne og Folkekirken også store modstandere af ideen.",
+      "textSource": "official",
+      "translation": "بنابراین اتحادیه‌های کارگری و کلیسای ملی نیز مخالفان بزرگی برای این ایده هستند."
+    },
+    {
+      "id": 41,
+      "start": 297,
+      "end": 307,
+      "text": "Der er oprettet en hjemmeside, www.bevarstorebededag.dk,",
+      "whisperText": "Der er oprettet en hjemmeside www.bevarstorbededag.dk,",
+      "textSource": "official",
+      "translation": "یک وب‌سایت به آدرس www.bevarstorebededag.dk ایجاد شده است،"
+    },
+    {
+      "id": 42,
+      "start": 307,
+      "end": 317,
+      "text": "hvor 466.000 danskere har skrevet under på, at de ønsker at bevare store bededag.",
+      "whisperText": "hvor 466.000 danskere har skrevet under på, at de ønsker at bevare Storbededag.",
+      "textSource": "official",
+      "translation": "که در آن ۴۶۶.۰۰۰ دانمارکی امضا کرده‌اند که می‌خواهند روز بزرگ دعا حفظ شود."
+    },
+    {
+      "id": 43,
+      "start": 317,
+      "end": 327,
+      "text": "I weekenden, den 5. februar blev der afholdt en stor demonstration i København imod forslaget.",
+      "whisperText": "I weekenden den 5. februar blev der afholdt en stor demonstration i København imod forslaget.",
+      "textSource": "official",
+      "translation": "در آخر هفته، در تاریخ ۵ فوریه، یک تظاهرات بزرگ در کپنهاگ علیه این پیشنهاد برگزار شد."
+    },
+    {
+      "id": 44,
+      "start": 327,
+      "end": 330,
+      "text": "Nu må vi se hvor det ender.",
+      "whisperText": "Nu må vi se, hvor det ender.",
+      "textSource": "official",
+      "translation": "حالا باید ببینیم به کجا می‌رسد."
+    },
+    {
+      "id": 45,
+      "start": 330,
+      "end": 340,
+      "text": "Uanset hvad, så kan danskerne holde fri til store bededag den 5. maj 2023.",
+      "whisperText": "Uanset hvad, så kan danskerne holde fri til Storbededag den 5. maj 2023.",
+      "textSource": "official",
+      "translation": "به هر حال، دانمارکی‌ها می‌توانند در روز بزرگ دعا در تاریخ ۵ مه ۲۰۲۳ استراحت کنند."
+    },
+    {
+      "id": 46,
+      "start": 340,
+      "end": 343,
+      "text": "Det var alt for denne episode.",
+      "whisperText": "Det var alt for denne episode.",
+      "textSource": "official",
+      "translation": "این همه برای این قسمت بود."
+    },
+    {
+      "id": 47,
+      "start": 343,
+      "end": 348,
+      "text": "Jeg håber du er blevet klogere på diskussionen omkring store bededag.",
+      "whisperText": "Jeg håber, du er blevet klogere på diskussionen omkring Storbededag.",
+      "textSource": "official",
+      "translation": "امیدوارم در مورد بحث پیرامون روز بزرگ دعا اطلاعات بیشتری کسب کرده باشید."
+    },
+    {
+      "id": 48,
+      "start": 348,
+      "end": 350,
+      "text": "Tak fordi du lyttede med!",
+      "whisperText": "Tak fordi du lyttede med.",
+      "textSource": "official",
+      "translation": "ممنون که گوش دادید!"
+    }
+  ],
+  "sourceText": "official",
+  "translatedAt": "2026-12-11T06:36:43.598Z"
+}

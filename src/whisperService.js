@@ -19,12 +19,13 @@ const openai = new OpenAI({
  * @returns {Promise<string>} - Path to downloaded file
  */
 async function downloadAudioFile(url, filename) {
-  const filepath = path.join(__dirname, '..', 'temp', filename);
+  // Downloads go to ./temp unless AUDIO_TEMP_DIR points somewhere else
+  const tempDir = process.env.AUDIO_TEMP_DIR || path.join(__dirname, '..', 'temp');
+  const filepath = path.join(tempDir, filename);
   
   // Create temp directory if it doesn't exist
-  const tempDir = path.join(__dirname, '..', 'temp');
   if (!fs.existsSync(tempDir)) {
-    fs.mkdirSync(tempDir);
+    fs.mkdirSync(tempDir, { recursive: true });
   }
 
   // Download file

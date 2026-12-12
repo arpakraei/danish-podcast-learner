@@ -1,0 +1,514 @@
+{
+  "text": "Download episoden her. Hej, og velkommen til ”Dansk i ørerne”. I denne episode vil jeg fortælle om Færøerne. Du kan finde teksten til episoden på podcastens hjemmeside.\n\nDet danske kongerige består af Danmark, Grønland og Færøerne. Færøerne er en øgruppe bestående af 18 forskellige øer. De 18 øer er vulkanøer, og de ligger i Atlanterhavet mellem Storbritannien, Island og Norge. En person fra Færøerne kaldes for en færing. Der bor omkring 54.000 mennesker på Færøerne. Heraf bor der 22.000 mennesker i hovedstaden, der hedder Tórshavn. Færinger taler færøsk. Det er et sprog, der er nært beslægtet med islandsk. Færingerne lærer også dansk i skolen, men det bruges ikke i dagligdagen.\n\nFærøerne er, som nævnt, en del af det danske kongerige. Landet er delvist selvstyrende. Det betyder, at de har deres eget parlament, kaldet Lagtinget, hvor landets selvstyre udøves. Der vælges 33 personer til det færøske lagting. Desuden har Færøerne to repræsentanter i det danske folketing. Færøerne har valgt at de ikke vil være medlemmer af EU, men de har stadig gode handels- og samarbejdsaftaler med EU.\n\nDe første personer, der kom til Færøerne, var irske munke. De bosatte sig på øerne omkring år 600. 200 år senere fandt norske vikinger frem til Færøerne, og herefter fulgte en lang periode, hvor øerne var under norsk herredømme. Fra år 1536 til år 1814 var Danmark og Norge et stort kongerige, og dermed blev Færøerne også en del af dette samlede rige. Efter et nederlag i Napoleonskrigene, måtte Danmark afstå Norge til Sverige. I denne aftale blev det dog besluttet, at Danmark stadig kunne beholde Færøerne, Island og Grønland i sit kongerige. Efter 2. verdenskrig besluttede Færøerne sig for, at de ønskede delvist selvstyre.\n\nDe vigtigste erhverv på Færøerne er fiskeri og lakseopdræt. Der er dog også en del færinger, der er beskæftiget i landbruget, og især får er et vigtigt landbrugsdyr på Færøerne. Turismen på øerne er også i vækst. Faktisk er omsætningen fra turisme steget med mere end 90% siden år 2011. Det er især den utroligt smukke natur, der tiltrækker turister. Man kan tage på eventyrlige vandreture og opleve vilde vandfald og utrolige udsigter. På vestkysten af øerne er der høje, og meget stejle bjerge lige ud mod havet. På østsiden er der flere bugter og fjorde, og det er også her de fleste byer og bebyggelser ligger. Udenfor de større byer færdes fårene frit – også på vejene.\n\nDer er et særligt klima på Færøerne. Gennemsnitstemperaturen om vinteren er 3 grader, mens den om sommeren er 11 grader. Der er altså ikke så store temperaturudsving, som vi er vant til i Danmark. Havene fryser derfor ikke til is om vinteren, og sne bliver sjældent liggende i lang tid ad gangen i de lavtliggende områder.\n\nFærøerne har en unik madkultur. I dag spiser færingerne både traditionel færøsk mad, men der spises også mad, som spises i de andre nordiske lande. Traditionel færøsk mad består primært af kartofler, fårekød, fisk og hvalkød. Færingerne har historisk set været dygtige til at tørre deres kød og fisk, så de var sikret mad hele året rundt, uanset hvordan vejret udviklede sig.\n\nNæsten alle færinger er kristne, og omkring 80% af indbyggerne er medlem af den evangelisk-lutherske folkekirke, ligesom de fleste danskere er. På flere områder er færingerne ret konservative. De har bl.a. en af verdens strammeste abortlovgivninger, og først i år 2016 blev det tilladt for homoseksuelle at blive gift.\n\nFæringerne værner meget om deres kultur, sprog og historie. De har også deres eget flag, egen nationalsang og en færøsk nationaldragt. Flaget har været Færøernes officielle flag siden år 1940. Færingerne fejrer flagdag den 25. april. Nationalsangen hedder, oversat til dansk, ”Du mit fagre land”. Nationaldragten bruges til forskellige festlige lejligheder, bl.a. nationaldagen, bryllupper og skoleafslutninger.\n\nDer er gode uddannelsesmuligheder på Færøerne, både folkeskoler, gymnasium, erhvervsuddannelser og Færøernes Universitet. Færøerne har et rigt kulturliv, med bl.a. mange gallerier, museer og koncertsteder. Man kan flyve direkte til Færøerne fra København, Billund og Aalborg, og som regel kan man finde returbilletter for mindre end 2000 kroner.\n\nDet var alt for denne episode. Jeg håber du er blevet klogere på Færøerne, og måske har fået lyst til at besøge landet en dag. Du kan støtte podcasten på www.buymeacoff.ee/danskioererne. Tak fordi du lyttede med!",
+  "language": "danish",
+  "duration": 507.3500061035156,
+  "textSource": "official",
+  "matchRatio": 0.945,
+  "alignedAt": "2026-12-11T06:10:33.725Z",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0,
+      "end": 13.5600004196167,
+      "text": "Hej, og velkommen til ”Dansk i ørerne”.",
+      "whisperText": "Hej og velkommen til Dansk i Ørene",
+      "textSource": "official"
+    },
+    {
+      "id": 1,
+      "start": 13.5600004196167,
+      "end": 19.079999923706055,
+      "text": "I denne episode vil jeg fortælle om Færøerne.",
+      "whisperText": "I denne episode vil jeg fortælle om færørene",
+      "textSource": "official"
+    },
+    {
+      "id": 2,
+      "start": 19.079999923706055,
+      "end": 25,
+      "text": "Du kan finde teksten til episoden på podcastens hjemmeside.",
+      "whisperText": "Du kan finde teksten til episoden på podcastens hjemmeside",
+      "textSource": "official"
+    },
+    {
+      "id": 3,
+      "start": 25.600000381469727,
+      "end": 32.91999816894531,
+      "text": "Det danske kongerige består af Danmark, Grønland og Færøerne.",
+      "whisperText": "Det danske kongerige består af Danmark, Grønland og færørene",
+      "textSource": "official"
+    },
+    {
+      "id": 4,
+      "start": 32.91999816894531,
+      "end": 40.63999938964844,
+      "text": "Færøerne er en øgruppe bestående af 18 forskellige øer.",
+      "whisperText": "Færørene er en ø-gruppe, bestående af 18 forskellige øer",
+      "textSource": "official"
+    },
+    {
+      "id": 5,
+      "start": 40.63999938964844,
+      "end": 51.63999938964844,
+      "text": "De 18 øer er vulkanøer, og de ligger i Atlanterhavet mellem Storbritannien, Island og Norge.",
+      "whisperText": "De 18 øer er vulkanøer, og de ligger i Atlanterhavet mellem Storbritannien, Island og Norge",
+      "textSource": "official"
+    },
+    {
+      "id": 6,
+      "start": 51.63999938964844,
+      "end": 56.84000015258789,
+      "text": "En person fra Færøerne kaldes for en færing.",
+      "whisperText": "En person fra færøerne kaldes for en færing",
+      "textSource": "official"
+    },
+    {
+      "id": 7,
+      "start": 56.84000015258789,
+      "end": 63.20000076293945,
+      "text": "Der bor omkring 54.000 mennesker på Færøerne.",
+      "whisperText": "Der bor omkring 54.000 mennesker på færøerne",
+      "textSource": "official"
+    },
+    {
+      "id": 8,
+      "start": 63.20000076293945,
+      "end": 72,
+      "text": "Heraf bor der 22.000 mennesker i hovedstaden, der hedder Tórshavn.",
+      "whisperText": "Heraf bor der 22.000 mennesker i hovedstaden, der hedder Thorshavn",
+      "textSource": "official"
+    },
+    {
+      "id": 9,
+      "start": 72,
+      "end": 75.04000091552734,
+      "text": "Færinger taler færøsk.",
+      "whisperText": "Færinger taler færøsk",
+      "textSource": "official"
+    },
+    {
+      "id": 10,
+      "start": 75.04000091552734,
+      "end": 80.23999786376953,
+      "text": "Det er et sprog, der er nært beslægtet med islandsk.",
+      "whisperText": "Det er et sprog, der er nært beslægtet med islandsk",
+      "textSource": "official"
+    },
+    {
+      "id": 11,
+      "start": 80.31999969482422,
+      "end": 88.55999755859375,
+      "text": "Færingerne lærer også dansk i skolen, men det bruges ikke i dagligdagen.",
+      "whisperText": "Færingerne lærer også dansk i skolen, men det bruges ikke i dagligdagen",
+      "textSource": "official"
+    },
+    {
+      "id": 12,
+      "start": 88.55999755859375,
+      "end": 95.80000305175781,
+      "text": "Færøerne er, som nævnt, en del af det danske kongerige.",
+      "whisperText": "Færørene er, som nævnt, en del af det danske kongerige",
+      "textSource": "official"
+    },
+    {
+      "id": 13,
+      "start": 95.80000305175781,
+      "end": 99.4800033569336,
+      "text": "Landet er delvist selvstyrende.",
+      "whisperText": "Landet er delvist selvstyrende",
+      "textSource": "official"
+    },
+    {
+      "id": 14,
+      "start": 99.4800033569336,
+      "end": 110.12000274658203,
+      "text": "Det betyder, at de har deres eget parlament, kaldet Lagtinget, hvor landets selvstyre udøves.",
+      "whisperText": "Det betyder, at de har deres eget parlament, kaldet lavtinget, hvor landets selvstyre udøves",
+      "textSource": "official"
+    },
+    {
+      "id": 15,
+      "start": 110.23999786376953,
+      "end": 117.23999786376953,
+      "text": "Der vælges 33 personer til det færøske lagting.",
+      "whisperText": "Der vælges 33 personer til det færøske lavting",
+      "textSource": "official"
+    },
+    {
+      "id": 16,
+      "start": 117.23999786376953,
+      "end": 125.16000366210938,
+      "text": "Desuden har Færøerne to repræsentanter i det danske folketing.",
+      "whisperText": "Desuden har færøerne to repræsentanter i det danske folketing",
+      "textSource": "official"
+    },
+    {
+      "id": 17,
+      "start": 125.16000366210938,
+      "end": 138.36000061035156,
+      "text": "Færøerne har valgt at de ikke vil være medlemmer af EU, men de har stadig gode handels- og samarbejdsaftaler med EU.",
+      "whisperText": "Færøerne har valgt, at de ikke vil være medlemmer af EU, men de har stadig gode handels- og samarbejdsaftaler med EU",
+      "textSource": "official"
+    },
+    {
+      "id": 18,
+      "start": 138.39999389648438,
+      "end": 144.36000061035156,
+      "text": "De første personer, der kom til Færøerne, var irske munke.",
+      "whisperText": "De første personer, der kom til færøerne, var irske munke",
+      "textSource": "official"
+    },
+    {
+      "id": 19,
+      "start": 144.36000061035156,
+      "end": 149.67999267578125,
+      "text": "De bosatte sig på øerne omkring år 600.",
+      "whisperText": "De bosatte sig på øerne omkring år 600",
+      "textSource": "official"
+    },
+    {
+      "id": 20,
+      "start": 149.67999267578125,
+      "end": 156.39999389648438,
+      "text": "200 år senere fandt norske vikinger frem til Færøerne,",
+      "whisperText": "200 år senere fandt norske vikinger frem til færøerne",
+      "textSource": "official"
+    },
+    {
+      "id": 21,
+      "start": 156.39999389648438,
+      "end": 164.9600067138672,
+      "text": "og herefter fulgte en lang periode, hvor øerne var under norsk herredømme.",
+      "whisperText": "Og herefter fulgte en lang periode, hvor øerne var under norsk herredømme",
+      "textSource": "official"
+    },
+    {
+      "id": 22,
+      "start": 165,
+      "end": 175.24000549316406,
+      "text": "Fra år 1536 til år 1814 var Danmark og Norge et stort kongerige,",
+      "whisperText": "Fra år 1536 til år 1814 var Danmark og Norge et stort kongerige",
+      "textSource": "official"
+    },
+    {
+      "id": 23,
+      "start": 175.24000549316406,
+      "end": 181.9600067138672,
+      "text": "og dermed blev Færøerne også en del af dette samlede rige.",
+      "whisperText": "Og dermed blev færøerne også en del af dette samlede rige",
+      "textSource": "official"
+    },
+    {
+      "id": 24,
+      "start": 181.9600067138672,
+      "end": 190.60000610351562,
+      "text": "Efter et nederlag i Napoleonskrigene, måtte Danmark afstå Norge til Sverige.",
+      "whisperText": "Efter et nederlag i Napoleonskrigene måtte Danmark afstå Norge til Sverige",
+      "textSource": "official"
+    },
+    {
+      "id": 25,
+      "start": 190.63999938964844,
+      "end": 203.52000427246094,
+      "text": "I denne aftale blev det dog besluttet, at Danmark stadig kunne beholde Færøerne, Island og Grønland i sit kongerige.",
+      "whisperText": "I denne aftale blev det dog besluttet, at Danmark stadig kunne beholde færøerne Island og Grønland i sit kongerige",
+      "textSource": "official"
+    },
+    {
+      "id": 26,
+      "start": 203.52000427246094,
+      "end": 213.9199981689453,
+      "text": "Efter 2. verdenskrig besluttede Færøerne sig for, at de ønskede delvist selvstyre.",
+      "whisperText": "Efter 2. verdenskrig besluttede færøerne sig for, at de ønskede delvist selvstyre",
+      "textSource": "official"
+    },
+    {
+      "id": 27,
+      "start": 213.9199981689453,
+      "end": 221.32000732421875,
+      "text": "De vigtigste erhverv på Færøerne er fiskeri og lakseopdræt.",
+      "whisperText": "De vigtigste erhverv på færøerne er fiskeri og lakseopdret",
+      "textSource": "official"
+    },
+    {
+      "id": 28,
+      "start": 221.32000732421875,
+      "end": 227.8000030517578,
+      "text": "Der er dog også en del færinger, der er beskæftiget i landbruget,",
+      "whisperText": "Der er dog også en del færinger, der er beskæftiget i landbruget",
+      "textSource": "official"
+    },
+    {
+      "id": 29,
+      "start": 227.8000030517578,
+      "end": 234.0399932861328,
+      "text": "og især får er et vigtigt landbrugsdyr på Færøerne.",
+      "whisperText": "Og især forg er et vigtigt landbrugsdyr på færøerne",
+      "textSource": "official"
+    },
+    {
+      "id": 30,
+      "start": 234.0399932861328,
+      "end": 238.1999969482422,
+      "text": "Turismen på øerne er også i vækst.",
+      "whisperText": "Turismen på øerne er også i vækst",
+      "textSource": "official"
+    },
+    {
+      "id": 31,
+      "start": 238.24000549316406,
+      "end": 248.44000244140625,
+      "text": "Faktisk er omsætningen fra turisme steget med mere end 90% siden år 2011.",
+      "whisperText": "Faktisk er omsætningen fra turisme steget med mere end 90% siden og 2011",
+      "textSource": "official"
+    },
+    {
+      "id": 32,
+      "start": 248.44000244140625,
+      "end": 255.55999755859375,
+      "text": "Det er især den utroligt smukke natur, der tiltrækker turister.",
+      "whisperText": "Det er især den utroligt smukke natur, der tiltrækker turister",
+      "textSource": "official"
+    },
+    {
+      "id": 33,
+      "start": 255.55999755859375,
+      "end": 264.67999267578125,
+      "text": "Man kan tage på eventyrlige vandreture og opleve vilde vandfald og utrolige udsigter.",
+      "whisperText": "Man kan tage på eventyrlige vandreture og opleve vilde vandfald og utrolige udsigter",
+      "textSource": "official"
+    },
+    {
+      "id": 34,
+      "start": 264.67999267578125,
+      "end": 273.0400085449219,
+      "text": "På vestkysten af øerne er der høje, og meget stejle bjerge lige ud mod havet.",
+      "whisperText": "På vestkysten af øerne er der høje og meget stejle bjerge lige ud mod havet",
+      "textSource": "official"
+    },
+    {
+      "id": 35,
+      "start": 273.0400085449219,
+      "end": 283.1600036621094,
+      "text": "På østsiden er der flere bugter og fjorde, og det er også her de fleste byer og bebyggelser ligger.",
+      "whisperText": "På østsiden er der flere bugter og fjorder, og det er også her de fleste byer og bebyggelser ligger",
+      "textSource": "official"
+    },
+    {
+      "id": 36,
+      "start": 283.1600036621094,
+      "end": 291,
+      "text": "Udenfor de større byer færdes fårene frit – også på vejene.",
+      "whisperText": "Uden for de større byer færdes fårene frit, også på vejene",
+      "textSource": "official"
+    },
+    {
+      "id": 37,
+      "start": 291,
+      "end": 295.32000732421875,
+      "text": "Der er et særligt klima på Færøerne.",
+      "whisperText": "Der er et særligt klima på færøerne",
+      "textSource": "official"
+    },
+    {
+      "id": 38,
+      "start": 295.32000732421875,
+      "end": 304.8399963378906,
+      "text": "Gennemsnitstemperaturen om vinteren er 3 grader, mens den om sommeren er 11 grader.",
+      "whisperText": "Gennemsnitstemperaturen om vinteren er 3 grader, mens den om sommeren er 11 grader",
+      "textSource": "official"
+    },
+    {
+      "id": 39,
+      "start": 304.8399963378906,
+      "end": 312.32000732421875,
+      "text": "Der er altså ikke så store temperaturudsving, som vi er vant til i Danmark.",
+      "whisperText": "Der er altså ikke så store temperaturudsving, som vi er vant til i Danmark",
+      "textSource": "official"
+    },
+    {
+      "id": 40,
+      "start": 312.32000732421875,
+      "end": 316.5199890136719,
+      "text": "Havene fryser derfor ikke til is om vinteren,",
+      "whisperText": "Havene fryser derfor ikke til is om vinteren",
+      "textSource": "official"
+    },
+    {
+      "id": 41,
+      "start": 316.5199890136719,
+      "end": 324.3599853515625,
+      "text": "og sne bliver sjældent liggende i lang tid ad gangen i de lavtliggende områder.",
+      "whisperText": "Og sne bliver sjældent liggende i lang tid af gangen i de lavt liggende områder",
+      "textSource": "official"
+    },
+    {
+      "id": 42,
+      "start": 324.3599853515625,
+      "end": 328.6400146484375,
+      "text": "Færøerne har en unik madkultur.",
+      "whisperText": "Færøerne har en unik madkultur",
+      "textSource": "official"
+    },
+    {
+      "id": 43,
+      "start": 328.6400146484375,
+      "end": 341,
+      "text": "I dag spiser færingerne både traditionel færøsk mad, men der spises også mad, som spises i de andre nordiske lande.",
+      "whisperText": "I dag spiser færringerne både traditionel færøisk mad, men der spises også mad, som spises i de andre nordiske lande",
+      "textSource": "official"
+    },
+    {
+      "id": 44,
+      "start": 341.0400085449219,
+      "end": 350,
+      "text": "Traditionel færøsk mad består primært af kartofler, fårekød, fisk og hvalkød.",
+      "whisperText": "Traditionel færøisk mad består primært af kartofler, forekød, fisk og valkød",
+      "textSource": "official"
+    },
+    {
+      "id": 45,
+      "start": 350,
+      "end": 365,
+      "text": "Færingerne har historisk set været dygtige til at tørre deres kød og fisk, så de var sikret mad hele året rundt, uanset hvordan vejret udviklede sig.",
+      "whisperText": "Færringerne har historisk set været dygtige til at tørre deres kød og fisk, så de var sikret mad hele året, rundt uanset hvordan vejret udviklede sig",
+      "textSource": "official"
+    },
+    {
+      "id": 46,
+      "start": 366,
+      "end": 381,
+      "text": "Næsten alle færinger er kristne, og omkring 80% af indbyggerne er medlem af den evangelisk-lutherske folkekirke, ligesom de fleste danskere er.",
+      "whisperText": "Næsten alle færringer er kristne og omkring 80% af indbyggerne er medlem af den evangelisk Lutherske Folkekirke, ligesom de fleste danskere er",
+      "textSource": "official"
+    },
+    {
+      "id": 47,
+      "start": 381,
+      "end": 386,
+      "text": "På flere områder er færingerne ret konservative.",
+      "whisperText": "På flere områder er færringerne ret konservative",
+      "textSource": "official"
+    },
+    {
+      "id": 48,
+      "start": 386,
+      "end": 399,
+      "text": "De har bl.a. en af verdens strammeste abortlovgivninger, og først i år 2016 blev det tilladt for homoseksuelle at blive gift.",
+      "whisperText": "De har bl.a. en af verdens strammeste abortlovgivninger og først i år 2016 blev det tilladt for homoseksuelle at blive gift",
+      "textSource": "official"
+    },
+    {
+      "id": 49,
+      "start": 399,
+      "end": 406,
+      "text": "Færingerne værner meget om deres kultur, sprog og historie.",
+      "whisperText": "Færringerne værner meget om deres kultur, sprog og historie",
+      "textSource": "official"
+    },
+    {
+      "id": 50,
+      "start": 406,
+      "end": 414,
+      "text": "De har også deres eget flag, egen nationalsang og en færøsk nationaldragt.",
+      "whisperText": "De har også deres eget flag, egen nationalsang og en færøisk nationaldragt",
+      "textSource": "official"
+    },
+    {
+      "id": 51,
+      "start": 414,
+      "end": 421,
+      "text": "Flaget har været Færøernes officielle flag siden år 1940.",
+      "whisperText": "Flaget har været færgernes officielle flag siden år 1940",
+      "textSource": "official"
+    },
+    {
+      "id": 52,
+      "start": 421,
+      "end": 427,
+      "text": "Færingerne fejrer flagdag den 25. april.",
+      "whisperText": "Færringerne fejrer Flagdag den 25. april",
+      "textSource": "official"
+    },
+    {
+      "id": 53,
+      "start": 427,
+      "end": 434,
+      "text": "Nationalsangen hedder, oversat til dansk, ”Du mit fagre land”.",
+      "whisperText": "Nationalsangen hedder, oversat til dansk, Du mit fagre land",
+      "textSource": "official"
+    },
+    {
+      "id": 54,
+      "start": 434,
+      "end": 445,
+      "text": "Nationaldragten bruges til forskellige festlige lejligheder, bl.a. nationaldagen, bryllupper og skoleafslutninger.",
+      "whisperText": "Nationaldragten bruges til forskellige festlige lejligheder, bl.a. nationaldagen, bryllupper og skoleafslutninger",
+      "textSource": "official"
+    },
+    {
+      "id": 55,
+      "start": 445,
+      "end": 458,
+      "text": "Der er gode uddannelsesmuligheder på Færøerne, både folkeskoler, gymnasium, erhvervsuddannelser og Færøernes Universitet.",
+      "whisperText": "Der er gode uddannelsesmuligheder på færgerne, både folkeskoler, gymnasium, erhvervsuddannelser og færgernes universitet",
+      "textSource": "official"
+    },
+    {
+      "id": 56,
+      "start": 458,
+      "end": 467,
+      "text": "Færøerne har et rigt kulturliv, med bl.a. mange gallerier, museer og koncertsteder.",
+      "whisperText": "Færgerne har et rigt kulturliv med bl.a. mange gallerier, museer og koncertsteder",
+      "textSource": "official"
+    },
+    {
+      "id": 57,
+      "start": 467,
+      "end": 474,
+      "text": "Man kan flyve direkte til Færøerne fra København, Billund og Aalborg,",
+      "whisperText": "Man kan flyve direkte til færgerne fra København, Bilund og Aalborg",
+      "textSource": "official"
+    },
+    {
+      "id": 58,
+      "start": 474,
+      "end": 481,
+      "text": "og som regel kan man finde returbilletter for mindre end 2000 kroner.",
+      "whisperText": "Og som regel kan man finde returbilletter for mindre end 2.000 kroner",
+      "textSource": "official"
+    },
+    {
+      "id": 59,
+      "start": 481,
+      "end": 484,
+      "text": "Det var alt for denne episode.",
+      "whisperText": "Det var alt for denne episode",
+      "textSource": "official"
+    },
+    {
+      "id": 60,
+      "start": 484,
+      "end": 492,
+      "text": "Jeg håber du er blevet klogere på Færøerne, og måske har fået lyst til at besøge landet en dag.",
+      "whisperText": "Jeg håber du er blevet klogere på færgerne og måske har fået lyst til at besøge landet en dag",
+      "textSource": "official"
+    },
+    {
+      "id": 61,
+      "start": 492,
+      "end": 496,
+      "text": "Du kan støtte podcasten på www.buymeacoff.ee/danskioererne.",
+      "whisperText": "Du kan støtte podcasten på Bymia Coffee",
+      "textSource": "official"
+    },
+    {
+      "id": 62,
+      "start": 496,
+      "end": 498,
+      "text": "Tak fordi du lyttede med!",
+      "whisperText": "Tak fordi du lyttede med",
+      "textSource": "official"
+    }
+  ]
+}

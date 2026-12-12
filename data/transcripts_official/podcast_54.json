@@ -1,0 +1,466 @@
+{
+  "text": "Hej, og velkommen til ”Dansk i ørerne”. I denne episode vil jeg fortælle om sankthans og hvilke danske traditioner, der er sankthansaften. Du kan finde teksten til episoden på podcastens hjemmeside. På www.buymeacoff.ee/danskioererne kan du støtte podcasten og finde ordlister til episoderne.\n\nSankthans er den 24. juni, og sankthansaften er aftenen før, altså den 23. juni. Sankthansaften er en fejring af årets længste dag – altså den dag på året, hvor solen er oppe flest timer. Ugerne omkring den længste dag, kaldes også for ”midsommer”. Den længste dag er faktisk den 21. juni, men det er altså en gammel tradition at man først fejrer det til sankthansaften. Man har fejret sankthans i flere hundrede år. I en bog fra år 1555 er det fx beskrevet, at alle, uanset køn og alder, mødes på det lokale torv til sankthans, hvor de tænder bål, danser og synger sange. Før i tiden var sankthans faktisk en helligdag, men det blev afskaffet i år 1770.\n\nEngang var danskerne meget overtroiske. Man mente at der var mange særligt stærke kræfter forbundet med midsommeren. Hvis man fx indsamlede urter i naturen i denne periode, så ville de have en stærkere effekt. Man troede også at vand var mere helligt i midsommeren, både dug på græsset og vand fra hellige kilder. Omkring disse hellige kilder var der markeder og folkefester, fordi så mange mennesker samledes omkring kilderne. Men der var også onde kræfter på spil. Fx ville heksene flyve forbi på koste. For at holde de onde kræfter væk, tændte man store bål.\n\nI dag er sankthansaften en hyggelig begivenhed. Der bliver bygget et sankthansbål i de fleste nabolag og i offentlige parker. Så mødes man med sine naboer, tænder bål og nyder hinandens selskab. Nogle steder spiser man også aftensmad sammen, og ofte tændes der op i grillen. Bålet er omdrejningspunktet for sankthansaften. Man sætter nemlig en heks på bålet. Heksen er som regel lavet et par dage i forvejen, og ofte har nabolagets børn været med til at lave heksen. Heksen kan laves af forskellige materialer, som pap, halm, stof og garn, ståltråd og grene. Når bålet er tændt, bliver heksen brændt af. Traditionen med en heks på bålet, kom til Danmark omkring år 1900. Der er dog flere og flere, der dropper heksen på bålet. De mener at hekseafbrænding er en grim middelalderreference, hvor man kunne risikere at dø, hvis man var anderledes end de fleste. Når bålet er tændt, så synger man ofte et par sange. Den mest kendte sankthanssang er ”midsommervisen” af Holger Drachmann. Du kan finde sangteksten på nettet eller på www.buymeacoff.ee/danskioererne. Nogle steder affyrer man fyrværkeri når det bliver mørkt, og der bliver som regel også holdt en tale omkring bålet.\n\nMen hvem er Sankt Hans egentlig, tænker du måske? Sankt Hans er Johannes Døberen, fra det nye testamente. Navnet ”Hans” er en forkortelse for navnet ”Johannes”. Hans fødselsdag er den 24. juni, men det fejrer vi altså dagen før, ligesom vi i Danmark fejrer Jesus’ fødselsdag aftenen før, når vi fejrer juleaften.\n\nDe sidste par uger har det været meget varmt i Danmark, og det har ikke regnet i mange dage. Derfor er der utroligt tørt, og hvis det fortsætter på denne måde, så bliver der muligvis indført bålforbud. Det skete sidst i 2018, hvor der også var tørke i Danmark omkring midsommer. Hvis du har lyst til at opleve sankthansaften, kan du fx spørge dine danske naboer, hvor det bliver fejret i dit område. Du kan også søge efter sankthansaften og din by på Google.\n\nDet var alt for denne episode. Jeg håber du er blevet klogere på sankthansaften og de danske midsommertraditioner. Tak fordi du lyttede med!",
+  "language": "danish",
+  "duration": 383.19000244140625,
+  "textSource": "official",
+  "matchRatio": 0.915,
+  "alignedAt": "2026-12-11T06:10:33.862Z",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0,
+      "end": 14.5600004196167,
+      "text": "Hej, og velkommen til ”Dansk i ørerne”.",
+      "whisperText": "Hej og velkommen til Dansk i Ørene.",
+      "textSource": "official"
+    },
+    {
+      "id": 1,
+      "start": 14.5600004196167,
+      "end": 19.719999313354492,
+      "text": "I denne episode vil jeg fortælle om sankthans",
+      "whisperText": "I denne episode vil jeg fortælle om Sankt Hans",
+      "textSource": "official"
+    },
+    {
+      "id": 2,
+      "start": 19.719999313354492,
+      "end": 24.719999313354492,
+      "text": "og hvilke danske traditioner, der er sankthansaften.",
+      "whisperText": "og hvilke danske traditioner der er Sankt Hansaften.",
+      "textSource": "official"
+    },
+    {
+      "id": 3,
+      "start": 25.31999969482422,
+      "end": 29.8799991607666,
+      "text": "Du kan finde teksten til episoden på podcastens hjemmeside.",
+      "whisperText": "Du kan finde teksten til episoden på podcastens hjemmeside.",
+      "textSource": "official"
+    },
+    {
+      "id": 4,
+      "start": 29.8799991607666,
+      "end": 37.20000076293945,
+      "text": "På www.buymeacoff.ee/danskioererne kan du støtte podcasten og finde ordlister til episoderne.",
+      "whisperText": "På ByMiaKoffee kan du støtte podcasten og finde ordlister til episoderne.",
+      "textSource": "official"
+    },
+    {
+      "id": 5,
+      "start": 37.20000076293945,
+      "end": 49,
+      "text": "Sankthans er den 24. juni, og sankthansaften er aftenen før, altså den 23. juni.",
+      "whisperText": "Sankt Hans er den 24. juni og Sankt Hansaften er aftenen før, altså den 23. juni.",
+      "textSource": "official"
+    },
+    {
+      "id": 6,
+      "start": 50,
+      "end": 54.720001220703125,
+      "text": "Sankthansaften er en fejring af årets længste dag –",
+      "whisperText": "Sankt Hansaften er en fejring af årets længste dag,",
+      "textSource": "official"
+    },
+    {
+      "id": 7,
+      "start": 54.720001220703125,
+      "end": 60.720001220703125,
+      "text": "altså den dag på året, hvor solen er oppe flest timer.",
+      "whisperText": "altså den dag på året, hvor solen er oppe flest timer.",
+      "textSource": "official"
+    },
+    {
+      "id": 8,
+      "start": 60.720001220703125,
+      "end": 67.04000091552734,
+      "text": "Ugerne omkring den længste dag, kaldes også for ”midsommer”.",
+      "whisperText": "Ugerne omkring den længste dag kaldes også for midsommer.",
+      "textSource": "official"
+    },
+    {
+      "id": 9,
+      "start": 67.04000091552734,
+      "end": 72.4800033569336,
+      "text": "Den længste dag er faktisk den 21. juni,",
+      "whisperText": "Den længste dag er faktisk den 21. juni,",
+      "textSource": "official"
+    },
+    {
+      "id": 10,
+      "start": 72.4800033569336,
+      "end": 80,
+      "text": "men det er altså en gammel tradition at man først fejrer det til sankthansaften.",
+      "whisperText": "men det er altså en gammel tradition, at man først fejrer det til Sankt Hansaften.",
+      "textSource": "official"
+    },
+    {
+      "id": 11,
+      "start": 80,
+      "end": 84.80000305175781,
+      "text": "Man har fejret sankthans i flere hundrede år.",
+      "whisperText": "Man har fejret Sankt Hans i flere hundrede år.",
+      "textSource": "official"
+    },
+    {
+      "id": 12,
+      "start": 84.80000305175781,
+      "end": 95.19999694824219,
+      "text": "I en bog fra år 1555 er det fx beskrevet, at alle, uanset køn og alder,",
+      "whisperText": "I en bog fra år 1555 er det f.eks. beskrevet, at alle, uanset køn og alder,",
+      "textSource": "official"
+    },
+    {
+      "id": 13,
+      "start": 95.31999969482422,
+      "end": 103.87999725341797,
+      "text": "mødes på det lokale torv til sankthans, hvor de tænder bål, danser og synger sange.",
+      "whisperText": "mødes på det lokale torv til Sankt Hans, hvor de tænder bål, danser og synger sange.",
+      "textSource": "official"
+    },
+    {
+      "id": 14,
+      "start": 103.87999725341797,
+      "end": 113.91999816894531,
+      "text": "Før i tiden var sankthans faktisk en helligdag, men det blev afskaffet i år 1770.",
+      "whisperText": "Før i tiden var Sankt Hans faktisk en hellig dag, men det blev afskaffet i år 1770.",
+      "textSource": "official"
+    },
+    {
+      "id": 15,
+      "start": 113.91999816894531,
+      "end": 117.87999725341797,
+      "text": "Engang var danskerne meget overtroiske.",
+      "whisperText": "Engang var danskerne meget overtroiske.",
+      "textSource": "official"
+    },
+    {
+      "id": 16,
+      "start": 117.87999725341797,
+      "end": 125.12000274658203,
+      "text": "Man mente at der var mange særligt stærke kræfter forbundet med midsommeren.",
+      "whisperText": "Man mente, at der var mange særligt stærke kræfter forbundet med midsommeren.",
+      "textSource": "official"
+    },
+    {
+      "id": 17,
+      "start": 125.12000274658203,
+      "end": 135.8800048828125,
+      "text": "Hvis man fx indsamlede urter i naturen i denne periode, så ville de have en stærkere effekt.",
+      "whisperText": "Hvis man f.eks. indsamlede urter i naturen i denne periode, så ville de have en stærkere effekt.",
+      "textSource": "official"
+    },
+    {
+      "id": 18,
+      "start": 135.8800048828125,
+      "end": 141.1999969482422,
+      "text": "Man troede også at vand var mere helligt i midsommeren,",
+      "whisperText": "Man troede også, at vand var mere helligt i midsommeren.",
+      "textSource": "official"
+    },
+    {
+      "id": 19,
+      "start": 141.1999969482422,
+      "end": 146.32000732421875,
+      "text": "både dug på græsset og vand fra hellige kilder.",
+      "whisperText": "Både dug på græsset og vand fra hellige kilder.",
+      "textSource": "official"
+    },
+    {
+      "id": 20,
+      "start": 146.36000061035156,
+      "end": 157.0399932861328,
+      "text": "Omkring disse hellige kilder var der markeder og folkefester, fordi så mange mennesker samledes omkring kilderne.",
+      "whisperText": "Omkring disse hellige kilder var der markeder og folkefester, fordi så mange mennesker samledes omkring kilderne.",
+      "textSource": "official"
+    },
+    {
+      "id": 21,
+      "start": 157.0399932861328,
+      "end": 160.52000427246094,
+      "text": "Men der var også onde kræfter på spil.",
+      "whisperText": "Men der var også onde kræfter på spil.",
+      "textSource": "official"
+    },
+    {
+      "id": 22,
+      "start": 160.52000427246094,
+      "end": 165.8000030517578,
+      "text": "Fx ville heksene flyve forbi på koste.",
+      "whisperText": "F.eks. ville hæksene flyve forbi på kuste.",
+      "textSource": "official"
+    },
+    {
+      "id": 23,
+      "start": 165.8000030517578,
+      "end": 172.67999267578125,
+      "text": "For at holde de onde kræfter væk, tændte man store bål.",
+      "whisperText": "For at holde de onde kræfter væk, tændte man et stort bål.",
+      "textSource": "official"
+    },
+    {
+      "id": 24,
+      "start": 172.67999267578125,
+      "end": 177.52000427246094,
+      "text": "I dag er sankthansaften en hyggelig begivenhed.",
+      "whisperText": "I dag er Sankt Hansaften en hyggelig begivenhed.",
+      "textSource": "official"
+    },
+    {
+      "id": 25,
+      "start": 177.52000427246094,
+      "end": 185.24000549316406,
+      "text": "Der bliver bygget et sankthansbål i de fleste nabolag og i offentlige parker.",
+      "whisperText": "Der bliver bygget et Sankthansbål i de fleste nabolag og i offentlige parker.",
+      "textSource": "official"
+    },
+    {
+      "id": 26,
+      "start": 185.24000549316406,
+      "end": 192.1199951171875,
+      "text": "Så mødes man med sine naboer, tænder bål og nyder hinandens selskab.",
+      "whisperText": "Så mødes man med sine naboer, tænder bål og nyder hinandens selskab.",
+      "textSource": "official"
+    },
+    {
+      "id": 27,
+      "start": 192.1199951171875,
+      "end": 200.8800048828125,
+      "text": "Nogle steder spiser man også aftensmad sammen, og ofte tændes der op i grillen.",
+      "whisperText": "Nogle steder spiser man også aftensmad sammen og ofte tændes der op i grillen.",
+      "textSource": "official"
+    },
+    {
+      "id": 28,
+      "start": 200.8800048828125,
+      "end": 205.24000549316406,
+      "text": "Bålet er omdrejningspunktet for sankthansaften.",
+      "whisperText": "Bålet er omdrejningspunktet for Sankthansaften.",
+      "textSource": "official"
+    },
+    {
+      "id": 29,
+      "start": 205.24000549316406,
+      "end": 209.1199951171875,
+      "text": "Man sætter nemlig en heks på bålet.",
+      "whisperText": "Man sætter nemlig en hæks på bålet.",
+      "textSource": "official"
+    },
+    {
+      "id": 30,
+      "start": 209.1199951171875,
+      "end": 219.27999877929688,
+      "text": "Heksen er som regel lavet et par dage i forvejen, og ofte har nabolagets børn været med til at lave heksen.",
+      "whisperText": "Hæksen er som regel lavet et par dage i forvejen, og ofte har nabolagets børn været med til at lave hæksen.",
+      "textSource": "official"
+    },
+    {
+      "id": 31,
+      "start": 219.27999877929688,
+      "end": 229.47999572753906,
+      "text": "Heksen kan laves af forskellige materialer, som pap, halm, stof og garn, ståltråd og grene.",
+      "whisperText": "Hæksen kan laves af forskellige materialer som pap, halm, stof og garn, ståltråd og grene.",
+      "textSource": "official"
+    },
+    {
+      "id": 32,
+      "start": 229.47999572753906,
+      "end": 233.9600067138672,
+      "text": "Når bålet er tændt, bliver heksen brændt af.",
+      "whisperText": "Når bålet er tændt, bliver hæksen brændt af.",
+      "textSource": "official"
+    },
+    {
+      "id": 33,
+      "start": 233.9600067138672,
+      "end": 240.9600067138672,
+      "text": "Traditionen med en heks på bålet, kom til Danmark omkring år 1900.",
+      "whisperText": "Traditionen med en hæks på bålet kom til Danmark omkring år 1900.",
+      "textSource": "official"
+    },
+    {
+      "id": 34,
+      "start": 240.9600067138672,
+      "end": 246.27999877929688,
+      "text": "Der er dog flere og flere, der dropper heksen på bålet.",
+      "whisperText": "Der er dog flere og flere, der dropper hæksen på bålet.",
+      "textSource": "official"
+    },
+    {
+      "id": 35,
+      "start": 246.27999877929688,
+      "end": 251.8800048828125,
+      "text": "De mener at hekseafbrænding er en grim middelalderreference,",
+      "whisperText": "De mener, at hækseafbrænding er en grim middelalderreference,",
+      "textSource": "official"
+    },
+    {
+      "id": 36,
+      "start": 251.8800048828125,
+      "end": 258.7200012207031,
+      "text": "hvor man kunne risikere at dø, hvis man var anderledes end de fleste.",
+      "whisperText": "hvor man kunne risikere at dø, hvis man var anderledes end de fleste.",
+      "textSource": "official"
+    },
+    {
+      "id": 37,
+      "start": 258.7200012207031,
+      "end": 263.4800109863281,
+      "text": "Når bålet er tændt, så synger man ofte et par sange.",
+      "whisperText": "Når bålet er tændt, så synger man ofte et par sange.",
+      "textSource": "official"
+    },
+    {
+      "id": 38,
+      "start": 263.4800109863281,
+      "end": 271.20001220703125,
+      "text": "Den mest kendte sankthanssang er ”midsommervisen” af Holger Drachmann.",
+      "whisperText": "Den mest kendte Sankthans sang er Midsommervisen af Holger Drachmann.",
+      "textSource": "official"
+    },
+    {
+      "id": 39,
+      "start": 271.20001220703125,
+      "end": 276.2799987792969,
+      "text": "Du kan finde sangteksten på nettet eller på www.buymeacoff.ee/danskioererne.",
+      "whisperText": "Du kan finde sangteksten på nettet eller på ByMia Coffee.",
+      "textSource": "official"
+    },
+    {
+      "id": 40,
+      "start": 276.2799987792969,
+      "end": 280.79998779296875,
+      "text": "Nogle steder affyrer man fyrværkeri når det bliver mørkt,",
+      "whisperText": "Nogle steder affyrer man fyrværkeri, når det bliver mørkt,",
+      "textSource": "official"
+    },
+    {
+      "id": 41,
+      "start": 280.79998779296875,
+      "end": 287.239990234375,
+      "text": "og der bliver som regel også holdt en tale omkring bålet.",
+      "whisperText": "og der bliver som regel også holdt en tale omkring bålet.",
+      "textSource": "official"
+    },
+    {
+      "id": 42,
+      "start": 287.239990234375,
+      "end": 291.8800048828125,
+      "text": "Men hvem er Sankt Hans egentlig, tænker du måske?",
+      "whisperText": "Men hvem er Sankthans egentlig, tænker du måske?",
+      "textSource": "official"
+    },
+    {
+      "id": 43,
+      "start": 291.8800048828125,
+      "end": 297.44000244140625,
+      "text": "Sankt Hans er Johannes Døberen, fra det nye testamente.",
+      "whisperText": "Sankthans er Johannes døberen fra det Nye Testamente.",
+      "textSource": "official"
+    },
+    {
+      "id": 44,
+      "start": 297.44000244140625,
+      "end": 303.8399963378906,
+      "text": "Navnet ”Hans” er en forkortelse for navnet ”Johannes”.",
+      "whisperText": "Navnet Hans er en forkortelse for navnet Johannes.",
+      "textSource": "official"
+    },
+    {
+      "id": 45,
+      "start": 303.8399963378906,
+      "end": 310.32000732421875,
+      "text": "Hans fødselsdag er den 24. juni, men det fejrer vi altså dagen før,",
+      "whisperText": "Hans fødselsdag er den 24. juni, men det fejrer vi altså dagen før,",
+      "textSource": "official"
+    },
+    {
+      "id": 46,
+      "start": 310.32000732421875,
+      "end": 318.67999267578125,
+      "text": "ligesom vi i Danmark fejrer Jesus’ fødselsdag aftenen før, når vi fejrer juleaften.",
+      "whisperText": "ligesom vi i Danmark fejrer Jesus fødselsdag aftenen før, når vi fejrer juleaften.",
+      "textSource": "official"
+    },
+    {
+      "id": 47,
+      "start": 318.67999267578125,
+      "end": 326.1600036621094,
+      "text": "De sidste par uger har det været meget varmt i Danmark, og det har ikke regnet i mange dage.",
+      "whisperText": "De sidste par uger har det været meget varmt i Danmark, og det har ikke regnet i mange dage.",
+      "textSource": "official"
+    },
+    {
+      "id": 48,
+      "start": 326.1600036621094,
+      "end": 331.5199890136719,
+      "text": "Derfor er der utroligt tørt, og hvis det fortsætter på denne måde,",
+      "whisperText": "Derfor er der utroligt tørt, og hvis det fortsætter på denne måde,",
+      "textSource": "official"
+    },
+    {
+      "id": 49,
+      "start": 331.5199890136719,
+      "end": 335.760009765625,
+      "text": "så bliver der muligvis indført bålforbud.",
+      "whisperText": "så bliver der muligvis indført bålforbud.",
+      "textSource": "official"
+    },
+    {
+      "id": 50,
+      "start": 335.760009765625,
+      "end": 343.9200134277344,
+      "text": "Det skete sidst i 2018, hvor der også var tørke i Danmark omkring midsommer.",
+      "whisperText": "Det skete sidst i 2018, hvor der også var tørke i Danmark omkring midsommer.",
+      "textSource": "official"
+    },
+    {
+      "id": 51,
+      "start": 343.9200134277344,
+      "end": 351.67999267578125,
+      "text": "Hvis du har lyst til at opleve sankthansaften, kan du fx spørge dine danske naboer,",
+      "whisperText": "Hvis du har lyst til at opleve Sankthans aften, kan du for eksempel spørge dine danske naboer,",
+      "textSource": "official"
+    },
+    {
+      "id": 52,
+      "start": 351.67999267578125,
+      "end": 355.3999938964844,
+      "text": "hvor det bliver fejret i dit område.",
+      "whisperText": "hvor det bliver fejret i dit område.",
+      "textSource": "official"
+    },
+    {
+      "id": 53,
+      "start": 355.3999938964844,
+      "end": 362.0400085449219,
+      "text": "Du kan også søge efter sankthansaften og din by på Google.",
+      "whisperText": "Du kan også søge efter Sankthans aften og din by på Google.",
+      "textSource": "official"
+    },
+    {
+      "id": 54,
+      "start": 362.0400085449219,
+      "end": 364.760009765625,
+      "text": "Det var alt for denne episode.",
+      "whisperText": "Det var alt for denne episode.",
+      "textSource": "official"
+    },
+    {
+      "id": 55,
+      "start": 364.760009765625,
+      "end": 371.6400146484375,
+      "text": "Jeg håber du er blevet klogere på sankthansaften og de danske midsommertraditioner.",
+      "whisperText": "Jeg håber, du er blevet klogere på Sankthans aften og de danske midsommertraditioner.",
+      "textSource": "official"
+    },
+    {
+      "id": 56,
+      "start": 371.6400146484375,
+      "end": 374.0400085449219,
+      "text": "Tak fordi du lyttede med!",
+      "whisperText": "Tak fordi du lyttede med.",
+      "textSource": "official"
+    }
+  ]
+}
